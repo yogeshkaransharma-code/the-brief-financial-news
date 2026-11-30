@@ -42,7 +42,7 @@ jobs:
       source_sha: ${{ steps.name.outputs.source_sha }}
       quarantine: ${{ steps.render.outputs.quarantine }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: main
           fetch-depth: ${{ inputs.rollback_sha && '0' || '1' }}
@@ -139,7 +139,7 @@ jobs:
       name: github-pages
       url: https://thefinancialedition.com/
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: main
           persist-credentials: false
