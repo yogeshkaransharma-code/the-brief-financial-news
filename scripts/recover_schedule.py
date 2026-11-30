@@ -57,7 +57,11 @@ def signals(current, news, releases, desired, public, receipt, prior):
     latest_live_failed = (str(public.get('run_id')) == str(last_attempt.get('run_id')) and
                           last_attempt.get('deployed_at') and not last_attempt.get('public_http_at'))
     failed_release = known_failure(latest_release)
-    if newsroom_active and 'schedule' in prior.get('open', {}):
+    overdue_active = [row for row in news if row['status'] in ACTIVE and minutes(row.get('created_at'), current) >= 65]
+    if overdue_active:
+        findings['schedule'] = ('schedule', f"Newsroom run {overdue_active[0]['id']} remains queued or in progress after 65 minutes",
+                                None, {})
+    elif newsroom_active and 'schedule' in prior.get('open', {}):
         findings['schedule'] = ('schedule', 'Waiting for the resumed newsroom to complete', None, {})
     if newsroom_active and 'newsroom' in prior.get('open', {}):
         incident = prior['open']['newsroom']

@@ -71,6 +71,12 @@ def main():
     base = "https://api.github.com/repos/" + os.environ["GITHUB_REPOSITORY"]
     def api(path, payload=None):
         return request(base + path, os.environ["GH_TOKEN"], payload)
+    try:
+        configuration = api("/pages")
+        print("Pages configuration:", json.dumps({key: configuration.get(key) for key in
+              ("build_type", "cname", "https_enforced", "public")}))
+    except OSError as error:
+        print(f"Pages settings read unavailable: {getattr(error, 'code', type(error).__name__)}")
     artifact_id = int(os.environ["PAGES_ARTIFACT_ID"])
     run_id = int(os.environ["GITHUB_RUN_ID"])
     verified_artifact(api, artifact_id, run_id, os.environ["PAGES_ARTIFACT_NAME"])

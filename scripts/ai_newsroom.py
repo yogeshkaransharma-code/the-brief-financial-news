@@ -348,6 +348,10 @@ def same_development(first: dict, second: dict) -> bool:
         return True
     # Same regulated institution and shared resolution event, even when one
     # regulator uses the shorter wording “intention to enter administration”.
+    dwp = r"(?i)\b(?:DWP|Department for Work and Pensions)\b"
+    cyber_incident = r"(?i)\bcyber(?:attack|[ -](?:attack|incident))\b"
+    if all(re.search(dwp, row['title']) and re.search(cyber_incident, row['title']) for row in (first, second)):
+        return True
     resolution = {'administration', 'liquidation', 'insolvency'}
     if not shared & resolution:
         return False

@@ -12,6 +12,7 @@ from ai_newsroom import same_development
 from deploy_pages import deploy, verified_artifact
 from recover_schedule import NEWSROOM, PUBLICATION, signals, stage_incidents
 from sector_relevance import in_sector_scope
+from site_design import desk_for
 from uk_market_scope import uk_market_reason
 from verify_approved_articles import scan
 
@@ -43,7 +44,7 @@ class RecoveryTest(unittest.TestCase):
     def test_overlapping_newsroom_and_deploy_are_left_active(self):
         found = signals(CLOCK, [workflow(75, status='queued')], [workflow(12, status='in_progress')],
                         self.desired, dict(self.public, archive_key='old'), {}, {})
-        self.assertNotIn('schedule', found)
+        self.assertIsNone(found['schedule'][2])
         self.assertIsNone(found['publication'][2])
 
     def test_saved_but_invisible_build_only(self):
@@ -148,6 +149,13 @@ class RecoveryTest(unittest.TestCase):
             self.assertEqual(good, [source])
             self.assertEqual([row['row'] for row in held], [0, 2, 3])
             self.assertEqual(ledger.read_text(), raw)
+
+    def test_related_dwp_headlines_and_actuarial_desk(self):
+        self.assertTrue(same_development(
+            {'title': 'Burnham points to AI after DWP cyber incident'},
+            {'title': 'DWP confirms offline systems resulted from deliberate cyberattack'}))
+        self.assertEqual(desk_for({'title': 'Government drops plans for statutory actuarial regulation reform',
+                                  'category': 'Banking'}), 'Insurance')
 
     def test_failed_bank_resolution_cross_source_and_scope(self):
         self.assertTrue(same_development(

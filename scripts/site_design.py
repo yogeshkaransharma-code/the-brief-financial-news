@@ -62,6 +62,9 @@ BANK_TERMS=r"\b(?:bank\w*|lending|mortgage\w*|deposits?|interest rates?|building
 
 def desk_for(a):
     raw=str(a.get("category","")).lower()
+    title = str(a.get("title", ""))
+    if re.search(r"(?i)\b(?:actuarial regulation|regulation of actuaries|regulation of the actuarial profession)\b", title):
+        return "Insurance"
     if raw in {"insurance","brokers"}:return "Insurance"
     # Correct source-labelled cyber insurance in public presentation only.
     if (raw=="banking" and "insurancebusinessmag.com/uk/news/" in str(a.get("url","")).lower()
@@ -78,7 +81,6 @@ def desk_for(a):
             and not re.search(r"\b(?:bank|lender|mortgage|deposits|interest rates?)\b",str(a.get("title","")),re.I)):
         return "Insurance"
     if raw in {"banking","wealth"}:return "Banking"
-    title=str(a.get("title",""))
     t_ins=bool(re.search(INSURANCE_TERMS,title,re.I))
     t_bank=bool(re.search(BANK_TERMS,title,re.I))
     if t_ins and not t_bank:return "Insurance"
@@ -93,7 +95,7 @@ def desk_for(a):
 def source_desk(item):
     """Route new stories from the source headline's subject instead of feed branding."""
     title = item.get('title', '')
-    insurance = re.search(r'(?i)\b(?:insurance|insurers?|reinsur\w*|underwrit\w*|policyholders?|syndicates?|annuit\w*)\b', title)
+    insurance = re.search(r'(?i)\b(?:insurance|insurers?|reinsur\w*|underwrit\w*|policyholders?|syndicates?|annuit\w*|actuarial regulation)\b', title)
     banking = re.search(r'(?i)\b(?:banking|banks?|mortgages?|lenders?|loans?|deposits?|building society|investment trusts?|asset managers?)\b', title)
     if insurance and not banking:
         return 'Insurance'

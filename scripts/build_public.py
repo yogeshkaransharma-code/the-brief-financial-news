@@ -33,6 +33,18 @@ def insert_once(page, old, replacement):
     return page.replace(old, replacement, 1)
 
 
+def publication_holds():
+    path = ROOT / 'data/publication-holds.json'
+    saved = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+    if not isinstance(saved, dict):
+        raise ValueError("Invalid publication holds")
+    holds = {ident: {"reason": row} if isinstance(row, str) else row for ident, row in saved.items()}
+    for row in holds.values():
+        if not isinstance(row, dict) or not isinstance(row.get("reason"), str) or not row["reason"].strip():
+            raise ValueError("Publication hold requires a documented reason")
+    return holds
+
+
 def valid_articles():
     from newsroom_state import atomic_json
     from verify_approved_articles import scan
@@ -43,10 +55,7 @@ def valid_articles():
     # Preserve the full signed article ledger internally; never expose
     # unrelated overseas news on today's page, desks, archives or story URLs.
     from uk_market_scope import public_article_in_scope
-    holds_path = ROOT / "data/publication-holds.json"
-    holds = json.loads(holds_path.read_text(encoding="utf-8")) if holds_path.exists() else {}
-    if not isinstance(holds, dict) or not all(isinstance(reason, str) and reason.strip() for reason in holds.values()):
-        raise ValueError("Invalid publication holds")
+    holds = publication_holds()
     scoped = [a for a in records if a["id"] not in holds and public_article_in_scope(a)]
     note_path=ROOT/"data/editorial-context.json"
     notes=json.loads(note_path.read_text(encoding="utf-8")).get("notes",{}) if note_path.exists() else {}
@@ -180,7 +189,7 @@ const q=document.querySelector('#archive-search'),c=document.querySelector('#arc
 const count=document.querySelector('#archive-count'),empty=document.querySelector('#archive-empty');
 const cards=[...document.querySelectorAll('#archive-list article[data-category]')];
 function filter(){
- const terms=q.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+ const terms=q.value.trim().toLocaleLowerCase().split(/\\s+/).filter(Boolean);
  let n=0;
  cards.forEach(a=>{
   const words=(a.dataset.search||a.textContent).toLocaleLowerCase();
@@ -493,6 +502,17 @@ def build():
     for a in archive:
         (OUT / story_href(a)).write_text(standalone_story(a,archive), encoding="utf-8")
         (OUT / legacy_story_href(a)).write_text(legacy_redirect(a), encoding="utf-8")
+    redirects = {ident: row['redirect_to'] for ident, row in publication_holds().items() if row.get('redirect_to')}
+    if redirects:
+        from verify_approved_articles import scan
+        signed, _ = scan(ROOT)
+        by_id = {row['id']: row for row in signed}
+        published = {row['id']: row for row in archive}
+        for held, target in redirects.items():
+            if held not in by_id or target not in published:
+                raise ValueError("A publication hold redirect needs a saved source and a public target")
+            for route in (story_href(by_id[held]), legacy_story_href(by_id[held])):
+                (OUT / route).write_text(legacy_redirect(published[target]), encoding='utf-8')
     privacy_body = (
         '<p class="intro">We want to understand which stories readers find useful without collecting unnecessary information about them.</p>'
         '<h2>Website traffic measurement</h2>'
