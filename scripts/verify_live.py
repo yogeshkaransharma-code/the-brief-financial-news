@@ -11,20 +11,22 @@ import urllib.request
 from same_day_policy import published_same_day,clock
 from home_reporting import homepage_articles
 ROOT=Path(__file__).resolve().parents[1]
-SITE=os.getenv('BRIEF_SITE_URL','https://yogeshkaransharma-code.github.io/the-brief-financial-news/').rstrip('/')+'/'
+SITE=os.getenv('BRIEF_SITE_URL','https://thefinancialedition.com/').rstrip('/')+'/'
 
 def read(url):
     req=urllib.request.Request(url,headers={'User-Agent':'TheBrief-LiveHealth/2.0','Cache-Control':'no-cache'})
-    with urllib.request.urlopen(req,timeout=20) as r:return r.read(3000000).decode('utf-8')
+    with urllib.request.urlopen(req,timeout=20) as r:return r.read(16000000).decode('utf-8')
 
 def probe():
-    from uk_market_scope import public_article_in_scope
-    all_articles=json.loads((ROOT/'data/articles.json').read_text())
-    # Verify the public UK-only edition against the exact same eligibility
-    # rules used by build_public, not against the full private audit ledger.
-    canonical=[a for a in all_articles if public_article_in_scope(a)]
-    expected, earlier = homepage_articles(canonical)
-    want={a['id'] for a in expected}
+    from build_public import article_body, story_href, valid_articles
+    artifact = ROOT / 'public'
+    build_file = artifact / 'data/build.json'
+    built = json.loads(build_file.read_text()) if build_file.exists() and '--monitor' not in sys.argv else None
+    artifact_clock = dt.datetime.fromisoformat(built['built_at']) if built else None
+    canonical = valid_articles() if not built else json.loads((artifact / 'data/archive.json').read_text())
+    expected, earlier = homepage_articles(canonical, artifact_clock)
+    want = {a['id'] for a in expected}
+    required_ids = set(os.getenv('BRIEF_VERIFY_ARTICLE_IDS', '').split())
     failure='No response'
     for attempt in range(6):
         try:
@@ -47,7 +49,8 @@ def probe():
                 expected, earlier = homepage_articles(canonical, artifact_clock)
                 want={a['id'] for a in expected}
             assert {a['id'] for a in today}==want,'Live homepage differs from selected current or dated recent reporting'
-            assert {a['id'] for a in archive}=={a['id'] for a in canonical},'Live archive has missing articles'
+            assert len({a['id'] for a in archive}) == len(archive), 'Repeated article ID in the live archive'
+            assert archive == canonical, 'Live archive differs from the saved edition'
             if earlier: assert 'EARLIER REPORT' in home, 'Earlier reporting presented as today’s news'
             assert 'archive.html' in home,'Archive navigation missing'
             for a in canonical:
@@ -58,13 +61,14 @@ def probe():
             assert 'data-search="' in search_page, 'Live search index is missing'
             for a in archive:assert html.escape(a['title'],quote=True) in archive_page,'Archived headline missing'
             tested=[]
-            selection=today+([archive[0]] if archive and (not today or archive[0]['id']!=today[0]['id']) else [])
+            selection = [a for a in archive if a['id'] in (want | required_ids)] or archive[:1]
+            assert required_ids <= {a['id'] for a in selection}, 'Requested article absent from live archive'
             for a in selection:
-                from build_public import story_href
                 story=read(SITE+story_href(a)+token)
                 assert html.escape(a['title'],quote=True) in story,'Article heading absent'
                 assert html.escape(a['url'],quote=True) in story,'Original source link absent'
-                assert all(html.escape(p,quote=True) in story for _,p in a['blocks']),'Full article paragraphs missing'
+                assert article_body(a) in story, 'Full article paragraphs missing: ' + a['id']
+                assert f'<time datetime="{a["published_at"]}">' in story, 'Publication timestamp differs: ' + a['id']
                 tested.append(a['id'])
             if not today:
                 assert 'Today’s lead report is still being prepared' in home and 'Explore earlier reporting' in home, 'Empty recent edition must offer earlier reports'
@@ -78,9 +82,12 @@ def probe():
             about=read(SITE+'about.html'+token)
             assert 'class="tb-header"' in about and 'status.html' not in about,'About page has wrong navigation'
             state=json.loads(read(SITE+'data/status.json'+token))
-            if os.getenv('GITHUB_RUN_ID') and '--monitor' not in sys.argv:
+            if built or (os.getenv('GITHUB_RUN_ID') and '--monitor' not in sys.argv):
                 build=json.loads(read(SITE+'data/build.json'+token))
-                assert build['run_id']==os.environ['GITHUB_RUN_ID'],'Live site is still serving an earlier deployment'
+                if built:
+                    assert build == built, 'Live site is still serving an earlier build attempt'
+                else:
+                    assert build['run_id'] == os.environ['GITHUB_RUN_ID'], 'Live site is still serving an earlier deployment'
             assert 'id="publisher-desk"' not in home,'External publisher headline panel is still live'
             assert state.get('outcome') in {'PUBLISHED','NO_QUALIFYING_NEWS','BLOCKED','DEGRADED'},'Unknown newsroom outcome'
             if '--monitor' in sys.argv:
@@ -97,11 +104,11 @@ def probe():
                             report.write('\nEditorial notice (not a technical outage): '+warning+'\n')
             try:publication=json.loads((ROOT/'generated-drafts/publication-report.json').read_text())
             except (OSError,ValueError):publication={}
-            expected_new={a['id'] for a in publication.get('published',[])}
+            expected_new = required_ids | {a['id'] for a in publication.get('published', [])}
             visible=expected_new & set(tested)
             assert expected_new<=set(tested),'A newly published full article was not verified live'
             evidence={'checked_at':dt.datetime.now(dt.timezone.utc).isoformat(),'uk_date':clock().date().isoformat(),
-                      'today':sum(published_same_day(a,artifact_clock if '--monitor' in sys.argv else None) for a in today),'recent_featured':len(today) if earlier else 0,'archive':len(archive),'full_articles_tested':tested,
+                      'today':sum(published_same_day(a,artifact_clock) for a in today),'recent_featured':len(today) if earlier else 0,'archive':len(archive),'full_articles_tested':tested,
                       'new_articles_visible':sorted(visible),'newsroom_outcome':state['outcome'],
                       'publication_success':bool(visible)}
             from newsroom_state import atomic_json
@@ -110,7 +117,7 @@ def probe():
             return
         except Exception as e:
             failure=str(e);print('Live check attempt',attempt+1,type(e).__name__,failure,flush=True)
-            if attempt<5:time.sleep(8)
+            if attempt < 5: time.sleep(min(32, 2 ** (attempt + 2)))
     raise RuntimeError('Live website verification failed: '+failure)
 if __name__=='__main__':probe()
 

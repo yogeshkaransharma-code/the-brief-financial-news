@@ -58,8 +58,8 @@ def verify_desk_story_links(page, selected, section):
 def verify():
     public=ROOT/'public'
     all_articles=json.loads((ROOT/'data/articles.json').read_text())
-    from uk_market_scope import public_article_in_scope
-    canonical=[a for a in all_articles if public_article_in_scope(a)]
+    from build_public import valid_articles
+    canonical = valid_articles()
     assert len(all_articles)>=len(canonical), 'Signed archive ledger was modified'
     edition=json.loads((public/'data/articles.json').read_text())
     archive=json.loads((public/'data/archive.json').read_text())

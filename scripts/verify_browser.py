@@ -6,19 +6,19 @@ from playwright.sync_api import sync_playwright
 from same_day_policy import published_same_day
 from home_reporting import homepage_articles, DESK_DAYS
 from site_design import desk_for
-from uk_market_scope import public_article_in_scope
+from build_public import valid_articles
 ROOT=Path(__file__).resolve().parents[1]
-SITE=os.getenv('BRIEF_SITE_URL','https://yogeshkaransharma-code.github.io/the-brief-financial-news/').rstrip('/')+'/'
+SITE=os.getenv('BRIEF_SITE_URL','https://thefinancialedition.com/').rstrip('/')+'/'
 OUT=ROOT/'browser-evidence'
 
 def main():
-    all_articles=json.loads((ROOT/'data/articles.json').read_text())
-    articles=[a for a in all_articles if public_article_in_scope(a)]
+    artifact_archive = ROOT / 'public/data/archive.json'
+    articles = json.loads(artifact_archive.read_text()) if artifact_archive.exists() else valid_articles()
     today, showing_earlier = homepage_articles(articles)
     actual_today=[a for a in articles if published_same_day(a)]
     OUT.mkdir(exist_ok=True);results=[]
     with sync_playwright() as p:
-        browser=p.chromium.launch()
+        browser=p.chromium.launch(executable_path=os.getenv('BRIEF_CHROMIUM_PATH'))
         for width in [390,1440]:
             context=browser.new_context(viewport={'width':width,'height':844},is_mobile=width==390,has_touch=width==390)
             page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))

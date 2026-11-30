@@ -1,0 +1,101 @@
+name: Publish saved Financial Edition
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-site.yml']
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: the-brief-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      artifact_id: ${{ steps.artifact.outputs.artifact_id }}
+      artifact_name: ${{ steps.name.outputs.artifact_name }}
+      source_sha: ${{ steps.name.outputs.source_sha }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Identify this build attempt
+        id: name
+        run: |
+          echo "artifact_name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+          echo "source_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - run: python -m pip install -r scripts/requirements-newsroom.txt
+      - name: Validate saved reporting and render the full public site
+        env:
+          BRIEF_CF_ANALYTICS_TOKEN: '846ee3304ea145b6a4ba99d81a7e9761'
+        run: |
+          python scripts/verify_approved_articles.py
+          python scripts/build_public.py
+          python scripts/verify_public.py
+      - uses: actions/upload-pages-artifact@v5
+        id: artifact
+        with:
+          name: ${{ steps.name.outputs.artifact_name }}
+          path: public
+          retention-days: 5
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: https://thefinancialedition.com/
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.build.outputs.source_sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v7
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          merge-multiple: true
+          path: release
+      - name: Save the exact build and identify locally saved articles missing from public
+        run: |
+          mkdir public
+          tar -xf release/artifact.tar -C public
+          python scripts/identify_pending.py
+      - name: Publish that validated artifact by ID
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+          PAGES_ARTIFACT_NAME: ${{ needs.build.outputs.artifact_name }}
+        run: python scripts/deploy_pages.py
+      - name: Verify the served build, articles, archive and desks at the custom domain
+        run: python scripts/verify_live.py
+      - name: Install the reader test browser
+        run: |
+          python -m pip install playwright==1.65.2
+          python -m playwright install chromium --with-deps
+      - name: Verify mobile and desktop reader journeys
+        run: python scripts/verify_browser.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: publication-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            generated-drafts/deployment.json
+            generated-drafts/live-verification.json
+            browser-evidence/
+          retention-days: 30
+          if-no-files-found: ignore

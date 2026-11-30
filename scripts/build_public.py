@@ -52,7 +52,11 @@ def valid_articles():
     # Preserve the full signed article ledger internally; never expose
     # unrelated overseas news on today's page, desks, archives or story URLs.
     from uk_market_scope import public_article_in_scope
-    scoped=[a for a in records if public_article_in_scope(a)]
+    holds_path = ROOT / "data/publication-holds.json"
+    holds = json.loads(holds_path.read_text(encoding="utf-8")) if holds_path.exists() else {}
+    if not isinstance(holds, dict) or set(holds) - seen or not all(isinstance(reason, str) and reason.strip() for reason in holds.values()):
+        raise ValueError("Invalid publication holds")
+    scoped = [a for a in records if a["id"] not in holds and public_article_in_scope(a)]
     note_path=ROOT/"data/editorial-context.json"
     notes=json.loads(note_path.read_text(encoding="utf-8")).get("notes",{}) if note_path.exists() else {}
     if not isinstance(notes,dict) or set(notes)-{a["id"] for a in records}:
@@ -101,8 +105,10 @@ def standalone_story(a,related=None):
     news_date=original_date(a).strftime('%-d %B %Y')
     published_local=dt.datetime.fromisoformat(a['published_at'].replace('Z','+00:00')).astimezone(__import__('zoneinfo').ZoneInfo('Europe/London'))
     publication_stamp=published_local.strftime('%-d %B %Y, %H:%M %Z')
-    byline_date=(esc(news_date)+' · '+esc(published_local.strftime('%H:%M %Z')) if original_date(a)==published_local.date()
-                 else 'Source: '+esc(news_date)+' · The Financial Edition: '+esc(publication_stamp))
+    display_stamp = published_local.strftime('%H:%M %Z') if original_date(a) == published_local.date() else publication_stamp
+    publication_time = f'<time datetime="{esc(a["published_at"])}">{esc(display_stamp)}</time>'
+    byline_date = (esc(news_date) + ' · ' + publication_time if original_date(a) == published_local.date()
+                   else 'Source: ' + esc(news_date) + ' · The Financial Edition: ' + publication_time)
     archived=date_in_uk(a['published_at'])!=clock().date()
     note=('<p class="archive-note"><strong>ARCHIVE · Earlier edition.</strong> This report was published on an earlier date.</p>' if archived else '')
     if not a.get('date_evidence'):
