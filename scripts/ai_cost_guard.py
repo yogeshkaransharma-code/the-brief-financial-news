@@ -18,7 +18,7 @@ PACIFIC=ZoneInfo('America/Los_Angeles')
 class BudgetExhausted(RuntimeError):pass
 
 class CallBudget:
-    def __init__(self,ledger,now=None,per_run=MAX_REQUESTS_PER_RUN,per_day=MAX_REQUESTS_PER_DAY,path=None,now_fn=None):
+    def __init__(self,ledger,now=None,per_run=MAX_REQUESTS_PER_RUN,per_day=MAX_REQUESTS_PER_DAY,path=None,now_fn=None,reserve=None):
         self.ledger=ledger
         self._clock=now_fn or (lambda:dt.datetime.now(dt.timezone.utc))
         self.now=now or self._clock()
@@ -29,6 +29,7 @@ class CallBudget:
         self.daily_used=max(0,int(prior));self.run_used=0
         self.per_run=per_run;self.per_day=per_day;self.path=Path(path) if path else None
         self.last_call=0
+        self.reserve = reserve
         self._sync()
     def _sync(self):
         self.ledger['api_budget']={'date':self.today,'timezone':'America/Los_Angeles','requests':self.daily_used,'limit':self.per_day}
@@ -62,6 +63,8 @@ class CallBudget:
         self._sync()  # reservation survives an exception or interrupted call
         self.last_call=time.monotonic()
         try:
+            if self.reserve:
+                self.reserve(self.today, self.daily_used)
             result=fn(prompt)
             entry['result']='response_received'
             if isinstance(result,dict):entry['usage']=result.pop('_brief_usage',{})

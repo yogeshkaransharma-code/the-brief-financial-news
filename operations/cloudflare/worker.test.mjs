@@ -33,3 +33,13 @@ test("independent public outage confirmation does not equate a response with rea
   assert.equal(result.publicHealthy, false);
   assert.equal(result.wake, true);
 });
+test("a dead external scheduler exposes a stale health response", async () => {
+  const { default: worker } = await import("./worker.mjs");
+  const STATE = {
+    prepare: () => ({
+      first: async () => ({ last_report: JSON.stringify({ at: new Date(Date.now() - 26 * 60_000) }) })
+    })
+  };
+  const response = await worker.fetch(new Request("https://watchdog.example.workers.dev/health"), { STATE });
+  assert.equal(response.status, 503);
+});

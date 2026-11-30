@@ -35,7 +35,18 @@ def run(root=None,now=None,*,discovery=discover,trace=find_originals,reader=read
     ledger_path=root/'data/newsroom-attempts.json';ledger=read_json(ledger_path,{'version':2,'sources':{}})
     attempts = ledger.setdefault('sources', {})
     daily = os.getenv('BRIEF_GEMINI_DAILY_LIMIT', '')
-    meter = CallBudget(ledger, now, path=ledger_path, per_day=max(1, int(daily) * 9 // 10) if daily else None)
+    reservation = None
+    if os.getenv('BRIEF_DURABLE_BUDGET') == '1':
+        from ai_cost_guard import PACIFIC
+        from release_state import operations, reserve_model_request
+        remote, _ = operations('model-usage')
+        local = ledger.get('api_budget', {})
+        today = now.astimezone(PACIFIC).date().isoformat()
+        if remote.get('date') == today and (local.get('date') != today or remote['requests'] > local.get('requests', 0)):
+            ledger['api_budget'] = {'date': today, 'requests': remote['requests']}
+        reservation = reserve_model_request
+    meter = CallBudget(ledger, now, path=ledger_path, per_day=max(1, int(daily) * 9 // 10) if daily else None,
+                       reserve=reservation)
     if ledger.get('sentence_segmenter')!=2:
         for url in list(attempts):
             if attempts[url].get('last_result')=='Incomplete evidence record':
@@ -271,6 +282,7 @@ def run(root=None,now=None,*,discovery=discover,trace=find_originals,reader=read
       'candidates_by_sector':dict(Counter(i['category'] for i in candidates)),
       'verified_by_sector':dict(Counter(i['category'] for i,d in verified)),
       'editorial_selection':selection,'original_source_trace':trace_events,'source_fallbacks':fallback_events,
+      'last_generated_at': ledger.get('last_generated_at'),
       'model_condition':ledger.get('model_condition') if cooling({'retry_after':ledger.get('quota_pause_until')},now) else None,
       'active_quota_pause_until':ledger.get('quota_pause_until') if cooling({'retry_after':ledger.get('quota_pause_until')},now) else None,
       'items_checked':events}

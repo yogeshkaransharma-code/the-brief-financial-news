@@ -9,7 +9,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ['.github/workflows/public-site-health.yml']
+    paths: ['.github/workflows/public-site-health.yml', 'scripts/recover_schedule.py']
 permissions:
   contents: write
   actions: write
@@ -33,4 +33,5 @@ jobs:
       - name: Compare the repository, public website and workflow evidence
         env:
           GH_TOKEN: ${{ github.token }}
+          BRIEF_EXTERNAL_HEALTH_URL: ${{ vars.BRIEF_EXTERNAL_HEALTH_URL }}
         run: python scripts/recover_schedule.py

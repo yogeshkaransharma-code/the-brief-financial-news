@@ -15,7 +15,7 @@ SITE=os.getenv('BRIEF_SITE_URL','https://thefinancialedition.com/').rstrip('/')+
 
 def read(url):
     req=urllib.request.Request(url,headers={'User-Agent':'TheBrief-LiveHealth/2.0','Cache-Control':'no-cache'})
-    with urllib.request.urlopen(req,timeout=20) as r:return r.read(16000000).decode('utf-8')
+    with urllib.request.urlopen(req,timeout=20) as r:return r.read(64000000).decode('utf-8')
 
 def probe():
     from build_public import article_body, story_href, valid_articles
@@ -53,6 +53,8 @@ def probe():
             assert archive == canonical, 'Live archive differs from the saved edition'
             if earlier: assert 'EARLIER REPORT' in home, 'Earlier reporting presented as today’s news'
             assert 'archive.html' in home,'Archive navigation missing'
+            if built:
+                assert home == (artifact / 'index.html').read_text(), 'Live homepage HTML differs from the verified build'
             for a in canonical:
                 if a['id'] not in want:assert html.escape(a['title'],quote=True) not in current_home,'Unselected headline appeared on homepage'
             archive_page=read(SITE+'archive.html'+token)
@@ -79,6 +81,8 @@ def probe():
                 sector_page=read(SITE+section.lower()+'.html'+token)
                 assert '<h1>'+section+'.</h1>' in sector_page,'Sector page missing'
                 assert 'class="tb-header"' in sector_page,'Sector page branding missing'
+                if built:
+                    assert sector_page == (artifact / (section.lower() + '.html')).read_text(), 'Live sector page differs from the verified build'
             about=read(SITE+'about.html'+token)
             assert 'class="tb-header"' in about and 'status.html' not in about,'About page has wrong navigation'
             state=json.loads(read(SITE+'data/status.json'+token))

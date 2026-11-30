@@ -54,7 +54,18 @@ async function tick(env) {
       rawJSON("operations/production/health.json"),
       githubJSON(`/actions/workflows/${WATCHDOG}/runs?branch=main&per_page=6`)
     ]);
-    const result = assess({ manifest: manifest.value, homepage: homepage.value, head: head.value,
+    const lead = manifest.value?.lead_article;
+    let publicHome = homepage.value;
+    if (lead) {
+      try {
+        if (!/^story\/[a-z\d-]+\.html$/.test(lead)) throw new Error("Invalid story path");
+        const story = await (await publicRead(lead)).text();
+        if (!story.includes('class="article-body"')) throw new Error("Missing report body");
+      } catch {
+        publicHome = undefined;
+      }
+    }
+    const result = assess({ manifest: manifest.value, homepage: publicHome, head: head.value,
       primary: primary.value, runs: runs.value?.workflow_runs ?? [], current });
     report = { ...report, ...result };
     if (runs.status === "rejected") {
@@ -70,13 +81,8 @@ async function tick(env) {
       });
       wake = response.ok;
     }
-    const lead = manifest.value?.lead_article;
-    if (lead && /^story\/[a-z\d-]+\.html$/.test(lead)) {
-      const story = await (await publicRead(lead)).text();
-      if (!story.includes('class="article-body"')) throw new Error("lead_story_missing");
-    }
-  } catch (error) {
-    report.reasons.push(error.message === "lead_story_missing" ? "lead_story_missing" : "external_probe_failed");
+  } catch {
+    report.reasons.push("external_probe_failed");
   } finally {
     report.dispatched = wake;
     await env.STATE.batch([

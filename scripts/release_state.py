@@ -4,6 +4,7 @@ import base64
 import datetime as dt
 import json
 import os
+import time
 from pathlib import Path
 import urllib.error
 
@@ -57,6 +58,16 @@ def store_operations(name, update):
         except urllib.error.HTTPError as exc:
             if exc.code != 409 or attempt == 2:
                 raise
+            time.sleep(2 ** attempt)
+
+
+def reserve_model_request(day, used):
+    def update(state):
+        if state.get('date', '') > day:
+            raise RuntimeError('Model quota day changed while reserving a request')
+        previous = state.get('requests', 0) if state.get('date') == day else 0
+        return {'date': day, 'requests': max(used, previous), 'reserved_at': now().isoformat()}
+    store_operations('model-usage', update)
 
 
 def newsroom():
@@ -67,11 +78,17 @@ def newsroom():
     assessment = status['checked_at'] if current else prior.get('last_editorial_assessment')
     category = status.get('pipeline_condition') if current else 'RUN_INTERRUPTED'
     budget = status.get('ai_budget', {})
+    previous_good = prior.get('last_successful_newsroom')
+    if not previous_good:
+        history = read(ROOT / 'data/run-history.json', [])
+        previous_good = next((row['checked_at'] for row in reversed(history)
+                              if row.get('technical_status') == 'LIVE_VERIFIED'
+                              and row.get('editorial_outcome') in {'PUBLISHED', 'NO_QUALIFYING_NEWS'}), None)
     atomic_json(ROOT / 'data/edition-head.json', {
         'archive_key': fingerprint(valid_articles()),
         'last_editorial_assessment': assessment,
         'last_successful_newsroom': assessment if current and category not in
-            {'RUN_INTERRUPTED', 'PIPELINE_FAILURE', 'MODEL_CONFIGURATION', 'MODEL_UNAVAILABLE', 'SOURCE_UNAVAILABLE'} else prior.get('last_successful_newsroom'),
+            {'RUN_INTERRUPTED', 'PIPELINE_FAILURE', 'MODEL_CONFIGURATION', 'MODEL_UNAVAILABLE', 'SOURCE_UNAVAILABLE'} else previous_good,
         'last_article_generation': status.get('last_generated_at') or prior.get('last_article_generation'),
         'last_article_save': status.get('last_article_at'),
         'newsroom_run_id': status.get('run_id'),
@@ -120,30 +137,41 @@ def release():
     store_operations('releases', update)
 
 
-def plan():
+def release_needed(key):
     from verify_live import read as public_read
+    try:
+        build = json.loads(public_read(SITE + 'data/build.json?plan=' + str(now().timestamp())))
+    except (OSError, ValueError):
+        build = {}
+    if build.get('archive_key') == key and build.get('edition_date') == clock().date().isoformat():
+        print('Saved edition matches the current public build')
+        return False
+    health, _ = operations('health')
+    incident = health.get('open', {}).get('publication', {})
+    if incident.get('escalated_at') and incident.get('key') == key:
+        print('Automatic release is paused for this unresolved edition')
+        return False
+    return True
+
+
+def enqueue():
+    saved = read(ROOT / 'data/edition-head.json', {})
+    if not saved.get('archive_key') or not release_needed(saved['archive_key']):
+        return
+    github('/actions/workflows/publish-site.yml/dispatches', {'ref': 'main', 'inputs': {'reason': 'newsroom'}})
+    print('Deployment-only workflow requested for the saved edition')
+
+
+def plan():
     key = fingerprint(valid_articles())
-    mode = os.getenv('BRIEF_RELEASE_MODE', 'auto')
-    explicit = os.getenv('GITHUB_EVENT_NAME') in {'push', 'workflow_dispatch'}
-    if not explicit:
-        try:
-            build = json.loads(public_read(SITE + 'data/build.json?plan=' + str(now().timestamp())))
-        except (OSError, ValueError):
-            build = {}
-        if build.get('archive_key') == key and build.get('edition_date') == clock().date().isoformat():
-            print('Saved edition matches the current public build')
-            return
-        health, _ = operations('health')
-        incident = health.get('open', {}).get('publication', {})
-        if incident.get('escalated_at') and incident.get('key') == key:
-            print('Automatic release is paused for this unresolved edition')
-            return
-    print(f'Building edition {key[:12]} in {mode} mode')
+    if os.getenv('BRIEF_EVENT_REASON') == 'newsroom' and not release_needed(key):
+        return
+    print(f'Building edition {key[:12]}')
     with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
         output.write('needed=true\n')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('stage', choices=['newsroom', 'release', 'plan'])
+    parser.add_argument('stage', choices=['newsroom', 'release', 'plan', 'enqueue'])
     globals()[parser.parse_args().stage]()

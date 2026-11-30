@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import time
 import urllib.error
+from urllib.parse import urlsplit
 
 from release_state import ROOT, SITE, github, now, operations, read, store_operations
 from same_day_policy import clock
@@ -116,6 +117,22 @@ def public_status():
         return dict(build, healthy=False, error=type(error).__name__)
 
 
+def external_heartbeat():
+    endpoint = os.getenv('BRIEF_EXTERNAL_HEALTH_URL')
+    if not endpoint:
+        return None
+    url = urlsplit(endpoint)
+    if url.scheme != 'https' or not (url.hostname or '').endswith('.workers.dev') or url.path != '/health':
+        return 'The configured external heartbeat URL is invalid'
+    try:
+        body = json.loads(public_read(endpoint))
+        if minutes(body.get('at'), now()) <= 25:
+            return None
+    except (OSError, ValueError):
+        pass
+    return 'The external monitoring heartbeat is older than 25 minutes or unavailable'
+
+
 def stage_incidents(state, findings, public, current):
     opened = state.setdefault('open', {})
     history = state.setdefault('history', [])
@@ -205,6 +222,9 @@ def main():
     news, releases = get_runs(NEWSROOM), get_runs(PUBLICATION)
     public = public_status()
     findings = signals(current, news, releases, desired, public, receipt, prior)
+    stale_monitor = external_heartbeat()
+    if stale_monitor:
+        findings['external_monitor'] = ('external_monitor', stale_monitor, None, {})
     actions, escalated, resolved = stage_incidents(prior, findings, public, current)
     store_operations('health', lambda _: prior)
     # Prioritise publishing work already saved. A second intervention can wait one check.

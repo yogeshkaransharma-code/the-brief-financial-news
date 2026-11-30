@@ -12,10 +12,6 @@ on:
       - 'data/articles.json'
       - 'scripts/build_public.py'
       - 'scripts/deploy_pages.py'
-  workflow_run:
-    workflows: ['The Financial Edition — hourly newsroom and site maintenance']
-    branches: [main]
-    types: [completed]
   workflow_dispatch:
     inputs:
       reason:
@@ -79,6 +75,7 @@ jobs:
         id: plan
         env:
           GH_TOKEN: ${{ github.token }}
+          BRIEF_EVENT_REASON: ${{ inputs.reason }}
         run: |
           if [[ "$BRIEF_RELEASE_MODE" == rollback ]]; then
             echo "needed=true" >> "$GITHUB_OUTPUT"
@@ -124,7 +121,7 @@ jobs:
         with:
           name: ${{ steps.name.outputs.artifact_name }}
           path: public
-          retention-days: 5
+          retention-days: 1
   deploy:
     needs: build
     if: needs.build.outputs.artifact_id != ''
@@ -187,6 +184,6 @@ jobs:
           path: |
             generated-drafts/deployment.json
             generated-drafts/live-verification.json
-            browser-evidence/
-          retention-days: 30
+            browser-evidence/result.json
+          retention-days: 7
           if-no-files-found: ignore

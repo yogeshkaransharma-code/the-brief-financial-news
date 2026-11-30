@@ -20,8 +20,8 @@ def assess(articles,report,now,publication=None,feeds=None,launch=None):
  # A single inaccessible publisher is a coverage warning. Total discovery,
  # model execution, missing reports and deployment failures remain actionable.
  if not report or not publication or pipeline_error:outcome='BLOCKED'
- elif selection in {'BLOCKED','BUDGET_PAUSED'} or report.get('active_quota_pause_until'):outcome='BLOCKED'
  elif new:outcome='PUBLISHED'
+ elif selection in {'BLOCKED','BUDGET_PAUSED'} or report.get('active_quota_pause_until'):outcome='BLOCKED'
  elif not (checked-failures>0 or feed_ok):outcome='BLOCKED'
  elif verified and selection not in {'NO_WORTHWHILE_NEWS'}:outcome='BLOCKED'
  elif not verified:
@@ -53,7 +53,7 @@ def assess(articles,report,now,publication=None,feeds=None,launch=None):
   condition = 'OK'
  return {'checked_at':now.isoformat(),'uk_date':clock(now).date().isoformat(),
   'outcome':outcome,'editorial_outcome':outcome,'technical_status':'SAVED' if new else 'ASSESSED',
-  'pipeline_condition':condition,'last_generated_at':now.isoformat() if report.get('metrics',{}).get('articles_drafted') else None,
+  'pipeline_condition':condition,'last_generated_at':report.get('last_generated_at'),
   'source_coverage_status':'PARTIAL' if errors else 'COMPLETE','launch_test':launch or {'result':'NOT_RUN'},
   'published_this_run':new,'genuine_same_day_articles':sum(published_same_day(a,now) for a in articles),
   'editorial_selection':report.get('editorial_selection',{'result':'NOT_RECORDED'}),

@@ -7,6 +7,7 @@ import tempfile
 import unittest
 import urllib.error
 
+from ai_cost_guard import CallBudget
 from ai_newsroom import same_development
 from deploy_pages import deploy, verified_artifact
 from recover_schedule import NEWSROOM, PUBLICATION, signals, stage_incidents
@@ -83,6 +84,17 @@ class RecoveryTest(unittest.TestCase):
         self.assertFalse(resolved)
         _, _, resolved = stage_incidents(state, {}, self.public, CLOCK + dt.timedelta(hours=2))
         self.assertEqual(resolved[0]['evidence']['public_run'], '15')
+
+    def test_remote_reservation_failure_prevents_unmetered_model_call(self):
+        ledger = {}
+        def fail_reservation(day, requests):
+            raise TimeoutError("Reservation unavailable")
+        def model(prompt):
+            self.fail("The model must not be called without recording its reservation")
+        budget = CallBudget(ledger, CLOCK, reserve=fail_reservation)
+        with self.assertRaises(TimeoutError):
+            budget.call(model, "fixture")
+        self.assertEqual(ledger['api_budget']['requests'], 1)
 
     def test_model_cooldown_does_not_restart_generation(self):
         for reason in ('MODEL_UNAVAILABLE', 'MODEL_CONFIGURATION', 'MODEL_QUOTA_PAUSE'):

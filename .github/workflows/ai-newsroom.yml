@@ -10,7 +10,7 @@ on:
     - cron: '11,41 * * * *'  # Two opportunities per hour; independent watchdog detects misses
 permissions:
   contents: write
-  actions: read
+  actions: write
 concurrency:
   group: financial-edition-newsroom
   cancel-in-progress: false
@@ -77,6 +77,8 @@ jobs:
           BRIEF_AI_PROVIDER: gemini
           GEMINI_MODEL: gemini-3.5-flash-lite
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BRIEF_DURABLE_BUDGET: '1'
+          GH_TOKEN: ${{ github.token }}
           BRIEF_GEMINI_DAILY_LIMIT: ${{ vars.GEMINI_FREE_DAILY_LIMIT }}
         run: python scripts/newsroom_v2.py
       - name: Publish complete source-based articles with date and duplicate controls
@@ -100,7 +102,7 @@ jobs:
         with:
           name: newsroom-evidence-${{ github.run_id }}-${{ github.run_attempt }}
           path: generated-drafts/
-          retention-days: 90
+          retention-days: 1
           if-no-files-found: warn
       - name: Validate provenance and generate today plus complete archive
         id: snapshot
@@ -133,6 +135,11 @@ jobs:
             done
             test "$saved" = true
           fi
+      - name: Hand the saved edition to the deployment-only workflow
+        if: steps.snapshot.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/release_state.py enqueue
       - name: Preserve the failure signal for targeted recovery
         if: always() && steps.health.outcome == 'success'
         run: |

@@ -306,6 +306,8 @@ def process(verified,*,root,out,checkpoints,ledger,meter,now,call,event,metrics,
             try:
                 article=article_from(raw,item,doc)
                 ready(item,doc,article);metrics['articles_drafted']+=1
+                from datetime import datetime, timezone
+                ledger['last_generated_at'] = datetime.now(timezone.utc).isoformat()
             except (ValueError,TypeError,KeyError) as error:
                 checkpoints.save(item,doc,status='unusable_response',reason=str(error))
                 event(item,'technical failure retained','writing',error);metrics['unusable_model_responses']+=1
