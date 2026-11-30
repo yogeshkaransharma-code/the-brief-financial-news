@@ -10,6 +10,7 @@ import urllib.error
 from ai_cost_guard import CallBudget
 from ai_newsroom import same_development
 from deploy_pages import deploy, verified_artifact
+from operational_report import join_verified_releases
 from recover_schedule import NEWSROOM, PUBLICATION, signals, stage_incidents
 from sector_relevance import in_sector_scope
 from site_design import desk_for
@@ -63,6 +64,13 @@ class RecoveryTest(unittest.TestCase):
         found = signals(CLOCK, [workflow()], [workflow(20, conclusion='failure')], self.desired, self.public, {}, {})
         self.assertEqual(found['publication'][2], PUBLICATION)
         self.assertNotIn('rollback_sha', found['publication'][3])
+
+    def test_historical_report_counts_only_verified_articles(self):
+        row = {'run_id': '5', 'published_this_run': 1, 'saved_article_ids': ['article']}
+        verify = {'run_id': '15', 'newsroom_run_id': '5', 'new_article_ids': ['article'], 'verified_at': stamp()}
+        forecasts = [dict(verify, rollback=True), dict(verify, verified_at=None), dict(verify, new_article_ids=[])]
+        self.assertNotIn('technical_status', join_verified_releases([row], forecasts)[0])
+        self.assertEqual(join_verified_releases([row], [verify])[0]['articles_visible_this_run'], 1)
 
     def test_confirmed_bad_deploy_uses_known_good_sha_after_two_checks(self):
         public = dict(self.public, healthy=False, run_id='16')

@@ -80,7 +80,13 @@ jobs:
           BRIEF_DURABLE_BUDGET: '1'
           GH_TOKEN: ${{ github.token }}
           BRIEF_GEMINI_DAILY_LIMIT: ${{ vars.GEMINI_FREE_DAILY_LIMIT }}
-        run: python scripts/newsroom_v2.py
+        run: |
+          if [[ -z "$GEMINI_API_KEY" ]]; then
+            echo "missing_configuration=true" >> "$GITHUB_OUTPUT"
+            echo "Gemini key is missing from the newsroom environment."
+            exit 1
+          fi
+          python scripts/newsroom_v2.py
       - name: Publish complete source-based articles with date and duplicate controls
         id: publisher
         continue-on-error: true
@@ -94,6 +100,7 @@ jobs:
         id: health
         if: always()
         env:
+          BRIEF_MODEL_CONFIGURATION: ${{ steps.writer.outputs.missing_configuration == 'true' }}
           BRIEF_PIPELINE_ERROR: ${{ steps.controls.outcome == 'failure' || steps.writer.outcome == 'failure' || steps.publisher.outcome == 'failure' || steps.discovery.outcome == 'failure' || steps.headlines.outcome == 'failure' || steps.hourly_desk.outcome == 'failure' }}
         run: python scripts/newsroom_health.py
       - name: Preserve source evidence and diagnostic reports
@@ -106,6 +113,8 @@ jobs:
           if-no-files-found: warn
       - name: Validate provenance and generate today plus complete archive
         id: snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python scripts/sync_fallback.py
           python scripts/release_state.py newsroom

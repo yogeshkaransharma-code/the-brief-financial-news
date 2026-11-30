@@ -9,11 +9,21 @@ state=json.loads(state_path.read_text()) if state_path.exists() else {}
 record={k:state.get(k) for k in ['run_id','event','run_url','editorial_outcome','published_this_run','publisher_links','discovery_headlines','source_coverage_status','fresh_source_candidates','verified_by_sector','ai_budget','pipeline_metrics','candidate_outcomes','source_fallbacks','publication_policy','independent_review','articles_ready_to_publish','technical_status','pipeline_condition']}
 record['commissioned_stories']=state.get('editorial_selection',{}).get('selected',[])
 record['checked_at'] = state['checked_at']
+from release_state import operations, read
+publication = read(root / 'generated-drafts/publication-report.json', {})
+record['saved_article_ids'] = [article['id'] for article in publication.get('published', [])]
 path=root/'data/run-history.json'
 try:history=json.loads(path.read_text())
 except (OSError,ValueError):history=[]
 history=[x for x in history if x.get('run_id')!=record.get('run_id')]
 history.append(record)
+from operational_report import join_verified_releases
+if os.getenv('GH_TOKEN'):
+ try:
+  releases, _ = operations('releases')
+  join_verified_releases(history, releases.get('recent_attempts', []))
+ except (OSError, ValueError) as error:
+  print('Release receipts temporarily unavailable for historical reporting:', type(error).__name__)
 from launch_acceptance import evaluate
 acceptance=evaluate(history)
 (root/'data/launch-acceptance.json').write_text(json.dumps(acceptance,ensure_ascii=False,indent=2)+'\n')

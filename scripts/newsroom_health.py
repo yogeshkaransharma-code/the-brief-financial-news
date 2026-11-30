@@ -40,7 +40,7 @@ def assess(articles,report,now,publication=None,feeds=None,launch=None):
  else:outcome='NO_QUALIFYING_NEWS'
  if not new and (launch or {}).get('result') in {'FAILED','HELD','STARTED'}:outcome='BLOCKED'
  errors=report.get('first_party_discovery_errors',[])+feeds.get('errors',[])
- condition = report.get('model_condition')
+ condition = 'MODEL_CONFIGURATION' if os.getenv('BRIEF_MODEL_CONFIGURATION') == 'true' else report.get('model_condition')
  if not condition and report.get('active_quota_pause_until'):
   condition = 'MODEL_QUOTA_PAUSE'
  if not condition and (not report or not publication or pipeline_error):

@@ -3,6 +3,28 @@ import collections
 import datetime as dt
 from same_day_policy import clock
 
+def join_verified_releases(history, releases):
+    receipts = {
+        row["newsroom_run_id"]: row for row in reversed(releases)
+        if row.get("newsroom_run_id") and row.get("verified_at") and not row.get("rollback")
+    }
+    for row in history:
+        saved = set(row.get("saved_article_ids", []))
+        receipt = receipts.get(row.get("run_id"))
+        if not receipt:
+            continue
+        visible = saved.intersection(receipt.get("new_article_ids", []))
+        if row.get("published_this_run") and len(visible) != row["published_this_run"]:
+            # A later re-deploy may be a no-op or an editorial hold. Do not
+            # overwrite earlier evidence or count held reports as public.
+            continue
+        row.update(technical_status="LIVE_VERIFIED", deployment="success", live_check="success",
+                   browser_check="success", articles_visible_this_run=len(visible),
+                   live_article_ids=sorted(visible), public_verified_at=receipt["verified_at"],
+                   deployment_run_id=receipt["run_id"])
+    return history
+
+
 def evaluate(history):
     days={};scheduled=[]
     for row in history:
