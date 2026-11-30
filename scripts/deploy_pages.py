@@ -8,12 +8,12 @@ import urllib.error
 import urllib.request
 
 
-def request(url, token, payload=None):
-    req = urllib.request.Request(url, data=json.dumps(payload).encode() if payload else None,
+def request(url, token, payload=None, *, method=None):
+    req = urllib.request.Request(url, data=json.dumps(payload).encode() if payload is not None else None, method=method,
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
                  "Content-Type": "application/json", "X-GitHub-Api-Version": "2022-11-28"})
     with urllib.request.urlopen(req, timeout=15) as response:
-        return json.load(response)
+        return json.load(response) if response.status != 204 else None
 
 
 def retry(read, attempts=6, sleep=time.sleep):

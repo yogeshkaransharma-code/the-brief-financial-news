@@ -65,7 +65,7 @@ def unsuitable_general_headline(title):
     return bool(OFF_TOPIC.search(title) or GENERAL_ONLY.search(title))
 
 
-def in_sector_scope(item, source_text=""):
+def in_sector_scope(item, source_text="", *, existing_archive=False):
     """Check the actual topic, not the publisher's broad finance reputation."""
     headline = str(item.get("source_title") or item.get("title") or "")
     article_title = str(item.get("title") or "")
@@ -73,6 +73,9 @@ def in_sector_scope(item, source_text=""):
     titles = headline + " " + article_title
     # A bank quoted about house prices, gambling or retail is still not
     # a banking story unless the headline concerns an actual financial product.
+    if not existing_archive and re.search(r'\b(?:winter energy (?:payments?|support)|council tax reduction)\b', titles, re.I) and not re.search(
+            r'\b(?:insurance|mortgages?|lending|banking|loans?|pensions?|investment|regulated payments?)\b', titles, re.I):
+        return False
     if OFF_TOPIC.search(titles) and not DIRECT_PRODUCT.search(titles):
         return False
     if SECTOR.search(titles):

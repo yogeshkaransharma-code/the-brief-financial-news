@@ -344,7 +344,19 @@ def same_development(first: dict, second: dict) -> bool:
     shared = a & b
     # Strong, cross-publisher overlap; a regulator's announcement and a BoE
     # account of the same SM&CR proposal are one development, not two stories.
-    return len(shared) >= 4 and len(shared) / min(len(a), len(b)) >= 0.55
+    if len(shared) >= 4 and len(shared) / min(len(a), len(b)) >= 0.55:
+        return True
+    # Same regulated institution and shared resolution event, even when one
+    # regulator uses the shorter wording “intention to enter administration”.
+    resolution = {'administration', 'liquidation', 'insolvency'}
+    if not shared & resolution:
+        return False
+    pattern = r"(?i)\b(?:bank|building society) ([a-z]{4,})\b"
+    names = [{name.lower() for name in re.findall(pattern, row['title'])}
+             for row in (first, second)]
+    if names[0] & names[1]:
+        return True
+    return len(shared - resolution - {'international', 'limited', 'group'}) >= 2
 
 
 def select_candidates(items: list[dict], limit: int = 12) -> list[dict]:

@@ -90,6 +90,18 @@ def desk_for(a):
     details=str(a.get("short",""))[:500]
     return "Insurance" if re.search(INSURANCE_TERMS,details,re.I) and not re.search(BANK_TERMS,details,re.I) else "Banking"
 
+def source_desk(item):
+    """Route new stories from the source headline's subject instead of feed branding."""
+    title = item.get('title', '')
+    insurance = re.search(r'(?i)\b(?:insurance|insurers?|reinsur\w*|underwrit\w*|policyholders?|syndicates?|annuit\w*)\b', title)
+    banking = re.search(r'(?i)\b(?:banking|banks?|mortgages?|lenders?|loans?|deposits?|building society|investment trusts?|asset managers?)\b', title)
+    if insurance and not banking:
+        return 'Insurance'
+    if banking and not insurance:
+        return 'Banking'
+    return desk_for(item)
+
+
 # A deliberately small editorial dictionary. Only unfamiliar financial-service
 # terms which actually occur in the story merit a glossary entry. Ordinary words
 # (premium, customer, profit, policy, VAT) are not jargon by default.

@@ -1,43 +1,36 @@
-name: Independent live publication health
+name: Publication pipeline watchdog
 on:
   workflow_dispatch:
-  # The primary twice-hourly publisher already verifies its own live deployment.
-  # Independent monitoring every two hours is a backup, not another
-  # two alerts per publisher run. Editorial holds do not fail this check.
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '8,18,28,38,48,58 * * * *'
+  workflow_run:
+    workflows: ['Publish saved Financial Edition']
+    branches: [main]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/public-site-health.yml']
 permissions:
-  contents: read
+  contents: write
   actions: write
+  issues: write
+concurrency:
+  group: financial-edition-watchdog
+  cancel-in-progress: false
 jobs:
-  live-reader:
+  watchdog:
+    name: Check pipeline and recover the affected stage
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 6
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Detect delayed, missing or failed newsroom cycles and recover
+      - name: Compare the repository, public website and workflow evidence
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/recover_schedule.py
-      - name: Verify live edition, full archive and monitoring freshness
-        run: python scripts/verify_live.py --monitor
-      - name: Install browser
-        if: github.event_name == 'workflow_dispatch'
-        run: |
-          python -m pip install playwright
-          python -m playwright install chromium --with-deps
-      - name: Inspect mobile and desktop reading experience
-        if: github.event_name == 'workflow_dispatch'
-        run: python scripts/verify_browser.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: independent-live-reader-evidence
-          path: browser-evidence/
-          retention-days: 30
-          if-no-files-found: warn
-
-

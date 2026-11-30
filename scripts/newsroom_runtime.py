@@ -18,7 +18,7 @@ from newsroom_batches import draft_batch, review_batch
 from newsroom_state import Checkpoints, atomic_json, classify, cooling, defer, identity, POLICY
 from publication_scope import source_lane
 from same_day_policy import clock
-from site_design import desk_for
+from site_design import source_desk
 from source_dates import verify_announcement
 from source_fallback import alternatives, search_alternatives
 from source_retrieval import Source, read_source
@@ -33,7 +33,9 @@ def run(root=None,now=None,*,discovery=discover,trace=find_originals,reader=read
     out.mkdir(parents=True,exist_ok=True);now=now or dt.datetime.now(dt.timezone.utc)
     events=[];metrics=Counter();checkpoints=Checkpoints(out)
     ledger_path=root/'data/newsroom-attempts.json';ledger=read_json(ledger_path,{'version':2,'sources':{}})
-    attempts=ledger.setdefault('sources',{});meter=CallBudget(ledger,now,path=ledger_path)
+    attempts = ledger.setdefault('sources', {})
+    daily = os.getenv('BRIEF_GEMINI_DAILY_LIMIT', '')
+    meter = CallBudget(ledger, now, path=ledger_path, per_day=max(1, int(daily) * 9 // 10) if daily else None)
     if ledger.get('sentence_segmenter')!=2:
         for url in list(attempts):
             if attempts[url].get('last_result')=='Incomplete evidence record':
@@ -64,7 +66,7 @@ def run(root=None,now=None,*,discovery=discover,trace=find_originals,reader=read
     # supply only; it never vetoes a credible publisher's own reporting.
     try:traced,trace_events=trace(items,now,limit=12,attempts=ledger.setdefault('research_leads',{}))
     except Exception as error:traced=[];trace_events=[{'result':'trace failed','reason':str(error)}]
-    existing=read_json(root/'data/articles.json',[]);published={canonical_url(a['url']) for a in existing}
+    existing=[a for a in read_json(root/'data/articles.json',[]) if isinstance(a,dict) and a.get('url') and a.get('title')];published={canonical_url(a['url']) for a in existing}
     retired=set(read_json(root/'data/retired-source-urls.json',{}).get('urls',[]))
     pool={}
     for raw in first+traced+items:
@@ -86,7 +88,7 @@ def run(root=None,now=None,*,discovery=discover,trace=find_originals,reader=read
             metrics['outside_uk_date']+=1;event(item,'excluded','eligibility','Discovery source date is outside the current edition window',source_date=item.get('dateISO'));continue
         if any(same_development(item,a) and a.get('dateISO')==item.get('dateISO') for a in existing):
             metrics['published_development']+=1;event(item,'duplicate','eligibility','Same development already published');continue
-        item['internal_category']=item.get('category');item['category']=desk_for(item)
+        item['internal_category']=item.get('category');item['category']=source_desk(item)
         candidates.append(item)
     metrics['fresh_relevant_candidates']=len(candidates)
     # Spend existing retrieval capacity on accessible UK developments first.
@@ -145,7 +147,7 @@ def run(root=None,now=None,*,discovery=discover,trace=find_originals,reader=read
             fallback_events.append({'source':item['url'],'alternatives_found':len(choices),'result':'No matching alternative in checked sources' if not choices else 'Alternative retrieval attempted'})
             for alt in choices:
                 if alt['url'] in seen or alt['url'] in published|retired:continue
-                alt=dict(alt,category=desk_for(alt),fallback_for=item['url'])
+                alt=dict(alt,category=source_desk(alt),fallback_for=item['url'])
                 other,doc,err,method=capture(alt)
                 if err:failure(other,'alternative_source',err);continue
                 if doc:
@@ -269,6 +271,7 @@ def run(root=None,now=None,*,discovery=discover,trace=find_originals,reader=read
       'candidates_by_sector':dict(Counter(i['category'] for i in candidates)),
       'verified_by_sector':dict(Counter(i['category'] for i,d in verified)),
       'editorial_selection':selection,'original_source_trace':trace_events,'source_fallbacks':fallback_events,
+      'model_condition':ledger.get('model_condition') if cooling({'retry_after':ledger.get('quota_pause_until')},now) else None,
       'active_quota_pause_until':ledger.get('quota_pause_until') if cooling({'retry_after':ledger.get('quota_pause_until')},now) else None,
       'items_checked':events}
     atomic_json(out/'run-report.json',report)

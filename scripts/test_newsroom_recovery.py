@@ -18,7 +18,6 @@ from source_dates import verify_announcement
 from newsroom_v2 import article_sentences
 from publish_autonomous import publish
 from newsroom_health import assess
-from recover_schedule import decision
 from source_fallback import alternatives
 from same_day_policy import source_issued_today, clock
 
@@ -113,10 +112,6 @@ def main():
  for stamp in ['2026-10-25T00:30:00Z','2026-10-25T01:30:00Z']:
   item={'dateISO':'2026-10-25','source_time_precision':'timestamp','source_published_at':stamp}
   assert source_issued_today(item,dt.datetime(2026,10,25,2,tzinfo=dt.timezone.utc))
- recent={'created_at':now.isoformat(),'status':'completed','conclusion':'failure','event':'schedule'}
- assert decision([recent],now)[0]
- assert not decision([dict(recent,status='in_progress')],now)[0]
- assert not decision([dict(recent,event='workflow_dispatch')]*2,now)[0]
- print('PASS: blocked source isolation, model failure recovery, source/draft reuse, batch reviews, real publisher, malformed-bundle isolation, dedupe, UK DST and schedule recovery')
+ print('PASS: blocked source isolation, model failure recovery, source/draft reuse, batch reviews, real publisher, malformed-bundle isolation, dedupe, and UK DST')
 
 if __name__=='__main__':main()

@@ -2,8 +2,30 @@ name: Publish saved Financial Edition
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/publish-site.yml']
+    paths:
+      - '.github/workflows/publish-site.yml'
+      - 'assets/**'
+      - 'index.html'
+      - 'about.html'
+      - 'data/publication-holds.json'
+      - 'data/editorial-context.json'
+      - 'data/articles.json'
+      - 'scripts/build_public.py'
+      - 'scripts/deploy_pages.py'
+  workflow_run:
+    workflows: ['The Financial Edition — hourly newsroom and site maintenance']
+    branches: [main]
+    types: [completed]
   workflow_dispatch:
+    inputs:
+      reason:
+        type: string
+        required: false
+        default: operator
+      rollback_sha:
+        description: Previously verified source SHA
+        type: string
+        required: false
 permissions: {}
 concurrency:
   group: the-brief-pages
@@ -18,28 +40,86 @@ jobs:
       artifact_id: ${{ steps.artifact.outputs.artifact_id }}
       artifact_name: ${{ steps.name.outputs.artifact_name }}
       source_sha: ${{ steps.name.outputs.source_sha }}
+      quarantine: ${{ steps.render.outputs.quarantine }}
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
+          fetch-depth: ${{ inputs.rollback_sha && '0' || '1' }}
           persist-credentials: false
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Select a previously verified revision for operator or automatic rollback
+        if: inputs.rollback_sha != ''
+        env:
+          ROLLBACK_SHA: ${{ inputs.rollback_sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$ROLLBACK_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$ROLLBACK_SHA" HEAD
+          python - <<'PY'
+          import os, sys
+          sys.path.insert(0, "scripts")
+          from release_state import operations
+          releases, _ = operations("releases")
+          candidates = releases.get("recent_attempts", []) + [releases.get("last_known_good", {})]
+          if not any(row.get("source_sha") == os.environ["ROLLBACK_SHA"] and row.get("verified_at") for row in candidates):
+              raise SystemExit("Rollback requires a publicly verified release receipt")
+          PY
+          git checkout --detach "$ROLLBACK_SHA"
+          echo "BRIEF_RELEASE_MODE=rollback" >> "$GITHUB_ENV"
       - name: Identify this build attempt
         id: name
         run: |
           echo "artifact_name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
           echo "source_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - run: python -m pip install -r scripts/requirements-newsroom.txt
+      - name: Check if the saved and public editions already match
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$BRIEF_RELEASE_MODE" == rollback ]]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          else
+            python scripts/release_state.py plan
+          fi
       - name: Validate saved reporting and render the full public site
+        id: render
+        if: steps.plan.outputs.needed == 'true'
         env:
           BRIEF_CF_ANALYTICS_TOKEN: '846ee3304ea145b6a4ba99d81a7e9761'
         run: |
-          python scripts/verify_approved_articles.py
           python scripts/build_public.py
           python scripts/verify_public.py
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          path = Path('generated-drafts/quarantined-articles.json')
+          rows = json.loads(path.read_text()) if path.exists() else []
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write('quarantine=' + json.dumps(rows, separators=(',', ':')) + '\n')
+          PY
+          if [[ "$BRIEF_RELEASE_MODE" == rollback ]]; then
+            python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          from datetime import datetime
+          path = Path('public/data/build.json')
+          build = json.loads(path.read_text())
+          archive = json.loads(Path('public/data/archive.json').read_text())
+          stories = json.loads(Path('public/data/articles.json').read_text())
+          encoded = json.dumps(archive, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
+          build.update(rollback=True, archive_key=hashlib.sha256(encoded).hexdigest(), archive_count=len(archive),
+                       edition_date=datetime.now(ZoneInfo('Europe/London')).date().isoformat(),
+                       lead_article=stories[0]['public_href'] if stories else None)
+          path.write_text(json.dumps(build) + '\n')
+          PY
+          fi
       - uses: actions/upload-pages-artifact@v5
+        if: steps.plan.outputs.needed == 'true'
         id: artifact
         with:
           name: ${{ steps.name.outputs.artifact_name }}
@@ -47,10 +127,11 @@ jobs:
           retention-days: 5
   deploy:
     needs: build
+    if: needs.build.outputs.artifact_id != ''
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
-      contents: read
+      contents: write
       actions: read
       pages: write
       id-token: write
@@ -60,7 +141,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: ${{ needs.build.outputs.source_sha }}
+          ref: main
           persist-credentials: false
       - uses: actions/setup-python@v6
         with:
@@ -71,6 +152,8 @@ jobs:
           merge-multiple: true
           path: release
       - name: Save the exact build and identify locally saved articles missing from public
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           mkdir public
           tar -xf release/artifact.tar -C public
@@ -88,8 +171,16 @@ jobs:
           python -m pip install playwright==1.65.2
           python -m playwright install chromium --with-deps
       - name: Verify mobile and desktop reader journeys
+        id: browser
         run: python scripts/verify_browser.py
-      - uses: actions/upload-artifact@v6
+      - name: Persist deployment and verified public timestamps
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRIEF_BROWSER_RESULT: ${{ steps.browser.outcome }}
+          BRIEF_QUARANTINE: ${{ needs.build.outputs.quarantine }}
+        run: python scripts/release_state.py release
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: publication-evidence-${{ github.run_id }}-${{ github.run_attempt }}

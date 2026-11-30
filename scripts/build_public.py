@@ -7,6 +7,7 @@ approved original articles, not the private RSS discovery feed or held drafts.
 from __future__ import annotations
 import html
 import json
+import os
 import re
 import unicodedata
 from pathlib import Path
@@ -33,33 +34,24 @@ def insert_once(page, old, replacement):
 
 
 def valid_articles():
-    records = json.loads((ROOT / "data/articles.json").read_text(encoding="utf-8"))
-    if not isinstance(records, list):
-        raise ValueError("Invalid article archive")
-    seen = set()
-    for a in records:
-        ident = a.get("id", "")
-        if not re.fullmatch(r"ai-[a-f0-9]{20}", ident) or ident in seen:
-            raise ValueError("Invalid or repeated article ID")
-        seen.add(ident)
-        if not (a.get("publication_method") == "autonomous"
-                and a.get("ai_assisted") is True
-                and str(a.get("editorial_status", "")).startswith("PUBLISHED:")
-                and a.get("url", "").startswith("https://")
-                and isinstance(a.get("blocks"), list)
-                and len(a["blocks"]) >= (1 if a.get('independent_review') is False else 2)):
-            raise ValueError("Unapproved or incomplete article in public build")
+    from newsroom_state import atomic_json
+    from verify_approved_articles import scan
+    records, quarantined = scan(ROOT)
+    if quarantined:
+        atomic_json(ROOT / 'generated-drafts/quarantined-articles.json', quarantined)
+        print(f"Quarantined {len(quarantined)} invalid saved record(s) without changing the ledger")
     # Preserve the full signed article ledger internally; never expose
     # unrelated overseas news on today's page, desks, archives or story URLs.
     from uk_market_scope import public_article_in_scope
     holds_path = ROOT / "data/publication-holds.json"
     holds = json.loads(holds_path.read_text(encoding="utf-8")) if holds_path.exists() else {}
-    if not isinstance(holds, dict) or set(holds) - seen or not all(isinstance(reason, str) and reason.strip() for reason in holds.values()):
+    if not isinstance(holds, dict) or not all(isinstance(reason, str) and reason.strip() for reason in holds.values()):
         raise ValueError("Invalid publication holds")
     scoped = [a for a in records if a["id"] not in holds and public_article_in_scope(a)]
     note_path=ROOT/"data/editorial-context.json"
     notes=json.loads(note_path.read_text(encoding="utf-8")).get("notes",{}) if note_path.exists() else {}
-    if not isinstance(notes,dict) or set(notes)-{a["id"] for a in records}:
+    known_ids = {a["id"] for a in records} | {q["id"] for q in quarantined}
+    if not isinstance(notes,dict) or set(notes)-known_ids:
         raise ValueError("Invalid public editorial context")
     enriched=[]
     for a in scoped:
@@ -376,6 +368,7 @@ def sources_page():
 
 def build():
     archive = valid_articles()
+    from verify_approved_articles import fingerprint
     from home_reporting import homepage_articles
     selected, showing_earlier = homepage_articles(archive)
     from same_day_policy import source_issued_today
@@ -473,7 +466,17 @@ def build():
     (OUT/'sources.html').write_text(sources_page(),encoding='utf-8')
     import os,subprocess
     source_sha=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
-    (OUT/'data/build.json').write_text(json.dumps({'run_id':os.getenv('GITHUB_RUN_ID','local'),'source_sha':source_sha,'built_at':dt.datetime.now(dt.timezone.utc).isoformat()})+'\n')
+    (OUT/'data/build.json').write_text(json.dumps({
+        'run_id': os.getenv('GITHUB_RUN_ID', 'local'),
+        'run_attempt': os.getenv('GITHUB_RUN_ATTEMPT', '1'),
+        'source_sha': source_sha,
+        'built_at': dt.datetime.now(dt.timezone.utc).isoformat(),
+        'edition_date': clock().date().isoformat(),
+        'archive_key': fingerprint(archive),
+        'archive_count': len(archive),
+        'lead_article': story_href(records[0]) if records else None,
+        'rollback': os.getenv('BRIEF_RELEASE_MODE') == 'rollback',
+    })+'\n')
     (OUT / "about.html").write_text((ROOT / "about.html").read_text(encoding="utf-8"), encoding="utf-8")
     (OUT / "data/articles.json").write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (OUT / "data/archive.json").write_text(json.dumps(archive,ensure_ascii=False,indent=2)+"\n")

@@ -26,6 +26,7 @@ checks.insert(-1,['test_uk_market_scope.py'])
 checks.insert(-1,['home_reporting.py'])
 checks.insert(-1,['sector_relevance.py'])
 checks.insert(-1,['newsroom_health.py','--self-test'])
+checks.insert(-1,['test_publication_recovery.py'])
 for c in checks:
     subprocess.run([sys.executable,str(root/'scripts'/c[0])]+c[1:],check=True,cwd=root)
 print('OFFLINE_CHECKS_PASSED:',len(checks))

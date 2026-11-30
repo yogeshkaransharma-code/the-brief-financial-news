@@ -21,7 +21,7 @@ def probe():
     from build_public import article_body, story_href, valid_articles
     artifact = ROOT / 'public'
     build_file = artifact / 'data/build.json'
-    built = json.loads(build_file.read_text()) if build_file.exists() and '--monitor' not in sys.argv else None
+    built = json.loads(build_file.read_text()) if build_file.exists() and (os.getenv('GITHUB_ACTIONS') == 'true' or '--artifact' in sys.argv) and '--monitor' not in sys.argv else None
     artifact_clock = dt.datetime.fromisoformat(built['built_at']) if built else None
     canonical = valid_articles() if not built else json.loads((artifact / 'data/archive.json').read_text())
     expected, earlier = homepage_articles(canonical, artifact_clock)
@@ -30,7 +30,7 @@ def probe():
     failure='No response'
     for attempt in range(6):
         try:
-            token='?check='+str(int(time.time()))
+            token='?check='+str(time.time_ns())
             home=read(SITE+token)
             current_home=re.sub(r'<section id="launch-edition".*?</section>','',home,flags=re.S)
             if 'id="launch-edition"' in home:assert 'Prepared retrospectively; actual publication times' in home
@@ -91,8 +91,6 @@ def probe():
             assert 'id="publisher-desk"' not in home,'External publisher headline panel is still live'
             assert state.get('outcome') in {'PUBLISHED','NO_QUALIFYING_NEWS','BLOCKED','DEGRADED'},'Unknown newsroom outcome'
             if '--monitor' in sys.argv:
-                age=dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(state['checked_at'])
-                assert age<dt.timedelta(hours=3),'Newsroom monitoring stale for more than three hours'
                 if state['outcome'] in {'BLOCKED','DEGRADED'}:
                     # Genuine editorial issues remain visible in status, history
                     # and Action summaries. Do not mark a healthy LIVE site as

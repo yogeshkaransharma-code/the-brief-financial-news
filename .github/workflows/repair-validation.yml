@@ -3,7 +3,10 @@ on:
   push:
     branches: ['repair/**']
   pull_request:
-    paths: ['scripts/**', 'data/source-registry.json', '.github/workflows/**']
+    paths: ['scripts/**', 'data/**', '.github/**', 'operations/cloudflare/**']
+  workflow_dispatch:
+  schedule:
+    - cron: '27 5 * * 1'
 permissions:
   contents: read
 jobs:
@@ -11,12 +14,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python -m pip install -r scripts/requirements-newsroom.txt
+      - run: python -m pip check
       - run: python scripts/run_checks.py
+      - run: node --test operations/cloudflare/worker.test.mjs
+      - name: Check Python supply-chain advisories
+        if: github.event_name == 'schedule'
+        run: |
+          python -m pip install pip-audit
+          python -m pip_audit -r scripts/requirements-newsroom.txt --progress-spinner off
       - run: |
           python scripts/build_public.py
           python scripts/verify_public.py

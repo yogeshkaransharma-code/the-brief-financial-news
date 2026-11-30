@@ -96,9 +96,9 @@ def uk_market_reason(item, source_text=""):
         return "UK financial authority publication"
     # A negated comparison is not an assertion that the UK product is affected.
     evidence=re.sub(r"(?i)\bnot (?:UK|British|United Kingdom)\b[^.!?\n]*","",text)
-    if UK_POLICY.search(evidence):
-        return "UK financial product, pensions or fiscal policy"
-    if FOREIGN_HEADLINE.search(title):
+    local_us_insurance = host == 'insurancejournal.com' and bool(re.match(
+        r'/news/(?:east|midwest|southeast|southcentral|west)/', urlsplit(str(item.get('url') or '')).path))
+    if FOREIGN_HEADLINE.search(title) or local_us_insurance:
         # Read every paragraph. Foreign news is eligible when the source
         # describes activity involving UK markets, businesses or customers.
         for paragraph in re.split(r"\n+",evidence):
@@ -107,6 +107,8 @@ def uk_market_reason(item, source_text=""):
             if FOREIGN_UK_IMPACT.search(paragraph) and FOREIGN_UK_ACTION.search(paragraph):
                 return "Overseas development involving UK financial markets or businesses"
         return ""
+    if UK_POLICY.search(evidence):
+        return "UK financial product, pensions or fiscal policy"
     if UK.search(evidence):
         return "UK financial subject established in the full source"
     if host in UK_SPECIALIST_HOSTS and not FOREIGN_HEADLINE.search(evidence[:600]):
@@ -126,8 +128,9 @@ def public_article_in_scope(article):
     blocks=article.get("blocks") or []
     body=" ".join(str(x[1]) for x in blocks if isinstance(x,list) and len(x)>1)
     from sector_relevance import in_sector_scope
-    if not in_sector_scope(article,body):return False
-    if article.get('uk_market_basis'):return True  # UK relevance established before writing.
+    if not in_sector_scope(article,body,existing_archive=True):return False
+    if article.get('uk_market_basis'):
+        return True  # UK relevance was established and recorded at the source gate.
     return in_uk_scope(article,body)
 
 # Discovery priority is NOT editorial approval. Headlines from recognised UK

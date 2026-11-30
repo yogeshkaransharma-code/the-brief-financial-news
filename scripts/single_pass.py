@@ -277,9 +277,26 @@ def process(verified,*,root,out,checkpoints,ledger,meter,now,call,event,metrics,
                     event(item,'technical failure retained','writing',error)
                 else:failure(item,'writing',error)
             from ai_newsroom import GeminiAPIError
-            if isinstance(error,GeminiAPIError) and error.status==429:
+            if isinstance(error, GeminiAPIError):
+                import datetime as dt
                 from newsroom_v2 import next_quota_check
-                ledger['quota_pause_until']=next_quota_check('daily limit' if error.daily else str(error),now).isoformat()
+                if error.status == 429:
+                    resume = next_quota_check('daily limit' if error.daily else str(error), now)
+                    if error.retry_seconds:
+                        resume = max(resume, now + dt.timedelta(seconds=min(error.retry_seconds, 86400)))
+                    condition = 'MODEL_QUOTA_PAUSE'
+                elif error.status in {400, 401, 403, 404}:
+                    resume, condition = now + dt.timedelta(hours=6), 'MODEL_CONFIGURATION'
+                elif error.status >= 500:
+                    resume, condition = now + dt.timedelta(minutes=15), 'MODEL_UNAVAILABLE'
+                else:
+                    resume, condition = now + dt.timedelta(minutes=30), 'MODEL_UNAVAILABLE'
+                ledger['quota_pause_until'] = resume.isoformat()
+                ledger['model_condition'] = condition
+            elif isinstance(error, (TimeoutError, OSError)):
+                import datetime as dt
+                ledger['quota_pause_until'] = (now + dt.timedelta(minutes=15)).isoformat()
+                ledger['model_condition'] = 'MODEL_UNAVAILABLE'
             persist();break  # No same-run automatic model retries.
         rows=response.get('articles',[]) if isinstance(response,dict) else []
         for i,(item,doc) in enumerate(batch):

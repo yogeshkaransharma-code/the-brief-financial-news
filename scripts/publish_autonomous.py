@@ -15,7 +15,7 @@ import re
 from urllib.parse import urlsplit
 from editorial_gate import check
 from newsroom_v2 import canonical
-from verify_approved_articles import validate as verify_feed
+from verify_approved_articles import scan, validate_article
 from same_day_policy import source_issued_today, clock, date_in_uk
 from publication_scope import source_lane
 from source_retrieval import permitted
@@ -156,8 +156,12 @@ def publish(root=ROOT, folder=None, dry_run=False, *, edition_date=None):
     existing=json.loads(article_path.read_text(encoding="utf-8"))
     if not isinstance(existing,list):
         raise ValueError("Article feed must be a list")
-    seen_id={x.get("id") for x in existing}
-    seen_url={x.get("url") for x in existing}
+    valid, _ = scan(root)
+    seen_id = {x.get("id") for x in valid}
+    from media_sources import canonical_url
+    from ai_newsroom import same_development
+    from newsroom_state import atomic_json
+    seen_url = {canonical_url(x["url"]) for x in valid}
     retired_file=root/"data/retired-source-urls.json"
     retired_urls=set(json.loads(retired_file.read_text(encoding="utf-8")).get("urls",[])) if retired_file.exists() else set()
     report={"policy":'retrospective-launch-2026-10-24-v1' if edition_date else POLICY_VERSION,"tested":0,"published":[],"held":[],"mode":"dry_run" if dry_run else "active"}
@@ -174,13 +178,15 @@ def publish(root=ROOT, folder=None, dry_run=False, *, edition_date=None):
         if a.get("url") in retired_urls:
             report["held"].append({"id":aid,"reason":["Source belongs to reset legacy edition; publication forbidden"]})
             continue
-        if aid in seen_id or a.get("url") in seen_url:
+        if aid in seen_id or (a.get("url") and canonical_url(a["url"]) in seen_url):
             # Recovery can restore previously published JSON. It is not a
             # new editorial hold, and should not travel to the next run.
             if not dry_run:file.unlink(missing_ok=True)
             continue
         try:reasons=eligible(bundle,edition_date=edition_date)
         except (ValueError,KeyError,TypeError,IndexError) as error:reasons=['Invalid saved evidence bundle: '+str(error)]
+        if not reasons and any(a.get('dateISO') == prior.get('dateISO') and same_development(a, prior) for prior in valid):
+            reasons = ['Substantially overlapping coverage of a development already saved for this edition']
         if reasons:
             report["held"].append({"id":aid,"reason":reasons})
             from same_day_policy import source_recent
@@ -237,14 +243,19 @@ def publish(root=ROOT, folder=None, dry_run=False, *, edition_date=None):
             review_record['editor_notes']='User-authorised reconstruction of Saturday 24 October from 6am UK. Actual publication timestamp retained; every statement separately machine-screened against the captured original.'
         if not dry_run:
             audit_path.mkdir(parents=True,exist_ok=True)
-            (audit_path/(aid+".json")).write_text(json.dumps(review_record,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-            existing.insert(0,item)
+            approval = audit_path / (aid + ".json")
+            if approval.exists() and any(isinstance(row, dict) and row.get("id") == aid for row in existing):
+                report["held"].append({"id": aid, "reason": ["Previously saved identity is quarantined and requires explicit editorial correction"]})
+                continue
+            atomic_json(approval, review_record)
+            validate_article(item, root / "data")
+            existing.insert(0, item)
+            valid.append(item)
         report["published"].append({"id":aid,"title":item["title"],"url":item["url"]})
         seen_id.add(aid)
-        seen_url.add(item["url"])
+        seen_url.add(canonical_url(item["url"]))
     if not dry_run and report["published"]:
-        article_path.write_text(json.dumps(existing,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-        verify_feed(root)
+        atomic_json(article_path, existing)
     print("AUTONOMOUS_REPORT: "+json.dumps(report,ensure_ascii=False))
     return report
 

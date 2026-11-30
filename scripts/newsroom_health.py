@@ -40,8 +40,20 @@ def assess(articles,report,now,publication=None,feeds=None,launch=None):
  else:outcome='NO_QUALIFYING_NEWS'
  if not new and (launch or {}).get('result') in {'FAILED','HELD','STARTED'}:outcome='BLOCKED'
  errors=report.get('first_party_discovery_errors',[])+feeds.get('errors',[])
+ condition = report.get('model_condition')
+ if not condition and report.get('active_quota_pause_until'):
+  condition = 'MODEL_QUOTA_PAUSE'
+ if not condition and (not report or not publication or pipeline_error):
+  condition = 'PIPELINE_FAILURE'
+ if not condition and not (checked-failures>0 or feed_ok):
+  condition = 'SOURCE_UNAVAILABLE'
+ if not condition and outcome == 'BLOCKED':
+  condition = 'EDITORIAL_HOLD'
+ if not condition:
+  condition = 'OK'
  return {'checked_at':now.isoformat(),'uk_date':clock(now).date().isoformat(),
-  'outcome':outcome,'editorial_outcome':outcome,'technical_status':'AWAITING_LIVE_VERIFICATION',
+  'outcome':outcome,'editorial_outcome':outcome,'technical_status':'SAVED' if new else 'ASSESSED',
+  'pipeline_condition':condition,'last_generated_at':now.isoformat() if report.get('metrics',{}).get('articles_drafted') else None,
   'source_coverage_status':'PARTIAL' if errors else 'COMPLETE','launch_test':launch or {'result':'NOT_RUN'},
   'published_this_run':new,'genuine_same_day_articles':sum(published_same_day(a,now) for a in articles),
   'editorial_selection':report.get('editorial_selection',{'result':'NOT_RECORDED'}),
@@ -83,7 +95,7 @@ def main():
  (ROOT/'data/status.json').write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
  if os.getenv('GITHUB_OUTPUT'):
   with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('outcome='+state['outcome']+'\nnew_articles='+str(state['published_this_run'])+'\n')
- summary='## Editorial result: '+state['outcome']+'\n\nDeployment and full live reading checks follow this assessment.\n\n| Measure | Result |\n|---|---|\n'
+ summary='## Editorial result: '+state['outcome']+'\n\nPublic deployment and checks are recorded by the publishing workflow.\n\n| Measure | Result |\n|---|---|\n'
  for k in ['published_this_run','discovery_headlines','primary_indexes_checked','primary_index_failures','feeds_working','feed_failures','fresh_source_candidates','verified_original_candidates','articles_commissioned','articles_held','machine_screened','source_coverage_status']:
   summary+='| '+k.replace('_',' ')+' | '+str(state[k])+' |\n'
  summary+='\nModel requests: '+json.dumps(state['ai_budget'])+'\n'
