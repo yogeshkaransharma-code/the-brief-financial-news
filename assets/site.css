@@ -1327,3 +1327,82 @@ body.tb-reading-page .tb-story-main > .tb-glossary dd,
 body.tb-home .article-content > .tb-glossary dd{
   font:400 14px/1.6 var(--sans);color:#465057;margin:3px 0 0;
 }
+
+/* Client Brief. The homepage layout and article controls sit outside this block. */
+.client-brief {
+  margin: 3rem 0 0;
+  padding-top: 1.15rem;
+  border-top: 2px solid var(--tb-editorial-wine);
+}
+.client-brief h2 {
+  margin: 0;
+  color: var(--tb-editorial-ink);
+  font: 700 clamp(2rem, 3.6vw, 2.85rem)/1.12 var(--display);
+  letter-spacing: -.02em;
+}
+.client-brief-scenario {
+  margin: .4rem 0 1.15rem;
+  color: #504745;
+  font-size: 1rem;
+}
+.client-brief-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.client-brief-card {
+  --client-brief-accent: var(--tb-editorial-wine);
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1rem, 2.2vw, 1.65rem);
+  border: 1px solid var(--tb-editorial-rule);
+  border-top: 3px solid var(--client-brief-accent);
+  background: #fffaf5;
+}
+.client-brief-card-banking {
+  --client-brief-accent: var(--tb-editorial-blue);
+}
+.client-brief-desk {
+  margin: 0 0 .55rem;
+  color: var(--client-brief-accent);
+  font-size: .875rem;
+  font-weight: 750;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.client-brief-card h3 {
+  margin: 0 0 .7rem;
+  color: var(--tb-editorial-ink);
+  font: 650 clamp(1.45rem, 2.45vw, 1.85rem)/1.17 var(--display);
+}
+.client-brief-question {
+  margin: 0 0 1rem;
+  color: #4d4342;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.client-brief-question strong {
+  display: block;
+  margin-bottom: .2rem;
+  font-size: .875rem;
+}
+.client-brief-card a {
+  align-self: stretch;
+  margin-top: auto;
+  padding-top: .65rem;
+  border-top: 1px solid var(--tb-editorial-rule);
+  color: var(--client-brief-accent);
+  font-size: .9rem;
+  font-weight: 700;
+  text-underline-offset: .2em;
+}
+.client-brief-card a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+@media (max-width: 680px) {
+  .client-brief { margin-top: 2rem; }
+  .client-brief-grid { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+}
