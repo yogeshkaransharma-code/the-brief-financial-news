@@ -46,6 +46,11 @@ def matches_saved_edition(desired, served):
                 served.get('newsroom_archive_key') == key)
 
 
+def same_release_attempt(public, record):
+    return bool(public.get('run_id') and str(public['run_id']) == str(record.get('run_id')) and
+                str(public.get('run_attempt', '1')) == str(record.get('attempt', '1')))
+
+
 def signals(current, news, releases, desired, public, receipt, prior):
     latest_news, latest_release = (rows[0] if rows else {} for rows in (news, releases))
     age = minutes(latest_news.get('created_at'), current)
@@ -65,7 +70,7 @@ def signals(current, news, releases, desired, public, receipt, prior):
                                 and condition != 'MODEL_CONFIGURATION' else None, {})
     key = desired.get('archive_key')
     last_attempt = receipt.get('latest_attempt', {})
-    latest_live_failed = (str(public.get('run_id')) == str(last_attempt.get('run_id')) and
+    latest_live_failed = (same_release_attempt(public, last_attempt) and
                           last_attempt.get('deployed_at') and not last_attempt.get('public_http_at'))
     failed_release = known_failure(latest_release)
     overdue_active = [row for row in news if row['status'] in ACTIVE and minutes(row.get('created_at'), current) >= 65]
@@ -80,7 +85,7 @@ def signals(current, news, releases, desired, public, receipt, prior):
     edition_day = clock(current).date().isoformat()
     handover_due = clock(current).hour > 0 or clock(current).minute >= 25
     expected = not matches_saved_edition(desired, public)
-    is_verified = public.get('healthy') and str(public.get('run_id')) == str(receipt.get('last_known_good', {}).get('run_id'))
+    is_verified = public.get('healthy') and same_release_attempt(public, receipt.get('last_known_good', {}))
     if deployment_active and 'publication' in prior.get('open', {}):
         incident = prior['open']['publication']
         findings['publication'] = (key or incident['key'], 'Waiting for deployment and public verification', None, {})

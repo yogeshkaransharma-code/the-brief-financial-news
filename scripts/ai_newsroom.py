@@ -337,7 +337,25 @@ def story_terms(title: str) -> set[str]:
             if w not in ignore}
 
 
+def aon_insurance_market_report(article):
+    blocks = article.get('blocks')
+    first = blocks[0] if isinstance(blocks, list) and blocks else None
+    first_section = first[1] if isinstance(first, (list, tuple)) and len(first) == 2 else ''
+    lead = ' '.join(str(text or '') for text in (article.get('title'), article.get('short'), first_section))
+    if not re.search(r"(?i)\bAon\b.{0,35}Global Insurance Markets? Insights", lead):
+        return None
+    quarter = re.search(r"(?i)\bQ([1-4])\b|\b(first|second|third|fourth) quarter\b", lead)
+    year = str(article.get('dateISO', ''))[:4]
+    if not quarter or not year.isdigit():
+        return None
+    ordinal = {'first': '1', 'second': '2', 'third': '3', 'fourth': '4'}
+    return year, quarter[1] or ordinal[quarter[2].lower()]
+
+
 def same_development(first: dict, second: dict) -> bool:
+    report = aon_insurance_market_report(first)
+    if report and report == aon_insurance_market_report(second):
+        return True
     a, b = story_terms(first["title"]), story_terms(second["title"])
     if not a or not b:
         return False

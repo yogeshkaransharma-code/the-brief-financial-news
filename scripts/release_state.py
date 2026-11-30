@@ -113,7 +113,8 @@ def release():
     except ValueError:
         ids, quarantined = [], []
     record = {
-        'run_id': os.environ['GITHUB_RUN_ID'], 'attempt': os.environ['GITHUB_RUN_ATTEMPT'],
+        'run_id': os.environ['GITHUB_RUN_ID'], 'attempt': build.get('run_attempt', os.environ['GITHUB_RUN_ATTEMPT']),
+        'job_attempt': os.environ['GITHUB_RUN_ATTEMPT'],
         'source_sha': build.get('source_sha'), 'archive_key': build.get('archive_key'),
         'newsroom_run_id': build.get('newsroom_run_id'),
         'rollback': build.get('rollback', False), 'at': now().isoformat(),

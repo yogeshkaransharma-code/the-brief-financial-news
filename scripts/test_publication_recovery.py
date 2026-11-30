@@ -171,6 +171,17 @@ class RecoveryTest(unittest.TestCase):
         self.assertEqual(desk_for({'title': 'Government drops plans for statutory actuarial regulation reform',
                                   'category': 'Banking'}), 'Insurance')
 
+    def test_different_publishers_cover_the_same_quarterly_aon_report(self):
+        article = {'title': 'UK commercial insurance market softens as D&O claims rise', 'dateISO': '2026-11-30',
+                   'blocks': [['Pricing', "Aon's Q3 2026 Global Insurance Market Insights report shows price reductions."]]}
+        duplicate = {'title': 'UK insurance buyers secure major rate reductions in Q3, Aon reports',
+                     'dateISO': '2026-11-30',
+                     'blocks': [['Pricing', "Aon's Global Insurance Markets Insights Report covers the third quarter."]]}
+        next_quarter = dict(duplicate, title='Aon reports on Q4 pricing', blocks=[['Pricing',
+                            "Aon's Global Insurance Market Insights Report covers the fourth quarter."]])
+        self.assertTrue(same_development(article, duplicate))
+        self.assertFalse(same_development(article, next_quarter))
+
     def test_failed_bank_resolution_cross_source_and_scope(self):
         self.assertTrue(same_development(
             {'title': 'HM Treasury and Bank of England set out administration steps for Bank Sepah International'},
