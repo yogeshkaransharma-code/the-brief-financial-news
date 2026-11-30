@@ -475,6 +475,9 @@ def build():
     (OUT/'sources.html').write_text(sources_page(),encoding='utf-8')
     import os,subprocess
     source_sha=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
+    newsroom_receipt = ROOT / 'data/edition-head.json'
+    newsroom = json.loads(newsroom_receipt.read_text()) if newsroom_receipt.exists() else {}
+
     (OUT/'data/build.json').write_text(json.dumps({
         'run_id': os.getenv('GITHUB_RUN_ID', 'local'),
         'run_attempt': os.getenv('GITHUB_RUN_ATTEMPT', '1'),
@@ -482,6 +485,8 @@ def build():
         'built_at': dt.datetime.now(dt.timezone.utc).isoformat(),
         'edition_date': clock().date().isoformat(),
         'archive_key': fingerprint(archive),
+        'newsroom_run_id': newsroom.get('newsroom_run_id'),
+        'newsroom_archive_key': newsroom.get('archive_key'),
         'archive_count': len(archive),
         'lead_article': story_href(records[0]) if records else None,
         'rollback': os.getenv('BRIEF_RELEASE_MODE') == 'rollback',

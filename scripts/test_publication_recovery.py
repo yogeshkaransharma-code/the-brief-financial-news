@@ -53,6 +53,12 @@ class RecoveryTest(unittest.TestCase):
         self.assertEqual(set(found), {'publication'})
         self.assertEqual(found['publication'][2:], (PUBLICATION, {'reason': 'recovery'}))
 
+    def test_verified_correction_matches_the_same_newsroom_checkpoint(self):
+        desired = dict(self.desired, newsroom_run_id='21')
+        served = dict(self.public, archive_key='corrected', newsroom_run_id='21', newsroom_archive_key='new')
+        self.assertFalse(signals(CLOCK, [workflow()], [], desired, served, {}, {}))
+        self.assertIn('publication', signals(CLOCK, [workflow()], [], desired, dict(served, rollback=True), {}, {}))
+
     def test_run_failure_uses_saved_edition_even_without_deployment_receipt(self):
         found = signals(CLOCK, [workflow()], [workflow(20, conclusion='failure')], self.desired, self.public, {}, {})
         self.assertEqual(found['publication'][2], PUBLICATION)

@@ -43,3 +43,9 @@ test("a dead external scheduler exposes a stale health response", async () => {
   const response = await worker.fetch(new Request("https://watchdog.example.workers.dev/health"), { STATE });
   assert.equal(response.status, 503);
 });
+
+test("an editorial correction does not repeatedly redeploy the same saved checkpoint", () => {
+  const manifest = { ...healthy.manifest, archive_key: "corrected", newsroom_run_id: "55", newsroom_archive_key: "abc" };
+  const result = assess({ ...healthy, manifest, head: { ...healthy.head, newsroom_run_id: "55" } });
+  assert.deepEqual(result, { publicHealthy: true, reasons: [], wake: false });
+});

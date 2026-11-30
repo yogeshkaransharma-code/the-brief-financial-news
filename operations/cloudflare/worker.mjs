@@ -14,7 +14,9 @@ export function assess({ manifest, homepage, head, primary, runs, current }) {
     homepage.includes("archive.html"));
   const reasons = [];
   if (!publicHealthy) reasons.push("public_probe_failed");
-  if (head?.archive_key && head.archive_key !== manifest?.archive_key) reasons.push("saved_public_mismatch");
+  const sameCheckpoint = !manifest?.rollback && head?.newsroom_run_id &&
+    head.newsroom_run_id === manifest?.newsroom_run_id && head.archive_key === manifest?.newsroom_archive_key;
+  if (head?.archive_key && head.archive_key !== manifest?.archive_key && !sameCheckpoint) reasons.push("saved_public_mismatch");
   if (age(primary?.last_check, current) > 25) reasons.push("github_watchdog_heartbeat_stale");
   if (age(head?.last_editorial_assessment, current) >= 65) reasons.push("newsroom_assessment_overdue");
   const failed = latest && ["failure", "timed_out", "startup_failure"].includes(latest.conclusion);

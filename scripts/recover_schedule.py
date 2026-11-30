@@ -35,6 +35,17 @@ def known_failure(run):
     return run.get('conclusion') in FAILED
 
 
+def matches_saved_edition(desired, served):
+    key = desired.get('archive_key')
+    if not key or key == served.get('archive_key'):
+        return True
+    # A source-verified manual correction can change the public checksum
+    # while carrying the same saved newsroom checkpoint.
+    return bool(not served.get('rollback') and desired.get('newsroom_run_id') and
+                served.get('newsroom_run_id') == desired['newsroom_run_id'] and
+                served.get('newsroom_archive_key') == key)
+
+
 def signals(current, news, releases, desired, public, receipt, prior):
     latest_news, latest_release = (rows[0] if rows else {} for rows in (news, releases))
     age = minutes(latest_news.get('created_at'), current)
@@ -68,7 +79,7 @@ def signals(current, news, releases, desired, public, receipt, prior):
         findings['newsroom'] = (incident['key'], 'Waiting for the newsroom recovery assessment', None, {})
     edition_day = clock(current).date().isoformat()
     handover_due = clock(current).hour > 0 or clock(current).minute >= 25
-    expected = bool(key and key != public.get('archive_key'))
+    expected = not matches_saved_edition(desired, public)
     is_verified = public.get('healthy') and str(public.get('run_id')) == str(receipt.get('last_known_good', {}).get('run_id'))
     if deployment_active and 'publication' in prior.get('open', {}):
         incident = prior['open']['publication']
