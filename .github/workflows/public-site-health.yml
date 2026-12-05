@@ -4,7 +4,10 @@ on:
   schedule:
     - cron: '8,18,28,38,48,58 * * * *'
   workflow_run:
-    workflows: ['Publish saved Financial Edition', 'Independent publisher coverage audit — no model requests']
+    workflows:
+      - 'Publish saved Financial Edition'
+      - 'Independent publisher coverage audit — no model requests'
+      - 'The Financial Edition — hourly newsroom and site maintenance'
     branches: [main]
     types: [completed]
   push:
@@ -14,11 +17,13 @@ permissions:
   contents: write
   actions: write
   issues: write
-concurrency:
-  group: financial-edition-watchdog
-  cancel-in-progress: false
 jobs:
   watchdog:
+    concurrency:
+      group: financial-edition-watchdog
+      cancel-in-progress: false
+    outputs:
+      model_check_at: ${{ steps.check.outputs.model_check_at }}
     name: Check pipeline and recover the affected stage
     runs-on: ubuntu-latest
     timeout-minutes: 6
@@ -31,7 +36,29 @@ jobs:
         with:
           python-version: '3.12'
       - name: Compare the repository, public website and workflow evidence
+        id: check
         env:
           GH_TOKEN: ${{ github.token }}
           BRIEF_EXTERNAL_HEALTH_URL: ${{ vars.BRIEF_EXTERNAL_HEALTH_URL }}
         run: python scripts/recover_schedule.py
+
+  provider-cooldown:
+    needs: watchdog
+    if: needs.watchdog.outputs.model_check_at != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      actions: write
+    concurrency:
+      group: financial-edition-provider-cooldown
+      cancel-in-progress: false
+    steps:
+      - name: Recheck pipeline after the temporary writing-service outage
+        env:
+          CHECK_AT: ${{ needs.watchdog.outputs.model_check_at }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          delay=$((CHECK_AT - $(date +%s)))
+          if (( delay > 2401 )); then exit 1; fi
+          if (( delay > 0 )); then sleep "$delay"; fi
+          gh workflow run public-site-health.yml --repo "$GITHUB_REPOSITORY" --ref main

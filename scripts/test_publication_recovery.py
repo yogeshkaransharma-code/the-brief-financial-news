@@ -11,7 +11,7 @@ from ai_cost_guard import CallBudget
 from ai_newsroom import same_development
 from deploy_pages import deploy, verified_artifact
 from operational_report import join_verified_releases
-from recover_schedule import NEWSROOM, PUBLICATION, signals, stage_incidents
+from recover_schedule import NEWSROOM, PUBLICATION, next_model_check, signals, stage_incidents
 from sector_relevance import in_sector_scope
 from site_design import desk_for
 from uk_market_scope import uk_market_reason
@@ -140,6 +140,23 @@ class RecoveryTest(unittest.TestCase):
             self.assertIsNone(result.get('newsroom', ('', '', None))[2])
         hold = dict(self.desired, pipeline_condition='EDITORIAL_HOLD')
         self.assertFalse(signals(CLOCK, [workflow()], [], hold, self.public, {}, {}))
+
+    def test_transient_provider_check_obeys_deadline_state_and_attempt_budget(self):
+        resume = CLOCK + dt.timedelta(minutes=14)
+        desired = dict(self.desired, pipeline_condition='MODEL_UNAVAILABLE',
+                       model_retry_after=resume.isoformat(), newsroom_run_id='5')
+        runs = [workflow(1)]
+        incident = {'attempts': []}
+        self.assertEqual(next_model_check(desired, runs, incident, CLOCK), int(resume.timestamp()) + 1)
+        for condition in ('MODEL_CONFIGURATION', 'MODEL_QUOTA_PAUSE', 'OK'):
+            self.assertIsNone(next_model_check(dict(desired, pipeline_condition=condition), runs, incident, CLOCK))
+        self.assertIsNone(next_model_check(desired, [workflow(1, run_id=6)], incident, CLOCK))
+        self.assertIsNone(next_model_check(desired, runs, {'attempts': [1, 2, 3]}, CLOCK))
+        self.assertIsNone(next_model_check(desired, runs, dict(incident, escalated_at=stamp()), CLOCK))
+        backoff = {'attempts': [{'at': stamp(15)}, {'at': stamp()}]}
+        self.assertEqual(next_model_check(desired, runs, backoff, CLOCK), int(CLOCK.timestamp()) + 1201)
+        result = signals(resume + dt.timedelta(seconds=1), runs, [], desired, self.public, {}, {})
+        self.assertEqual(result['newsroom'][2], NEWSROOM)
 
     def test_unavailable_artifact_waits_then_bounded_rebuild_signal(self):
         calls, delays = [], []

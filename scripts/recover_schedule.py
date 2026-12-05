@@ -65,8 +65,9 @@ def signals(current, news, releases, desired, public, receipt, prior):
                                 NEWSROOM if age >= 12 else None, {})
     elif condition in {'PIPELINE_FAILURE', 'SOURCE_UNAVAILABLE', 'MODEL_CONFIGURATION', 'MODEL_UNAVAILABLE'}:
         retry_due = minutes(desired.get('model_retry_after'), current) > 0 or not desired.get('model_retry_after')
+        retry_age = 12 if condition == 'MODEL_UNAVAILABLE' and desired.get('model_retry_after') else 25
         findings['newsroom'] = (condition, f"Newsroom reports {condition} in run {desired.get('newsroom_run_id')}",
-                                NEWSROOM if age >= 25 and retry_due and not newsroom_active
+                                NEWSROOM if age >= retry_age and retry_due and not newsroom_active
                                 and condition != 'MODEL_CONFIGURATION' else None, {})
     key = desired.get('archive_key')
     last_attempt = receipt.get('latest_attempt', {})
@@ -205,6 +206,26 @@ def stage_incidents(state, findings, public, current, last_successful_newsroom=N
     return actions, escalate, resolved
 
 
+def next_model_check(desired, news, incident, current):
+    """Wake the controller once a short provider cooldown and incident backoff have elapsed."""
+    retry = desired.get('model_retry_after')
+    if (desired.get('pipeline_condition') != 'MODEL_UNAVAILABLE' or not retry or not news or
+            active(news) or str(news[0]['id']) != str(desired.get('newsroom_run_id')) or
+            not incident or incident.get('escalated_at')):
+        return None
+    attempts = incident['attempts']
+    if len(attempts) >= MAX_ATTEMPTS:
+        return None
+    wake = max(dt.datetime.fromisoformat(retry),
+               dt.datetime.fromisoformat(news[0]['created_at']) + dt.timedelta(minutes=12))
+    if attempts:
+        spacing = dt.timedelta(minutes=min(40, 10 * 2 ** (len(attempts) - 1)))
+        wake = max(wake, dt.datetime.fromisoformat(attempts[-1]['at']) + spacing)
+    if current < wake <= current + dt.timedelta(minutes=40):
+        return int(wake.timestamp()) + 1
+    return None
+
+
 def get_runs(workflow):
     return github(f'/actions/workflows/{workflow}/runs?branch=main&per_page=8')['workflow_runs']
 
@@ -269,6 +290,10 @@ def main():
             attempt['result'] = f'dispatch_failed_{getattr(error, "code", type(error).__name__)}'
     notify(prior, escalated, resolved)
     store_operations('health', lambda _: prior)
+    wake = next_model_check(desired, news, prior.get('open', {}).get('newsroom'), current)
+    if wake and os.getenv('GITHUB_OUTPUT'):
+        with Path(os.environ['GITHUB_OUTPUT']).open('a') as output:
+            output.write(f'model_check_at={wake}\n')
     summary = {'at': current.isoformat(), 'public_run': prior.get('public_run'),
                'conditions': {component: finding[1] for component, finding in findings.items()},
                'intervention': actions[:1], 'last_check': prior['last_check']}
