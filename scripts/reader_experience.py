@@ -5,6 +5,8 @@ This heuristic is editorial triage, not a verified relevance assessment.
 """
 import re
 
+from same_day_policy import date_in_uk
+
 UK = re.compile(r"\b(?:UK|United Kingdom|British|Britain|England|English|Scottish|Scotland|Welsh|Wales|Northern Ireland|London|Manchester|Birmingham|Leeds|Bristol|FCA|PRA|Bank of England|Financial Ombudsman|Lloyd['’]?s of London|UK Budget)\b", re.I)
 BIG = re.compile(r"\b(?:regulator|regulation|consultation|court rules|court ruling|acquisition|merger|earnings|results|profit|capital|underwriting|claims|insolvenc|business lending|interest rates|FCA|PRA|financial distress)\b", re.I)
 ROUTINE = re.compile(r"\b(?:appoints|appointed|promotion|promotes|names|webinar|award|shortlist|demo day)\b", re.I)
@@ -53,8 +55,11 @@ def priority(a):
 
 def lead_article(articles):
     if not articles:return None
-    # Preserve publication recency as tiebreaker; do not touch the actual feed order.
-    return max(enumerate(articles), key=lambda pair:(priority(pair[1]), -pair[0]))[1]
+    # Pick the strongest report from the newest UK publication day on the cover.
+    def cover_rank(article):
+        day = date_in_uk(article['published_at']).isoformat() if article.get('published_at') else ''
+        return day, priority(article)
+    return max(articles, key=cover_rank)
 
 def other_briefs(articles, lead, limit=3):
     """Up to three *other* reports, with both desks represented when available.

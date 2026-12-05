@@ -129,6 +129,8 @@ def verify():
     today_list=expected
     front_lead=lead_article(today_list)
     if showing_earlier: assert 'EARLIER REPORT' in rendered, 'Earlier report promoted without a source-date label'
+    manifest = json.loads((public / 'data/build.json').read_text())
+    assert manifest['lead_article'] == (story_href(front_lead) if front_lead else None), 'Watchdog lead differs from cover'
     if front_lead:
         from html import escape
         hero=home.split('<article id="lead-story"',1)[1].split('</article>',1)[0]

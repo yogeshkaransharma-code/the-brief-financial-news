@@ -28,6 +28,9 @@ def main():
             "short":"The UK chancellor confirmed additional borrowing in a fiscal statement",
             "source":"BBC Business"}
     assert lead_article([fca_domain,fiscal])["id"]=="budget", "Individual FCA scam warning displaced UK fiscal development"
+    previous = dict(fiscal, published_at='2026-06-01T22:30:00Z')
+    fresh = dict(substantive, published_at='2026-06-01T23:30:00Z')
+    assert lead_article([fresh, previous]) is fresh, 'Previous UK day displaced the new edition'
     assert priority(fca_domain)<priority(fiscal)
     assert priority(fca_domain)<priority(substantive)
     from site_design import terms_for

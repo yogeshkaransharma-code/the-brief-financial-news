@@ -42,6 +42,22 @@ class RecoveryTest(unittest.TestCase):
         self.assertIsNone(warning['schedule'][2])
         self.assertEqual(recover['schedule'][2], NEWSROOM)
 
+    def test_separate_missed_starts_get_separate_bounded_recoveries(self):
+        gap = {'schedule': ('schedule', 'Missing newsroom start', NEWSROOM, {})}
+        state = {}
+        stage_incidents(state, gap, self.public, CLOCK - dt.timedelta(days=1))
+        old = state['open']['schedule']
+        old.update(issue=46, escalated_at=stamp(300))
+        for checkpoint in (None, stamp(1500), old['started_at']):
+            actions, _, closed = stage_incidents(state, gap, self.public, CLOCK, checkpoint)
+            self.assertFalse(actions or closed)
+        actions, _, closed = stage_incidents(state, gap, self.public, CLOCK, stamp(120))
+        self.assertEqual(closed[0]['issue'], 46)
+        self.assertEqual(actions, [('schedule', NEWSROOM, {'reason': 'recovery'})])
+        self.assertEqual(len(state['open']['schedule']['attempts']), 1)
+        actions, _, closed = stage_incidents(state, gap, self.public, CLOCK, stamp(120))
+        self.assertFalse(actions or closed)
+
     def test_overlapping_newsroom_and_deploy_are_left_active(self):
         found = signals(CLOCK, [workflow(75, status='queued')], [workflow(12, status='in_progress')],
                         self.desired, dict(self.public, archive_key='old'), {}, {})

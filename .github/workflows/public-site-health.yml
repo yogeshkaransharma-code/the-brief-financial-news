@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '8,18,28,38,48,58 * * * *'
   workflow_run:
-    workflows: ['Publish saved Financial Edition']
+    workflows: ['Publish saved Financial Edition', 'Independent publisher coverage audit — no model requests']
     branches: [main]
     types: [completed]
   push:

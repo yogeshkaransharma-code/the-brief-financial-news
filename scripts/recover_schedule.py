@@ -153,12 +153,19 @@ def external_heartbeat():
     return 'The external monitoring heartbeat is older than 25 minutes or unavailable'
 
 
-def stage_incidents(state, findings, public, current):
+def stage_incidents(state, findings, public, current, last_successful_newsroom=None):
     opened = state.setdefault('open', {})
     history = state.setdefault('history', [])
     stamp = current.isoformat()
     resolved, actions, escalate = [], [], []
-    for component in sorted(opened.keys() - findings.keys()) if public.get('healthy') else []:
+    recovered = opened.keys() - findings.keys()
+    # A delayed watchdog may miss the whole healthy interval between two gaps.
+    # A completed newsroom checkpoint retires the previous gap's retry budget.
+    schedule = opened.get('schedule')
+    if (schedule and last_successful_newsroom and
+            dt.datetime.fromisoformat(last_successful_newsroom) > dt.datetime.fromisoformat(schedule['started_at'])):
+        recovered.add('schedule')
+    for component in sorted(recovered) if public.get('healthy') else []:
         row = opened.pop(component)
         row.update(component=component, resolved_at=stamp, result='verified_closed',
                    evidence={'public_run': public.get('run_id'), 'checked_at': public.get('checked_at')})
@@ -245,7 +252,8 @@ def main():
     stale_monitor = external_heartbeat()
     if stale_monitor:
         findings['external_monitor'] = ('external_monitor', stale_monitor, None, {})
-    actions, escalated, resolved = stage_incidents(prior, findings, public, current)
+    actions, escalated, resolved = stage_incidents(
+        prior, findings, public, current, desired.get('last_successful_newsroom'))
     store_operations('health', lambda _: prior)
     # Prioritise publishing work already saved. A second intervention can wait one check.
     for component, workflow, inputs in actions[:1]:

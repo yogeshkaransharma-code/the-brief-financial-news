@@ -7,6 +7,7 @@ from same_day_policy import published_same_day
 from home_reporting import homepage_articles, DESK_DAYS
 from site_design import desk_for
 from build_public import valid_articles
+from reader_experience import lead_article
 ROOT=Path(__file__).resolve().parents[1]
 SITE=os.getenv('BRIEF_SITE_URL','https://thefinancialedition.com/').rstrip('/')+'/'
 OUT=ROOT/'browser-evidence'
@@ -50,6 +51,7 @@ def main():
                 assert page.locator('#lead-story .tb-lead-art img').count()==1, 'Quiet edition has lost its credited magazine cover'
                 assert 'still being prepared' in page.locator('#lead-story').inner_text(), 'Quiet edition implies unverified current news'
             if today:
+                assert page.locator('#lead-story h1').inner_text().strip() == lead_article(today)['title'], 'Live cover differs from the selected lead'
                 if showing_earlier:
                     assert 'EARLIER REPORT' in page.locator('#lead-story').inner_text(), 'Earlier news is missing its date label'
                 assert page.locator('#lead-story .tb-lead-art img').count()==1, 'Lead story has lost editorial photography'

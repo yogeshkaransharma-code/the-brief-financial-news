@@ -184,9 +184,9 @@ function currentDayArticle(x){
   ? ukDateFromTimestamp(x.source_published_at||'')
   : String(x.dateISO||'').slice(0,10);
  // Use our actual publication date for today's edition. Source material
- // from the preceding two UK dates stays eligible and is dated in the byline.
+ // from the preceding four UK dates stays eligible and is dated in the byline.
  const sourceAge=(Date.parse(today+'T12:00:00Z')-Date.parse(source+'T12:00:00Z'))/86400000;
- return Number.isFinite(sourceAge)&&sourceAge>=0&&sourceAge<=2 &&
+ return Number.isFinite(sourceAge)&&sourceAge>=0&&sourceAge<=4 &&
   ukDateFromTimestamp(x.published_at)===today && Date.parse(x.published_at)<=Date.now() &&
   (x.source_time_precision!=='timestamp' || Date.parse(x.source_published_at)<=Date.now());
 }
@@ -265,7 +265,11 @@ function highlightScore(s){
  if(foreign.test(title)&&!uk.test(title))points-=6;
  return points;
 }
-function rankHighlights(items){return [...items].sort((a,b)=>highlightScore(b)-highlightScore(a)||reportTime(b)-reportTime(a))}
+function rankHighlights(items){
+ return [...items].sort((a,b)=>
+  ukDateFromTimestamp(b.published_at).localeCompare(ukDateFromTimestamp(a.published_at)) ||
+  highlightScore(b)-highlightScore(a) || reportTime(b)-reportTime(a));
+}
 function renderTop(){
   const originals=visibleReports();
  const lead=rankHighlights(originals)[0];

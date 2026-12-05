@@ -488,7 +488,7 @@ def build():
         'newsroom_run_id': newsroom.get('newsroom_run_id'),
         'newsroom_archive_key': newsroom.get('archive_key'),
         'archive_count': len(archive),
-        'lead_article': story_href(records[0]) if records else None,
+        'lead_article': story_href(first) if first else None,
         'rollback': os.getenv('BRIEF_RELEASE_MODE') == 'rollback',
     })+'\n')
     (OUT / "about.html").write_text((ROOT / "about.html").read_text(encoding="utf-8"), encoding="utf-8")
