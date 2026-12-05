@@ -185,7 +185,8 @@ def stage_incidents(state, findings, public, current, last_successful_newsroom=N
         limit = len(tries) >= MAX_ATTEMPTS and not (rollback and len(tries) == MAX_ATTEMPTS)
         cooldown = min(40, 10 * 2 ** max(0, len(tries) - 1))
         if workflow and not actions and not limit and (not tries or minutes(tries[-1]['at'], current) >= cooldown):
-            if row.get('escalated_at') and key == last_key and not rollback:
+            # Alerting about a missed schedule must not discard its remaining retries.
+            if component != 'schedule' and row.get('escalated_at') and key == last_key and not rollback:
                 continue
             tries.append({'at': stamp, 'workflow': workflow, 'result': 'reserved', 'reason': reason})
             actions.append((component, workflow, inputs or {'reason': 'recovery'}))

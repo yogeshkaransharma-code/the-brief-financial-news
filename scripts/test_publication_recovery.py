@@ -48,6 +48,11 @@ class RecoveryTest(unittest.TestCase):
         stage_incidents(state, gap, self.public, CLOCK - dt.timedelta(days=1))
         old = state['open']['schedule']
         old.update(issue=46, escalated_at=stamp(300))
+        actions, _, _ = stage_incidents(state, gap, self.public, CLOCK - dt.timedelta(hours=2))
+        self.assertEqual(len(actions), 1)
+        actions, _, _ = stage_incidents(state, gap, self.public, CLOCK - dt.timedelta(hours=1))
+        self.assertEqual(len(actions), 1)
+        self.assertEqual(len(old['attempts']), 3)
         for checkpoint in (None, stamp(1500), old['started_at']):
             actions, _, closed = stage_incidents(state, gap, self.public, CLOCK, checkpoint)
             self.assertFalse(actions or closed)
