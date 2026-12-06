@@ -1,27 +1,5 @@
 {
-  "open": {
-    "newsroom": {
-      "key": "MODEL_UNAVAILABLE",
-      "started_at": "2026-12-06T10:14:15.002392+00:00",
-      "checks": 6,
-      "attempts": [
-        {
-          "at": "2026-12-06T10:28:29.261014+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Newsroom reports MODEL_UNAVAILABLE in run 47637240917"
-        },
-        {
-          "at": "2026-12-06T10:44:04.800089+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Newsroom reports MODEL_UNAVAILABLE in run 47638628170"
-        }
-      ],
-      "reason": "Waiting for the newsroom recovery assessment",
-      "checked_at": "2026-12-06T10:44:19.852367+00:00"
-    }
-  },
+  "open": {},
   "history": [
     {
       "key": "schedule",
@@ -340,9 +318,37 @@
         "public_run": "47595395847",
         "checked_at": "2026-12-06T02:16:03.283903+00:00"
       }
+    },
+    {
+      "key": "MODEL_UNAVAILABLE",
+      "started_at": "2026-12-06T10:14:15.002392+00:00",
+      "checks": 6,
+      "attempts": [
+        {
+          "at": "2026-12-06T10:28:29.261014+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Newsroom reports MODEL_UNAVAILABLE in run 47637240917"
+        },
+        {
+          "at": "2026-12-06T10:44:04.800089+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Newsroom reports MODEL_UNAVAILABLE in run 47638628170"
+        }
+      ],
+      "reason": "Waiting for the newsroom recovery assessment",
+      "checked_at": "2026-12-06T10:44:19.852367+00:00",
+      "component": "newsroom",
+      "resolved_at": "2026-12-06T11:04:18.217569+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "47640160756",
+        "checked_at": "2026-12-06T11:04:21.551163+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-06T10:44:19.852367+00:00",
-  "last_successful_public_check": "2026-12-06T10:44:21.668585+00:00",
-  "public_run": "47638724823"
+  "last_check": "2026-12-06T11:04:18.217569+00:00",
+  "last_successful_public_check": "2026-12-06T11:04:21.551163+00:00",
+  "public_run": "47640160756"
 }
