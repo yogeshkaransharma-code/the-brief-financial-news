@@ -200,6 +200,9 @@ def publish(root=ROOT, folder=None, dry_run=False, *, edition_date=None):
         item["publication_method"]="autonomous"
         item["editorial_status"]="PUBLISHED: autonomous source-limited machine-screening (no human review)"
         item["published_at"]=dt.datetime.now(dt.timezone.utc).isoformat()
+        if edition_date is None and not source_issued_today(item, dt.datetime.fromisoformat(item["published_at"])):
+            report["held"].append({"id": aid, "reason": ["Original source is outside the UK publication day"]})
+            continue
         item["reviewed_at"]=item["published_at"]
         item["publication"]="The Financial Edition"
         if edition_date is not None:

@@ -102,7 +102,7 @@ def launch_items(today=None):
     return result
 
 def eligible_today(item,today=None,launch=False):
-    """Keep the real original date, including a bounded weekend catch-up."""
+    """Keep the real original date, requiring the same UK calendar day."""
     return source_recent(item,today)
 
 def self_test():
@@ -111,13 +111,13 @@ def self_test():
     old=dict(today,dateISO="2026-10-23",published_at="2026-10-23T21:00:00+00:00")
     future=dict(today,dateISO="2026-10-25")
     assert eligible_today(today,now)
-    assert eligible_today(old,now), "Yesterday's dated release is allowed"
-    assert eligible_today(old,now,launch=True)
+    assert not eligible_today(old,now), "Yesterday's release must be excluded"
+    assert not eligible_today(old,now,launch=True)
     assert not eligible_today(future,now)
     assert not eligible_today(dict(today,source_time_precision="timestamp",
                   source_published_at="2026-10-24T21:00:00Z"),now), "Future times forbidden"
-    assert eligible_today(dict(today,dateISO="2026-10-22"),now), "Two-day carry-over allowed"
-    assert eligible_today(dict(today,dateISO="2026-10-21"),now), "Three-day catch-up is allowed"
+    assert not eligible_today(dict(today,dateISO="2026-10-22"),now), "Two-day carry-over rejected"
+    assert not eligible_today(dict(today,dateISO="2026-10-21"),now), "Three-day catch-up rejected"
     assert not eligible_today(dict(today,dateISO="2026-10-19"),now), "Older source is not current"
     assert launch_items(dt.date(2026,10,24))==[]
     print("PASS: bounded UK source date window; no future or stale publication")

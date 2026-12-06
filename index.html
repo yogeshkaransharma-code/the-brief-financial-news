@@ -183,10 +183,7 @@ function currentDayArticle(x){
  const source=(x.source_time_precision==='timestamp')
   ? ukDateFromTimestamp(x.source_published_at||'')
   : String(x.dateISO||'').slice(0,10);
- // Use our actual publication date for today's edition. Source material
- // from the preceding four UK dates stays eligible and is dated in the byline.
- const sourceAge=(Date.parse(today+'T12:00:00Z')-Date.parse(source+'T12:00:00Z'))/86400000;
- return Number.isFinite(sourceAge)&&sourceAge>=0&&sourceAge<=4 &&
+ return source===today &&
   ukDateFromTimestamp(x.published_at)===today && Date.parse(x.published_at)<=Date.now() &&
   (x.source_time_precision!=='timestamp' || Date.parse(x.source_published_at)<=Date.now());
 }
@@ -226,7 +223,7 @@ const visibleReports=()=>{
  return sortItems(accepted.filter(recentArticle));
 };
 const allItems=()=>visibleReports();
-const isNew=s=>priorVisit&&reportTime(s)>Date.parse(priorVisit)&&reportTime(s)<Date.now()+86400000;
+const isNew=s=>currentDayArticle(s)&&priorVisit&&reportTime(s)>Date.parse(priorVisit)&&reportTime(s)<Date.now()+86400000;
 const renderDate=()=>{const d=new Date(); $('issue-date').textContent=d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/London'}).toUpperCase();};
 const meta=s=>{
  const when=new Date(s.published_at).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Europe/London'});
@@ -267,12 +264,14 @@ function highlightScore(s){
 }
 function rankHighlights(items){
  return [...items].sort((a,b)=>
+  Number(currentDayArticle(b))-Number(currentDayArticle(a)) ||
   ukDateFromTimestamp(b.published_at).localeCompare(ukDateFromTimestamp(a.published_at)) ||
   highlightScore(b)-highlightScore(a) || reportTime(b)-reportTime(a));
 }
 function renderTop(){
   const originals=visibleReports();
  const lead=rankHighlights(originals)[0];
+ $('issue-date').previousElementSibling.textContent=lead&&!originals.some(currentDayArticle)?'EARLIER REPORTING':'THE DAILY EDITION';
  if(!lead){
    $('lead-story').classList.add('with-photo');
    // An honest evergreen cover photograph, never a false same-day article.

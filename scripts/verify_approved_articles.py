@@ -48,7 +48,7 @@ def validate_article(article, base):
             raise ValueError('Single-pass writing provenance missing')
         if article.get('reviewed_by') or audit.get('independent_claim_checks') or audit.get('claim_challenge_sentences'):
             raise ValueError('Single-pass article falsely claims independent review')
-        if not source_recent(article,dt.datetime.fromisoformat(article['published_at'].replace('Z','+00:00'))) or not article.get('date_evidence') or audit.get('date_evidence')!=article['date_evidence']:
+        if not source_recent(article,dt.datetime.fromisoformat(article['published_at'].replace('Z','+00:00')), max_age_days=4) or not article.get('date_evidence') or audit.get('date_evidence')!=article['date_evidence']:
             raise ValueError('Single-pass article has invalid original source date')
         if article.get('category') not in {'Insurance','Banking'}:
             raise ValueError('Single-pass article outside the publication sectors')

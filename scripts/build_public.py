@@ -386,6 +386,9 @@ def build():
     # On a quiet day show recently published reporting with its real source
     # date; never treat an older source as a new announcement.
     page = (ROOT / "index.html").read_text(encoding="utf-8")
+    edition_label = "EARLIER REPORTING" if showing_earlier else "THE DAILY EDITION"
+    page = page.replace('<span>THE DAILY EDITION</span><span id="issue-date">TODAY</span>',
+                        f'<span>{edition_label}</span><span id="issue-date">{today}</span>')
     if OUT.exists():shutil.rmtree(OUT)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "data").mkdir(exist_ok=True)
@@ -420,7 +423,7 @@ def build():
         return esc(a.get('source',''))+' · '+esc(stamp)
     if first:
         lead = ('<article id="lead-story" class="lead-story with-photo"><span class="story-kicker">'
-            + ('EARLIER REPORT · SOURCE '+esc(original_date(first).strftime('%-d %b %Y')) if date_in_uk(first['published_at'])!=clock().date() else esc(first.get("desk_section"))+' / THE LEAD STORY') + '</span><h1><a href="'
+            + ('EARLIER REPORT · SOURCE '+esc(original_date(first).strftime('%-d %b %Y')) if not source_issued_today(first) or date_in_uk(first['published_at'])!=clock().date() else esc(first.get("desk_section"))+' / THE LEAD STORY') + '</span><h1><a href="'
             + esc(story_href(first)) + '">' + esc(first["title"])
             + '</a></h1><p class="standfirst">' + esc(first.get("short")) + '</p>'
             + '<p class="meta">' + display_meta(first) + '</p>'
