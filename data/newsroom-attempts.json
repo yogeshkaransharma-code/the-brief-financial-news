@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-06",
     "timezone": "America/Los_Angeles",
-    "requests": 7,
+    "requests": 8,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-11-26T18:59:26.211667+00:00",
-      "result": "response_received",
-      "prompt_characters": 15009,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3007,
-        "candidatesTokenCount": 843,
-        "totalTokenCount": 3850,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3007
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-11-26T18:59:41.227736+00:00",
       "result": "response_received",
@@ -1817,6 +1798,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 1992
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-07T00:49:14.880144+00:00",
+      "result": "response_received",
+      "prompt_characters": 13913,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 2829,
+        "candidatesTokenCount": 586,
+        "totalTokenCount": 3415,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2829
           }
         ],
         "serviceTier": "standard"
@@ -13615,6 +13615,11 @@
       "attempted_at": "2026-12-06T23:18:06.850408+00:00",
       "retry_after": "2026-12-08T00:18:06.850408+00:00",
       "headline": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net"
+    },
+    "https://www.bbc.co.uk/news/articles/cklyew7pg22go": {
+      "attempted_at": "2026-12-07T00:49:05.893195+00:00",
+      "retry_after": "2026-12-08T01:49:05.893195+00:00",
+      "headline": "Will more budget airlines go bankrupt and ticket prices go up?"
     }
   },
   "sources": {
@@ -13715,15 +13720,6 @@
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://news.sky.com/story/best-0-credit-offers-for-black-friday-purchases-13616660": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T06:13:42.544775+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 7,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
     "https://www.finextra.com/newsarticle/48817/california-hits-bnpl-lender-afterpay-with-27m-penalty": {
       "attempted_at": "2026-11-30T04:07:55.597845+00:00",
       "retry_after": "2026-11-30T10:07:55.597845+00:00",
@@ -13759,47 +13755,6 @@
       "stage": "source",
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.insuranceage.co.uk/insight/7959228/wtw-signs-up-with-everton-fc": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T04:13:42.544775+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://news.sky.com/story/crest-nicholson-chair-to-step-down-amid-urgent-lender-talks-13616897": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T06:13:42.544775+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/newsarticle/48822/bofe-says-firms-need-to-invest-to-keep-pace-with-ai-threat": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T06:13:42.544775+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 6,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/pressarticle/111798/turrn-by-plazo-expands-card-based-bnpl-offering-in-spain": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T06:13:42.544775+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 6,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.commercialriskonline.com/french-mid-market-firms-balance-growth-plans-against-mounting-risks-chubb/": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T04:13:42.544775+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
     },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/11/the-big-chill-homeowners-warned-to-act-as-frozen-pipe-claims-spike-in-december/": {
       "attempted_at": "2026-11-30T23:07:42.399709+00:00",
@@ -13914,20 +13869,6 @@
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.reinsurancene.ws/boards-of-scor-and-japan-post-insurance-approve-reinsurance-partnership/": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T04:13:42.544775+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/lockton-continues-growth-across-middle-east-and-africa-with-two-senior-promotions/": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T04:13:42.544775+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
     "https://www.insuranceage.co.uk/insight/7959223/people-moves-23-27-november-2026": {
       "attempted_at": "2026-12-01T06:03:21.560589+00:00",
       "retry_after": "2026-12-01T10:03:21.560589+00:00",
@@ -13952,13 +13893,6 @@
       "stage": "source",
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.reinsurancene.ws/interconnected-risk-to-be-a-defining-issue-for-insurers-in-2027-dac-beachcroft/": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T04:13:42.544775+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/qbe-premium-growth-builds-to-6/": {
       "attempted_at": "2026-12-01T06:03:21.560589+00:00",
@@ -14024,13 +13958,6 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
-    "https://www.reinsurancene.ws/oliver-wyman-to-acquire-technology-consulting-firm-synpulse/": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T04:13:42.544775+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
     "https://www.commercialriskonline.com/do-insurer-must-pay-legal-bills-pending-mediation/": {
       "attempted_at": "2026-12-01T06:03:21.560589+00:00",
       "retry_after": "2026-12-01T10:03:21.560589+00:00",
@@ -14047,13 +13974,6 @@
       "failures": 4,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.commercialriskonline.com/governments-and-fis-urged-to-focus-more-on-ocean-related-risks/": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T04:13:42.544775+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
     "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610": {
       "attempted_at": "2026-12-02T02:05:17.787436+00:00",
       "retry_after": "2026-12-02T08:05:17.787436+00:00",
@@ -14063,38 +13983,12 @@
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.investmentweek.co.uk/news/4539565/liontrust-promotes-ed-phelps-manager-us-growth-fund": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T04:13:42.544775+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
     "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata": {
       "attempted_at": "2026-12-01T06:03:21.560589+00:00",
       "retry_after": "2026-12-01T10:03:21.560589+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T06:13:42.544775+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-11-30T04:13:42.544775+00:00"
-    },
-    "https://www.bloomberg.com/news/articles/2026-10-29/what-wall-street-really-thinks-about-the-ai-trade-now": {
-      "attempted_at": "2026-11-30T00:13:42.544775+00:00",
-      "retry_after": "2026-11-30T06:13:42.544775+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "alternative_source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://news.sky.com/story/natwest-to-name-former-bbva-exec-as-new-finance-chief-13618061": {
       "attempted_at": "2026-12-01T05:41:53.592633+00:00",
@@ -15832,5 +15726,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-06T10:43:56.891544+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-06T15:51:48.551681+00:00"
+  "last_generated_at": "2026-12-07T00:49:18.550710+00:00"
 }
