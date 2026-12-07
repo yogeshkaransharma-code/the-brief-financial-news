@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-07",
     "timezone": "America/Los_Angeles",
-    "requests": 5,
+    "requests": 6,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-11-27T02:08:56.119374+00:00",
-      "result": "response_received",
-      "prompt_characters": 17300,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3376,
-        "candidatesTokenCount": 536,
-        "totalTokenCount": 3912,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3376
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-11-27T02:09:11.134273+00:00",
       "result": "response_received",
@@ -1807,6 +1788,13 @@
       "at": "2026-12-07T16:56:20.045540+00:00",
       "result": "failed",
       "prompt_characters": 17131,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-07T18:15:24.181378+00:00",
+      "result": "failed",
+      "prompt_characters": 20214,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -13733,6 +13721,66 @@
       "attempted_at": "2026-12-07T16:55:54.918556+00:00",
       "retry_after": "2026-12-08T17:55:54.918556+00:00",
       "headline": "Europe Unrest Is Biggest Insurer Risk, AXA CEO Says"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/07/894830.htm": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Tennessee’s Nuanced Law on Delivery Drivers and Insurance Takes Effect Jan. 1"
+    },
+    "https://www.insurancejournal.com/news/southcentral/2026/12/07/894832.htm": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Oklahoma Insurance Department Issues Guidance After Severe Storms"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/chaucer-brings-us100mn-lead-capacity-to-energy-storage-insurance-gap-600108.aspx": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Chaucer brings US$100mn lead capacity to energy storage insurance gap"
+    },
+    "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Nvidia shares fall further as Huang's affair delays financial filing"
+    },
+    "https://www.wsj.com/business/financial-services-roundup-market-talk-9efd1fe4": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Financial Services Roundup: Market Talk"
+    },
+    "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/07/vernon-bs-enhances-professional-mortgage-range/": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Vernon BS enhances professional mortgage range"
+    },
+    "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/07/monmouthshire-bs-opens-origination-platform-to-all-brokers/": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Monmouthshire BS opens origination platform to all brokers"
+    },
+    "https://www.wsj.com/finance/banking/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim"
+    },
+    "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says"
+    },
+    "https://www.finextra.com/newsarticle/48866/us-bank-names-shankar-arumugavelu-chief-information-and-technology-officer": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "US Bank names Shankar Arumugavelu chief information and technology officer"
+    },
+    "https://www.finextra.com/pressarticle/111877/alphasense-inks-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/janus-plans-multi-billion-dollar-push-into-second-lien-mortgages": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T19:14:59.914023+00:00",
+      "headline": "Janus Plans Multi-Billion Dollar Push Into Second Mortgages"
     }
   },
   "sources": {
@@ -13746,8 +13794,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.professionalpensions.com/news/4045103/people-moves": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:00:20.391222+00:00",
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:59:59.914023+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
@@ -15701,30 +15749,30 @@
       "alternative_search_after": "2026-12-07T03:18:06.850408+00:00"
     },
     "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T17:40:54.918556+00:00",
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:59:59.914023+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 2,
+      "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T17:40:54.918556+00:00",
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:59:59.914023+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 4,
+      "failures": 6,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T17:40:54.918556+00:00",
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:59:59.914023+00:00",
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 4,
+      "failures": 6,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416": {
@@ -15745,12 +15793,12 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/aviva-expands-savings-range-with-fixed-term-rates-of-up-to-five-point-four-percent/": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T17:40:54.918556+00:00",
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:59:59.914023+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 2,
+      "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/marsh-appoints-ledford-as-president-national-small-business-strategy-marsh-agency/": {
@@ -15950,12 +15998,12 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/e-scooter-and-e-bike-injury-claims-double/": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T17:40:54.918556+00:00",
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:59:59.914023+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insuranceage.co.uk/people/7959182/end-of-year-review-2026-ncinos-doug-pullen": {
@@ -15974,9 +16022,78 @@
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
+    "https://www.wsj.com/business/financial-services-roundup-market-talk-9efd1fe4": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T00:14:59.914023+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-07T22:14:59.914023+00:00"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/07/894835.htm": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T22:14:59.914023+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/founders-of-uncle-nearest-whiskey-brand-charged-with-fraud": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T00:14:59.914023+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-07T22:14:59.914023+00:00"
+    },
+    "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T00:14:59.914023+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-07T22:14:59.914023+00:00"
+    },
+    "https://www.finextra.com/newsarticle/48864/banks-invest-in-pan-european-settlement-platform-for-tokenised-assets": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T00:14:59.914023+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-08T00:14:59.914023+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancejournal.com/news/southcentral/2026/12/07/894852.htm": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T22:14:59.914023+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/human-judgement-and-personal-relationships-remain-central-as-ai-reshapes-claims-tmk/": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T22:14:59.914023+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
     "https://www.professionalpensions.com/news/4540099/exclusive-aberdeen-rule-sponsor-swap-deals": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T17:10:54.918556+00:00",
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:29:59.914023+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -15984,8 +16101,17 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.investmentweek.co.uk/news/4540098/conservatives-propose-radical-isa-shake-returned-government": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T17:10:54.918556+00:00",
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:29:59.914023+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/professional-liability/why-the-dando-questions-after-man-city-are-about-wording-not-headlines-600151.aspx": {
+      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
+      "retry_after": "2026-12-07T18:29:59.914023+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -15996,7 +16122,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-07T17:10:54.918556+00:00",
+  "quota_pause_until": "2026-12-07T18:29:59.914023+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-07T09:44:50.774408+00:00"
 }
