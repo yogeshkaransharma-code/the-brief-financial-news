@@ -2,67 +2,10 @@
   "api_budget": {
     "date": "2026-12-07",
     "timezone": "America/Los_Angeles",
-    "requests": 7,
+    "requests": 10,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-11-27T04:15:14.263517+00:00",
-      "result": "response_received",
-      "prompt_characters": 29401,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 6049,
-        "candidatesTokenCount": 649,
-        "totalTokenCount": 6698,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 6049
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-11-27T04:15:29.273770+00:00",
-      "result": "response_received",
-      "prompt_characters": 12733,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 2408,
-        "candidatesTokenCount": 560,
-        "totalTokenCount": 2968,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 2408
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-11-27T10:46:55.960727+00:00",
-      "result": "response_received",
-      "prompt_characters": 22136,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 4490,
-        "candidatesTokenCount": 1035,
-        "totalTokenCount": 5525,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 4490
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-11-27T10:47:10.976860+00:00",
       "result": "failed",
@@ -1783,6 +1726,51 @@
       "at": "2026-12-07T18:59:45.917048+00:00",
       "result": "failed",
       "prompt_characters": 17131,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-07T19:58:54.047085+00:00",
+      "result": "response_received",
+      "prompt_characters": 17131,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3363,
+        "candidatesTokenCount": 685,
+        "totalTokenCount": 4048,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3363
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-07T19:59:09.062552+00:00",
+      "result": "response_received",
+      "prompt_characters": 22064,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 4343,
+        "candidatesTokenCount": 1201,
+        "totalTokenCount": 5544,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4343
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-07T19:59:24.078390+00:00",
+      "result": "failed",
+      "prompt_characters": 19077,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -13561,8 +13549,8 @@
       "headline": "Chris Hogarth: What do clients really want from their financial adviser?"
     },
     "https://www.professionalpensions.com/sponsored/4539905/partner-insight-investment-outlook-2027-intentional": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-07T18:15:20.391222+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T20:58:33.330253+00:00",
       "headline": "Partner Insight: Investment Outlook 2027 - a time to be intentional"
     },
     "https://www.bbc.co.uk/news/articles/cm742wxl49p1o": {
@@ -13814,6 +13802,36 @@
       "attempted_at": "2026-12-07T18:59:18.806484+00:00",
       "retry_after": "2026-12-08T19:59:18.806484+00:00",
       "headline": "Tories plan radical 'Pension Freedoms 2.0' overhaul of occupational regime"
+    },
+    "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T20:58:33.330253+00:00",
+      "headline": "Metro Bank business customers shut out of accounts for several days"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T20:58:33.330253+00:00",
+      "headline": "Florida Pension Cuts Stock Holdings on AI Concentration Risk"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T20:58:33.330253+00:00",
+      "headline": "Brazil Plans Spending Curbs, Higher Taxes on Banks, Big Tech"
+    },
+    "https://www.professionalpensions.com/sponsored/4539952/future-db-investment": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T20:58:33.330253+00:00",
+      "headline": "The future of DB investment"
+    },
+    "https://www.finextra.com/blogposting/33678/how-digital-payment-rails-can-modernise-your-treasury-operations": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T20:58:33.330253+00:00",
+      "headline": "How Digital Payment Rails Can Modernise Your Treasury Operations"
+    },
+    "https://www.moneymarketing.co.uk/the-morning-briefing-conservatives-plan-single-isa-in-radical-shake-up-retirees-risk-costly-ai-pension-mistakes/": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T20:58:33.330253+00:00",
+      "headline": "The Morning Briefing: Conservatives plan single Isa in radical shake-up; Retirees risk costly AI pension mistakes"
     }
   },
   "sources": {
@@ -13827,8 +13845,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.professionalpensions.com/news/4045103/people-moves": {
-      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
-      "retry_after": "2026-12-07T18:59:59.914023+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:43:33.330253+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
@@ -15554,23 +15572,23 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-wealth-management-firms": {
-      "attempted_at": "2026-12-07T18:59:18.806484+00:00",
-      "retry_after": "2026-12-07T19:44:18.806484+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:43:33.330253+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "alternative_source",
-      "failures": 4,
+      "failures": 5,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors": {
-      "attempted_at": "2026-12-07T18:59:18.806484+00:00",
-      "retry_after": "2026-12-07T19:44:18.806484+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:43:33.330253+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 4,
+      "failures": 5,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-07T22:59:18.806484+00:00"
+      "alternative_search_after": "2026-12-07T23:58:33.330253+00:00"
     },
     "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc": {
       "attempted_at": "2026-12-06T18:51:05.836812+00:00",
@@ -15730,30 +15748,30 @@
       "alternative_search_after": "2026-12-07T03:18:06.850408+00:00"
     },
     "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets": {
-      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
-      "retry_after": "2026-12-07T18:59:59.914023+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:43:33.330253+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 3,
+      "failures": 4,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation": {
-      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
-      "retry_after": "2026-12-07T18:59:59.914023+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:43:33.330253+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 6,
+      "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation": {
-      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
-      "retry_after": "2026-12-07T18:59:59.914023+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:43:33.330253+00:00",
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 6,
+      "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416": {
@@ -15774,12 +15792,12 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/aviva-expands-savings-range-with-fixed-term-rates-of-up-to-five-point-four-percent/": {
-      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
-      "retry_after": "2026-12-07T18:59:59.914023+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:43:33.330253+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 3,
+      "failures": 4,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/marsh-appoints-ledford-as-president-national-small-business-strategy-marsh-agency/": {
@@ -15979,12 +15997,12 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/e-scooter-and-e-bike-injury-claims-double/": {
-      "attempted_at": "2026-12-07T18:14:59.914023+00:00",
-      "retry_after": "2026-12-07T18:59:59.914023+00:00",
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:43:33.330253+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 2,
+      "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insuranceage.co.uk/people/7959182/end-of-year-review-2026-ncinos-doug-pullen": {
@@ -16115,27 +16133,72 @@
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.insurancejournal.com/news/east/2026/12/07/894803.htm": {
-      "attempted_at": "2026-12-07T18:59:18.806484+00:00",
-      "retry_after": "2026-12-07T19:14:18.806484+00:00",
+    "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T01:58:33.330253+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-07T23:58:33.330253+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T01:58:33.330253+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-07T23:58:33.330253+00:00"
+    },
+    "https://www.finextra.com/pressarticle/111876/gleif-and-lseg-collaborate-on-global-entity-data-interoperability": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T01:58:33.330253+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-08T01:58:33.330253+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.reinsurancene.ws/canadian-personal-auto-and-property-premium-rates-see-yoy-increase-across-all-provinces-applied-systems/": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T23:58:33.330253+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.professionalpensions.com/news/4540107/standard-life-focuses-retirement-targeted-support-launch": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:13:33.330253+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.professionalpensions.com/news/4540099/exclusive-aberdeen-rule-sponsor-swap-deals": {
-      "attempted_at": "2026-12-07T18:59:18.806484+00:00",
-      "retry_after": "2026-12-07T19:14:18.806484+00:00",
+    "https://www.commercialriskonline.com/price-forbes-appoints-executive-director-of-energy-division/": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:13:33.330253+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.investmentweek.co.uk/news/4540098/conservatives-propose-radical-isa-shake-returned-government": {
-      "attempted_at": "2026-12-07T18:59:18.806484+00:00",
-      "retry_after": "2026-12-07T19:14:18.806484+00:00",
+    "https://mgaa.co.uk/crawford-co-uk-employment-rights-act-2025-key-implications-for-epl-insurers/": {
+      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
+      "retry_after": "2026-12-07T20:13:33.330253+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -16146,7 +16209,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-07T19:14:18.806484+00:00",
+  "quota_pause_until": "2026-12-07T20:13:33.330253+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-07T09:44:50.774408+00:00"
+  "last_generated_at": "2026-12-07T19:59:16.887916+00:00"
 }
