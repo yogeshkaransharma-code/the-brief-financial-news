@@ -2,17 +2,10 @@
   "api_budget": {
     "date": "2026-12-07",
     "timezone": "America/Los_Angeles",
-    "requests": 10,
+    "requests": 11,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-11-27T10:47:10.976860+00:00",
-      "result": "failed",
-      "prompt_characters": 23453,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
     {
       "at": "2026-11-27T13:55:23.643634+00:00",
       "result": "response_received",
@@ -1771,6 +1764,13 @@
       "at": "2026-12-07T19:59:24.078390+00:00",
       "result": "failed",
       "prompt_characters": 19077,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-07T21:20:52.821245+00:00",
+      "result": "failed",
+      "prompt_characters": 17698,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -13832,6 +13832,21 @@
       "attempted_at": "2026-12-07T19:58:33.330253+00:00",
       "retry_after": "2026-12-08T20:58:33.330253+00:00",
       "headline": "The Morning Briefing: Conservatives plan single Isa in radical shake-up; Retirees risk costly AI pension mistakes"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-07/credit-spreads-not-blowing-out-newton-video": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T22:20:25.864486+00:00",
+      "headline": "Credit Spreads 'Not Blowing Out': Newton"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T22:20:25.864486+00:00",
+      "headline": "China’s Cheap Money Prompts Mining Giant Fortescue to Sell Bond"
+    },
+    "https://www.finextra.com/blogposting/33687/entering-turkey-as-a-foreign-payment-or-e-money-institution-licensing-capital-and-data-rules": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T22:20:25.864486+00:00",
+      "headline": "Entering Turkey as a Foreign Payment or E-Money Institution: Licensing, Capital and Data Rules"
     }
   },
   "sources": {
@@ -13845,8 +13860,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.professionalpensions.com/news/4045103/people-moves": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:43:33.330253+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T22:05:25.864486+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
@@ -13857,15 +13872,6 @@
       "attempted_at": "2026-12-06T17:15:20.391222+00:00",
       "retry_after": "2026-12-06T18:00:20.391222+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "alternative_source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fscs.org.uk/news/fscs-news/our-november-2026-outlook/": {
-      "attempted_at": "2026-11-30T21:03:46.986339+00:00",
-      "retry_after": "2026-11-30T21:48:46.986339+00:00",
-      "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "alternative_source",
       "failures": 8,
@@ -13946,24 +13952,6 @@
       "retry_after": "2026-12-01T05:07:42.399709+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding": {
-      "attempted_at": "2026-11-30T21:03:46.986339+00:00",
-      "retry_after": "2026-11-30T21:48:46.986339+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/11/almost-three-in-five-say-staying-healthy-is-becoming-too-expensive/": {
-      "attempted_at": "2026-11-30T21:03:46.986339+00:00",
-      "retry_after": "2026-11-30T21:48:46.986339+00:00",
-      "last_result": "No unambiguous original article or publisher-feed publication date",
-      "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
@@ -14112,15 +14100,6 @@
       "retry_after": "2026-12-01T11:41:53.592633+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 5,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/publications/discussion-papers/dp26-4-reforming-uk-benchmarks-regime": {
-      "attempted_at": "2026-11-30T21:03:46.986339+00:00",
-      "retry_after": "2026-11-30T21:48:46.986339+00:00",
-      "last_result": "Original document is outside the bounded UK source-date window",
-      "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 5,
       "policy": "newsroom-recovery-2026-10-26-v1"
@@ -14400,13 +14379,6 @@
     "https://www.commercialriskonline.com/agers-publishes-erm-guide/": {
       "attempted_at": "2026-12-01T06:03:21.560589+00:00",
       "retry_after": "2026-12-01T10:03:21.560589+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/southeast/2026/11/30/893944.htm": {
-      "attempted_at": "2026-11-30T21:03:46.986339+00:00",
-      "retry_after": "2026-12-01T01:03:46.986339+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -15572,23 +15544,23 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-wealth-management-firms": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:43:33.330253+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T22:05:25.864486+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "alternative_source",
-      "failures": 5,
+      "failures": 6,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:43:33.330253+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T22:05:25.864486+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 5,
+      "failures": 6,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-07T23:58:33.330253+00:00"
+      "alternative_search_after": "2026-12-08T01:20:25.864486+00:00"
     },
     "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc": {
       "attempted_at": "2026-12-06T18:51:05.836812+00:00",
@@ -15748,17 +15720,17 @@
       "alternative_search_after": "2026-12-07T03:18:06.850408+00:00"
     },
     "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:43:33.330253+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T22:05:25.864486+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 4,
+      "failures": 5,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:43:33.330253+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T22:05:25.864486+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
@@ -15766,8 +15738,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:43:33.330253+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T22:05:25.864486+00:00",
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
@@ -15792,12 +15764,12 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/aviva-expands-savings-range-with-fixed-term-rates-of-up-to-five-point-four-percent/": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:43:33.330253+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T22:05:25.864486+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 4,
+      "failures": 5,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/marsh-appoints-ledford-as-president-national-small-business-strategy-marsh-agency/": {
@@ -15864,8 +15836,8 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T20:55:54.918556+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T01:20:25.864486+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -15937,15 +15909,15 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/midwest/2026/12/07/894816.htm": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T20:55:54.918556+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T01:20:25.864486+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/rt-specialty-names-leah-ohodnicki-president-of-carrier-relations/": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T20:55:54.918556+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T01:20:25.864486+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -15960,29 +15932,29 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.commercialriskonline.com/emerging-sustainability-reporting-system-combines-standards/": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T20:55:54.918556+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T01:20:25.864486+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insuranceage.co.uk/people/7959258/newbie-news-neil-grimshaw-decello-good-quality-advice": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T20:55:54.918556+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T01:20:25.864486+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/midwest/2026/12/07/894807.htm": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T20:55:54.918556+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T01:20:25.864486+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/chaucer-launches-energy-storage-consortium/": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T20:55:54.918556+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T01:20:25.864486+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -15997,17 +15969,17 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/e-scooter-and-e-bike-injury-claims-double/": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:43:33.330253+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T22:05:25.864486+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 3,
+      "failures": 4,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insuranceage.co.uk/people/7959182/end-of-year-review-2026-ncinos-doug-pullen": {
-      "attempted_at": "2026-12-07T16:55:54.918556+00:00",
-      "retry_after": "2026-12-07T20:55:54.918556+00:00",
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T01:20:25.864486+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -16178,15 +16150,6 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
-    "https://www.professionalpensions.com/news/4540107/standard-life-focuses-retirement-targeted-support-launch": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:13:33.330253+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
     "https://www.commercialriskonline.com/price-forbes-appoints-executive-director-of-energy-division/": {
       "attempted_at": "2026-12-07T19:58:33.330253+00:00",
       "retry_after": "2026-12-07T20:13:33.330253+00:00",
@@ -16196,9 +16159,56 @@
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://mgaa.co.uk/crawford-co-uk-employment-rights-act-2025-key-implications-for-epl-insurers/": {
-      "attempted_at": "2026-12-07T19:58:33.330253+00:00",
-      "retry_after": "2026-12-07T20:13:33.330253+00:00",
+    "https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T03:20:25.864486+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-08T01:20:25.864486+00:00"
+    },
+    "https://www.finextra.com/pressarticle/111880/toltiq-brings-ai-powered-deal-analysis-to-smartroom-customers": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T03:20:25.864486+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-08T01:20:25.864486+00:00"
+    },
+    "https://www.finextra.com/pressarticle/111879/lch-completes-tokenised-collateral-pilots": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-08T03:20:25.864486+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/07/894799.htm": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T21:35:25.864486+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.professionalpensions.com/news/4540103/distinguish-guided-retirement-targeted-support-lifesight-urges": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T21:35:25.864486+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.investmentweek.co.uk/news/4540096/edmond-rothschild-asset-management-promotes-marie-jacot-deputy-ceo": {
+      "attempted_at": "2026-12-07T21:20:25.864486+00:00",
+      "retry_after": "2026-12-07T21:35:25.864486+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -16209,7 +16219,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-07T20:13:33.330253+00:00",
+  "quota_pause_until": "2026-12-07T21:35:25.864486+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-07T19:59:16.887916+00:00"
 }
