@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-08",
     "timezone": "America/Los_Angeles",
-    "requests": 4,
+    "requests": 5,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-11-28T10:49:47.727702+00:00",
-      "result": "response_received",
-      "prompt_characters": 16044,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3017,
-        "candidatesTokenCount": 425,
-        "totalTokenCount": 3442,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3017
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-11-28T13:55:42.805773+00:00",
       "result": "response_received",
@@ -1761,6 +1742,13 @@
         ],
         "serviceTier": "standard"
       }
+    },
+    {
+      "at": "2026-12-08T10:00:10.965179+00:00",
+      "result": "failed",
+      "prompt_characters": 17278,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
     }
   ],
   "capacity_recovery_revision": 2,
@@ -13905,6 +13893,51 @@
       "attempted_at": "2026-12-08T08:49:30.466713+00:00",
       "retry_after": "2026-12-09T09:49:30.466713+00:00",
       "headline": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/technology/build-or-buy-how-insurers-decide-where-technology-expertise-should-live-600274.aspx": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "Build or buy? How insurers decide where technology expertise should live"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-08/egypt-s-investment-minister-on-trade-capital-markets-video": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "Egypt’s Investment Minister on Trade, Capital Markets"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-08/bonds-offer-alternative-to-stocks-swings-3-minutes-mliv-video": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "Bonds Offer Alternative to Stocks Swings: Market Analysis"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-08/japan-bonds-jgb-rally-demand-for-long-dated-debt-improves": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "Japan Government Bonds Rally as Takaichi Seeks to Free Up Funds"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/08/894839.htm": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "ECB Reviewing Banks’ Plans to Tackle Cyber Threats From Frontier AI Models"
+    },
+    "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/allianz-expands-direct-consumer-push-with-sainsburys-money-launch-as-broker-competition-sharpens-600229.aspx": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "Allianz expands direct consumer push with Sainsbury's Money launch as broker competition sharpens"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/mergers-acquisitions/sodalis-buys-prague-mga-cee-specialty-to-expand-in-eastern-europe-600228.aspx": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "Sodalis buys Prague MGA CEE Specialty to expand in Eastern Europe"
+    },
+    "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-09T10:59:57.792007+00:00",
+      "headline": "UAE investment platform Sarwa raises $40m"
     }
   },
   "sources": {
@@ -13944,56 +13977,11 @@
       "failures": 4,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T09:58:39.198151+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/o-sii-buffer-rates-for-ring-fenced-banks-and-large-building-societies": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T09:58:39.198151+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T09:58:39.198151+00:00",
-      "last_result": "Original document is outside the bounded UK source-date window",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/data/appointed-representatives-data": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T09:58:39.198151+00:00",
-      "last_result": "Original document is outside the bounded UK source-date window",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
     "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610": {
       "attempted_at": "2026-12-02T02:05:17.787436+00:00",
       "retry_after": "2026-12-02T08:05:17.787436+00:00",
       "last_result": "HTTP Error 401: HTTP Forbidden",
       "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/publications/policy-statements/ps26-26-changes-penalty-decision-making-policies": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T10:13:39.198151+00:00",
-      "last_result": "Several central PDFs linked; needs human source selection",
-      "classification": "EVIDENCE_UNUSABLE",
       "stage": "source",
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
@@ -14025,60 +14013,6 @@
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T15:13:39.198151+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T15:13:39.198151+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T15:13:39.198151+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-01/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T15:13:39.198151+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T15:13:39.198151+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-01/japan-strategist-smith-joins-barclays-after-rejecting-macquarie": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T15:13:39.198151+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
     "https://www.bloomberg.com/news/articles/2026-12-01/uk-house-prices-fall-for-third-straight-month-nationwide-says": {
       "attempted_at": "2026-12-02T02:05:17.787436+00:00",
       "retry_after": "2026-12-02T08:05:17.787436+00:00",
@@ -14088,33 +14022,6 @@
       "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.bloomberg.com/news/articles/2026-12-01/south-african-economy-swings-back-to-growth-on-finance-catering": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T15:13:39.198151+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-01T13:13:39.198151+00:00"
-    },
-    "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T15:13:39.198151+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-01T13:13:39.198151+00:00"
-    },
-    "https://www.commercialriskonline.com/championing-the-risk-cause-denis-waerseggers/": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T13:13:39.198151+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/aviva-to-cut-direct-wealth-platform-charges-saving-customers-up-to-nine-hundred-pounds-a-year/": {
       "attempted_at": "2026-12-05T20:20:42.221053+00:00",
       "retry_after": "2026-12-05T21:05:42.221053+00:00",
@@ -14123,20 +14030,6 @@
       "stage": "source",
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.insurancejournal.com/news/west/2026/12/01/893923.htm": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T13:13:39.198151+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/energy-transition-and-climate-policy-robust-despite-political-headwinds-says-swiss-expert/": {
-      "attempted_at": "2026-12-01T09:13:39.198151+00:00",
-      "retry_after": "2026-12-01T13:13:39.198151+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
     },
     "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413": {
       "attempted_at": "2026-12-02T02:05:17.787436+00:00",
@@ -15808,8 +15701,8 @@
       "alternative_search_after": "2026-12-08T12:49:30.466713+00:00"
     },
     "https://www.insurancejournal.com/news/international/2026/12/08/894839.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -15842,103 +15735,167 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/munich-re-works-to-restore-online-services-after-cyber-attacks/": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southcentral/2026/12/08/894865.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/captives-retain-appeal-but-soft-market-may-slow-new-formations/": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/young-nature-photographers-crowned-winners-of-competition/": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T09:34:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T10:44:57.792007+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/midwest/2026/12/08/894858.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/cytora-and-aistech-space-partner-to-integrate-satellite-thermal-data-for-commercial-insurers/": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/08/894868.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/westfield-specialty-appoints-brian-thompson-as-global-head-of-accident-health/": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/08/894873.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/08/894896.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/08/894579.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/08/894776.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/08/894881.htm": {
-      "attempted_at": "2026-12-08T08:49:30.466713+00:00",
-      "retry_after": "2026-12-08T12:49:30.466713+00:00",
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.fca.org.uk/data/mortgage-lending-statistics": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T10:44:57.792007+00:00",
+      "last_result": "Original document is outside the bounded UK source-date window",
+      "classification": "DATE_UNVERIFIED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-08T13:59:57.792007+00:00"
+    },
+    "https://www.fca.org.uk/data/commentary-mortgage-lending-statistics-q3-2026": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T10:44:57.792007+00:00",
+      "last_result": "Original document is outside the bounded UK source-date window",
+      "classification": "DATE_UNVERIFIED",
+      "stage": "source",
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-08T13:59:57.792007+00:00"
+    },
+    "https://www.fca.org.uk/data/mortgage-charter-uptake": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T10:44:57.792007+00:00",
+      "last_result": "Original document is outside the bounded UK source-date window",
+      "classification": "DATE_UNVERIFIED",
+      "stage": "source",
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-08T13:59:57.792007+00:00"
+    },
+    "https://www.reinsurancene.ws/axa-xl-strengthens-structured-risk-solutions-apac-europe-team-with-gninghayes-appointment/": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T13:59:57.792007+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.investmentweek.co.uk/news/4540127/ccla-companies-meet-updated-modern-slavery-benchmark": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T10:14:57.792007+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.investmentweek.co.uk/news/4540128/equities-lead-redemptions-uk-investor-sentiment-dampened-tech-sell": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T10:14:57.792007+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.investmentweek.co.uk/news/4540124/sts-global-income-growth-wind-merge-murray-international": {
+      "attempted_at": "2026-12-08T09:59:57.792007+00:00",
+      "retry_after": "2026-12-08T10:14:57.792007+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     }
   },
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-07T23:14:36.940073+00:00",
+  "quota_pause_until": "2026-12-08T10:14:57.792007+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-08T08:50:36.446964+00:00"
 }
