@@ -2,48 +2,10 @@
   "api_budget": {
     "date": "2026-12-08",
     "timezone": "America/Los_Angeles",
-    "requests": 19,
+    "requests": 21,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-11-30T15:16:09.221919+00:00",
-      "result": "response_received",
-      "prompt_characters": 17601,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3337,
-        "candidatesTokenCount": 611,
-        "totalTokenCount": 3948,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3337
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-11-30T18:29:33.691519+00:00",
-      "result": "response_received",
-      "prompt_characters": 20342,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 4017,
-        "candidatesTokenCount": 772,
-        "totalTokenCount": 4789,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 4017
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-11-30T18:29:48.704998+00:00",
       "result": "failed",
@@ -1689,6 +1651,44 @@
       "prompt_characters": 22116,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-09T07:20:18.758015+00:00",
+      "result": "response_received",
+      "prompt_characters": 25649,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 4935,
+        "candidatesTokenCount": 1248,
+        "totalTokenCount": 6183,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4935
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-09T07:20:33.775215+00:00",
+      "result": "response_received",
+      "prompt_characters": 14702,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 2900,
+        "candidatesTokenCount": 705,
+        "totalTokenCount": 3605,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2900
+          }
+        ],
+        "serviceTier": "standard"
+      }
     }
   ],
   "capacity_recovery_revision": 2,
@@ -14193,6 +14193,16 @@
       "attempted_at": "2026-12-09T07:04:26.026027+00:00",
       "retry_after": "2026-12-10T08:04:26.026027+00:00",
       "headline": "Investors bet on higher interest rates into 2029"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/catastrophe/flood-re-presses-government-to-make-insurance-a-pillar-of-uk-strategy-600421.aspx": {
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-10T08:20:09.819809+00:00",
+      "headline": "Flood Re presses government to make insurance a pillar of UK strategy"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/green-upgrades-are-not-automatically-covered-rebuild-cost-experts-warn-brokers-600420.aspx": {
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-10T08:20:09.819809+00:00",
+      "headline": "Green upgrades are not automatically covered, rebuild cost experts warn brokers"
     }
   },
   "sources": {
@@ -16444,8 +16454,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/national/2026/12/08/894978.htm": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T11:04:26.026027+00:00",
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-09T11:20:09.819809+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -16471,80 +16481,53 @@
       "alternative_search_after": "2026-12-09T11:04:26.026027+00:00"
     },
     "https://www.reinsurancene.ws/tokio-marine-hcc-names-frank-mester-as-president-of-surety-group/": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T11:04:26.026027+00:00",
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-09T11:20:09.819809+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/data-centre-boom-creates-supply-chain-insurance-challenges/": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T11:04:26.026027+00:00",
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-09T11:20:09.819809+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/aegon-appoints-caldwell-as-new-chief-risk-officer/": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T11:04:26.026027+00:00",
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-09T11:20:09.819809+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/aon-lowers-profit-margin-forecast-following-usi-acquisition/": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T11:04:26.026027+00:00",
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-09T11:20:09.819809+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/09/895012.htm": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T11:04:26.026027+00:00",
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-09T11:20:09.819809+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/09/895006.htm": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T11:04:26.026027+00:00",
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-09T11:20:09.819809+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/09/895044.htm": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T11:04:26.026027+00:00",
+      "attempted_at": "2026-12-09T07:20:09.819809+00:00",
+      "retry_after": "2026-12-09T11:20:09.819809+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/09/895000.htm": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T07:19:26.026027+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.insurancebusinessmag.com/uk/news/breaking-news/rac-named-uks-bestperforming-broker-as-falling-rates-squeeze-growth-600417.aspx": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T07:19:26.026027+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.insurancejournal.com/news/west/2026/12/09/894559.htm": {
-      "attempted_at": "2026-12-09T07:04:26.026027+00:00",
-      "retry_after": "2026-12-09T07:19:26.026027+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
     }
   },
   "version": 2,
@@ -16552,5 +16535,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-09T07:19:26.026027+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-09T07:04:56.560257+00:00"
+  "last_generated_at": "2026-12-09T07:20:38.196048+00:00"
 }
