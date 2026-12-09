@@ -1,21 +1,20 @@
 {
   "open": {
-    "schedule": {
-      "key": "schedule",
-      "started_at": "2026-12-09T01:17:29.108918+00:00",
-      "checks": 2,
-      "attempts": [
-        {
-          "at": "2026-12-09T04:56:42.082753+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 279 minutes ago"
-        }
-      ],
-      "reason": "Last newsroom start was 279 minutes ago",
-      "checked_at": "2026-12-09T04:56:42.082753+00:00",
-      "escalated_at": "2026-12-09T04:56:42.082753+00:00",
-      "issue": 52
+    "publication": {
+      "key": "b760057f103d40a58e5e29b56ab63553f1bb3843bc064f7e4ad93f00df41c83c",
+      "started_at": "2026-12-09T07:05:26.958861+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Saved and public edition checksums differ",
+      "checked_at": "2026-12-09T07:05:26.958861+00:00"
+    },
+    "newsroom": {
+      "key": "MODEL_UNAVAILABLE",
+      "started_at": "2026-12-09T07:05:26.958861+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 48248797360",
+      "checked_at": "2026-12-09T07:05:26.958861+00:00"
     }
   },
   "history": [
@@ -778,9 +777,33 @@
         "public_run": "48194879762",
         "checked_at": "2026-12-09T01:17:31.317239+00:00"
       }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-09T01:17:29.108918+00:00",
+      "checks": 2,
+      "attempts": [
+        {
+          "at": "2026-12-09T04:56:42.082753+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Last newsroom start was 279 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 279 minutes ago",
+      "checked_at": "2026-12-09T04:56:42.082753+00:00",
+      "escalated_at": "2026-12-09T04:56:42.082753+00:00",
+      "issue": 52,
+      "component": "schedule",
+      "resolved_at": "2026-12-09T07:05:26.958861+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "48194879762",
+        "checked_at": "2026-12-09T07:05:29.798632+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-09T04:56:42.082753+00:00",
-  "last_successful_public_check": "2026-12-09T04:56:44.652356+00:00",
+  "last_check": "2026-12-09T07:05:26.958861+00:00",
+  "last_successful_public_check": "2026-12-09T07:05:29.798632+00:00",
   "public_run": "48194879762"
 }
