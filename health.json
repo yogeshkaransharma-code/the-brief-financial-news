@@ -3,7 +3,7 @@
     "newsroom": {
       "key": "MODEL_UNAVAILABLE",
       "started_at": "2026-12-10T10:46:13.730520+00:00",
-      "checks": 6,
+      "checks": 7,
       "attempts": [
         {
           "at": "2026-12-10T11:00:19.673486+00:00",
@@ -25,32 +25,38 @@
         }
       ],
       "reason": "Newsroom reports MODEL_UNAVAILABLE in run 48537076981",
-      "checked_at": "2026-12-10T19:17:31.613674+00:00",
+      "checked_at": "2026-12-10T20:17:23.764742+00:00",
       "escalated_at": "2026-12-10T19:17:31.613674+00:00",
       "issue": 56
     },
     "publication": {
       "key": "b17be7d8c4bb2fae6a15368be9b77f7d2e83e6a368aed78f7da30d6da35e6894",
       "started_at": "2026-12-10T19:17:31.613674+00:00",
-      "checks": 1,
+      "checks": 2,
       "attempts": [
         {
           "at": "2026-12-10T19:17:31.613674+00:00",
           "workflow": "publish-site.yml",
           "result": "dispatched",
           "reason": "Latest deploy or reader verification failed"
+        },
+        {
+          "at": "2026-12-10T20:17:23.764742+00:00",
+          "workflow": "publish-site.yml",
+          "result": "reserved",
+          "reason": "Latest deploy or reader verification failed"
         }
       ],
       "reason": "Latest deploy or reader verification failed",
-      "checked_at": "2026-12-10T19:17:31.613674+00:00"
+      "checked_at": "2026-12-10T20:17:23.764742+00:00"
     },
     "schedule": {
       "key": "schedule",
       "started_at": "2026-12-10T19:17:31.613674+00:00",
-      "checks": 1,
+      "checks": 2,
       "attempts": [],
-      "reason": "Last newsroom start was 461 minutes ago",
-      "checked_at": "2026-12-10T19:17:31.613674+00:00"
+      "reason": "Last newsroom start was 521 minutes ago",
+      "checked_at": "2026-12-10T20:17:23.764742+00:00"
     }
   },
   "history": [
@@ -1080,7 +1086,7 @@
       }
     }
   ],
-  "last_check": "2026-12-10T19:17:31.613674+00:00",
-  "last_successful_public_check": "2026-12-10T19:17:33.766023+00:00",
-  "public_run": "48537405684"
+  "last_check": "2026-12-10T20:17:23.764742+00:00",
+  "last_successful_public_check": "2026-12-10T20:17:25.670607+00:00",
+  "public_run": "48626387012"
 }
