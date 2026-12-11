@@ -3,7 +3,7 @@
     "publication": {
       "key": "b17be7d8c4bb2fae6a15368be9b77f7d2e83e6a368aed78f7da30d6da35e6894",
       "started_at": "2026-12-10T19:17:31.613674+00:00",
-      "checks": 6,
+      "checks": 7,
       "attempts": [
         {
           "at": "2026-12-10T19:17:31.613674+00:00",
@@ -25,24 +25,24 @@
         }
       ],
       "reason": "Latest deploy or reader verification failed",
-      "checked_at": "2026-12-11T02:17:29.180335+00:00",
+      "checked_at": "2026-12-11T04:17:19.156534+00:00",
       "escalated_at": "2026-12-10T22:17:25.643876+00:00",
       "issue": 57
     },
     "schedule": {
       "key": "schedule",
-      "started_at": "2026-12-11T02:17:29.180335+00:00",
+      "started_at": "2026-12-11T04:17:19.156534+00:00",
       "checks": 1,
       "attempts": [
         {
-          "at": "2026-12-11T02:17:29.180335+00:00",
+          "at": "2026-12-11T04:17:19.156534+00:00",
           "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 69 minutes ago"
+          "result": "reserved",
+          "reason": "Last newsroom start was 120 minutes ago"
         }
       ],
-      "reason": "Last newsroom start was 69 minutes ago",
-      "checked_at": "2026-12-11T02:17:29.180335+00:00"
+      "reason": "Last newsroom start was 120 minutes ago",
+      "checked_at": "2026-12-11T04:17:19.156534+00:00"
     }
   },
   "history": [
@@ -1136,9 +1136,31 @@
         "public_run": "48660779188",
         "checked_at": "2026-12-11T02:17:34.856217+00:00"
       }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-11T02:17:29.180335+00:00",
+      "checks": 1,
+      "attempts": [
+        {
+          "at": "2026-12-11T02:17:29.180335+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Last newsroom start was 69 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 69 minutes ago",
+      "checked_at": "2026-12-11T02:17:29.180335+00:00",
+      "component": "schedule",
+      "resolved_at": "2026-12-11T04:17:19.156534+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "48660779188",
+        "checked_at": "2026-12-11T04:17:20.621405+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-11T02:17:29.180335+00:00",
-  "last_successful_public_check": "2026-12-11T02:17:34.856217+00:00",
+  "last_check": "2026-12-11T04:17:19.156534+00:00",
+  "last_successful_public_check": "2026-12-11T04:17:20.621405+00:00",
   "public_run": "48660779188"
 }
