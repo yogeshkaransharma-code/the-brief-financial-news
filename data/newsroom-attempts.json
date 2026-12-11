@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-11",
     "timezone": "America/Los_Angeles",
-    "requests": 10,
+    "requests": 11,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-04T22:42:17.936616+00:00",
-      "result": "response_received",
-      "prompt_characters": 16594,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3303,
-        "candidatesTokenCount": 583,
-        "totalTokenCount": 3886,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3303
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-04T22:42:32.955124+00:00",
       "result": "response_received",
@@ -1589,6 +1570,13 @@
     },
     {
       "at": "2026-12-11T16:34:12.682722+00:00",
+      "result": "failed",
+      "prompt_characters": 22197,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-11T16:49:52.643159+00:00",
       "result": "failed",
       "prompt_characters": 22197,
       "purpose": "single_pass_writing",
@@ -18139,14 +18127,14 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-11/australia-lowers-bond-issuance-plan-as-yields-remain-elevated": {
-      "attempted_at": "2026-12-11T02:18:07.002075+00:00",
-      "retry_after": "2026-12-11T08:18:07.002075+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T22:49:39.137646+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-11T06:18:07.002075+00:00"
+      "alternative_search_after": "2026-12-11T20:49:39.137646+00:00"
     },
     "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os": {
       "attempted_at": "2026-12-11T16:33:56.095285+00:00",
@@ -18158,31 +18146,33 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-11/australia-s-bonds-extend-rally-as-stock-slump-spurs-haven-demand": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T16:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T22:49:39.137646+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
-      "stage": "alternative_source",
-      "failures": 2,
+      "stage": "source",
+      "failures": 4,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T16:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T22:49:39.137646+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "failures": 3,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-11T20:49:39.137646+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T16:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T22:49:39.137646+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "failures": 3,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-11T20:49:39.137646+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say": {
       "attempted_at": "2026-12-11T12:18:01.004306+00:00",
@@ -18270,8 +18260,8 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/11/895407.htm": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T14:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18309,15 +18299,15 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/11/895424.htm": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T14:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/calidris-strengthens-quantitative-and-investment-capabilities-with-new-hires/": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T14:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18332,22 +18322,22 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/agentic-ai-adoption-gathers-pace-across-insurance-sector-geneva-association-reports/": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T14:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/11/895437.htm": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T14:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/marsh-launches-100m-bermuda-based-facility-to-simplify-us-construction-excess-casualty-coverage/": {
-      "attempted_at": "2026-12-11T10:18:10.642985+00:00",
-      "retry_after": "2026-12-11T14:18:10.642985+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18404,22 +18394,22 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/dec-severe-storm-outbreak-in-us-to-drive-insured-losses-in-single-digit-billions-aon/": {
-      "attempted_at": "2026-12-11T12:18:01.004306+00:00",
-      "retry_after": "2026-12-11T16:18:01.004306+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/international/2026/12/11/895507.htm": {
-      "attempted_at": "2026-12-11T12:18:01.004306+00:00",
-      "retry_after": "2026-12-11T16:18:01.004306+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/11/895049.htm": {
-      "attempted_at": "2026-12-11T12:18:01.004306+00:00",
-      "retry_after": "2026-12-11T16:18:01.004306+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18587,22 +18577,22 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/adb-expects-steady-growth-in-developing-asia-and-pacific-in-2027/": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T20:33:56.095285+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/daman-partners-with-cope-to-broaden-specialist-insurance-cover-for-gcc-businesses/": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T20:33:56.095285+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/midwest/2026/12/11/895576.htm": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T20:33:56.095285+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18651,9 +18641,44 @@
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
+    "https://www.reinsurancene.ws/abir-members-elect-simons-as-chair-rajeh-and-reardon-as-deputy-chairs/": {
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/11/895416.htm": {
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/11/895336.htm": {
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/11/895489.htm": {
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/11/895483.htm": {
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T20:49:39.137646+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
     "https://www.professionalpensions.com/news/4540376/people-moves-friday-december-2026": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T16:48:56.095285+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T17:04:39.137646+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -18661,8 +18686,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancebusinessmag.com/uk/news/cyber/tesco-customer-data-stolen-as-wave-of-uk-cyberattacks-intensifies-600846.aspx": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T16:48:56.095285+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T17:04:39.137646+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -18670,8 +18695,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/national/2026/12/11/895503.htm": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T16:48:56.095285+00:00",
+      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
+      "retry_after": "2026-12-11T17:04:39.137646+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -18682,7 +18707,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-11T16:48:56.095285+00:00",
+  "quota_pause_until": "2026-12-11T17:04:39.137646+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-11T12:19:56.066928+00:00"
 }
