@@ -2,67 +2,10 @@
   "api_budget": {
     "date": "2026-12-11",
     "timezone": "America/Los_Angeles",
-    "requests": 11,
+    "requests": 14,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-04T22:42:32.955124+00:00",
-      "result": "response_received",
-      "prompt_characters": 12341,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 2366,
-        "candidatesTokenCount": 357,
-        "totalTokenCount": 2723,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 2366
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-12-05T03:02:07.988934+00:00",
-      "result": "response_received",
-      "prompt_characters": 23470,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 4647,
-        "candidatesTokenCount": 1153,
-        "totalTokenCount": 5800,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 4647
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-12-05T03:02:23.001981+00:00",
-      "result": "response_received",
-      "prompt_characters": 18247,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3532,
-        "candidatesTokenCount": 596,
-        "totalTokenCount": 4128,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3532
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-05T11:46:32.652004+00:00",
       "result": "response_received",
@@ -1579,6 +1522,51 @@
       "at": "2026-12-11T16:49:52.643159+00:00",
       "result": "failed",
       "prompt_characters": 22197,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-11T17:10:04.700708+00:00",
+      "result": "response_received",
+      "prompt_characters": 22197,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 4452,
+        "candidatesTokenCount": 811,
+        "totalTokenCount": 5263,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4452
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-11T17:10:19.717728+00:00",
+      "result": "response_received",
+      "prompt_characters": 16743,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3380,
+        "candidatesTokenCount": 804,
+        "totalTokenCount": 4184,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3380
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-11T17:10:34.730921+00:00",
+      "result": "failed",
+      "prompt_characters": 15259,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -14924,8 +14912,8 @@
   },
   "sources": {
     "https://www.professionalpensions.com/news/4057232/live-blog-pensions-news-digest": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T17:03:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:54:49.956653+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
@@ -18237,17 +18225,18 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.fca.org.uk/data/fca-authorisations-operating-service-metrics-2026-27-q2": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T17:03:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:54:49.956653+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "failures": 4,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-11T21:09:49.956653+00:00"
     },
     "https://www.insuranceage.co.uk/insight/7959302/partners-posts-ps795m-loss-after-acquisition-spree": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T20:18:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18267,26 +18256,26 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T17:03:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:54:49.956653+00:00",
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 5,
+      "failures": 6,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T17:03:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:54:49.956653+00:00",
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 4,
+      "failures": 6,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insuranceage.co.uk/insight/7959285/people-moves-7-11-december-2026": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T20:18:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18313,12 +18302,12 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T17:03:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:54:49.956653+00:00",
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 3,
+      "failures": 4,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/agentic-ai-adoption-gathers-pace-across-insurance-sector-geneva-association-reports/": {
@@ -18343,21 +18332,22 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.professionalpensions.com/news/4540322/updated-tpr-urges-trustees-considering-sponsor-swap-member-security": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T17:03:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:54:49.956653+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "failures": 3,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-11T21:09:49.956653+00:00"
     },
     "https://www.professionalpensions.com/news/4540322/tpr-urges-trustees-considering-sponsor-swap-member-security": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T17:03:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:54:49.956653+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "alternative_source",
-      "failures": 2,
+      "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-11/at1-bond-investors-are-underpricing-risk-of-skipped-repayments": {
@@ -18378,17 +18368,18 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T17:03:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:54:49.956653+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "failures": 4,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-11T21:09:49.956653+00:00"
     },
     "https://www.commercialriskonline.com/risk-frontiers-asia-pacific-raymond-aguilar/": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T20:18:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18445,8 +18436,8 @@
       "alternative_search_after": "2026-12-11T20:18:05.058166+00:00"
     },
     "https://www.insurancejournal.com/news/national/2026/12/11/895537.htm": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T20:18:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18486,8 +18477,8 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/cfc-appoints-jennifer-devereaux-as-interim-md-canada/": {
-      "attempted_at": "2026-12-11T16:18:05.058166+00:00",
-      "retry_after": "2026-12-11T20:18:05.058166+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18570,43 +18561,43 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/international/2026/12/11/895518.htm": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T20:33:56.095285+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/adb-expects-steady-growth-in-developing-asia-and-pacific-in-2027/": {
-      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
-      "retry_after": "2026-12-11T20:49:39.137646+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/daman-partners-with-cope-to-broaden-specialist-insurance-cover-for-gcc-businesses/": {
-      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
-      "retry_after": "2026-12-11T20:49:39.137646+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/midwest/2026/12/11/895576.htm": {
-      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
-      "retry_after": "2026-12-11T20:49:39.137646+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/midwest/2026/12/11/895573.htm": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T20:33:56.095285+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/ccr-activates-french-state-guarantee-for-first-time-since-1999-after-drought-losses/": {
-      "attempted_at": "2026-12-11T16:33:56.095285+00:00",
-      "retry_after": "2026-12-11T20:33:56.095285+00:00",
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T21:09:49.956653+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18676,27 +18667,27 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
-    "https://www.professionalpensions.com/news/4540376/people-moves-friday-december-2026": {
-      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
-      "retry_after": "2026-12-11T17:04:39.137646+00:00",
+    "https://www.fca.org.uk/news/warnings/citizens-bank-west-virginia": {
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:24:49.956653+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.insurancebusinessmag.com/uk/news/cyber/tesco-customer-data-stolen-as-wave-of-uk-cyberattacks-intensifies-600846.aspx": {
-      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
-      "retry_after": "2026-12-11T17:04:39.137646+00:00",
+    "https://www.reinsurancene.ws/ai-emerges-as-key-capability-gap-for-london-market-risk-teams-lma-teneo/": {
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:24:49.956653+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.insurancejournal.com/news/national/2026/12/11/895503.htm": {
-      "attempted_at": "2026-12-11T16:49:39.137646+00:00",
-      "retry_after": "2026-12-11T17:04:39.137646+00:00",
+    "https://www.insuranceage.co.uk/broker/7959303/gallagher-notches-up-second-buy-of-2026-with-hnw-specialist": {
+      "attempted_at": "2026-12-11T17:09:49.956653+00:00",
+      "retry_after": "2026-12-11T17:24:49.956653+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -18707,7 +18698,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-11T17:04:39.137646+00:00",
+  "quota_pause_until": "2026-12-11T17:24:49.956653+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-11T12:19:56.066928+00:00"
+  "last_generated_at": "2026-12-11T17:10:27.924222+00:00"
 }
