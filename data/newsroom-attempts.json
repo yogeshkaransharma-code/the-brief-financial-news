@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-12",
     "timezone": "America/Los_Angeles",
-    "requests": 0,
+    "requests": 1,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-05T18:19:30.165129+00:00",
-      "result": "response_received",
-      "prompt_characters": 21943,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 4318,
-        "candidatesTokenCount": 1084,
-        "totalTokenCount": 5402,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 4318
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-05T18:19:45.179950+00:00",
       "result": "response_received",
@@ -1581,6 +1562,25 @@
         ],
         "serviceTier": "standard"
       }
+    },
+    {
+      "at": "2026-12-12T22:31:45.976037+00:00",
+      "result": "response_received",
+      "prompt_characters": 14806,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 2981,
+        "candidatesTokenCount": 325,
+        "totalTokenCount": 3306,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2981
+          }
+        ],
+        "serviceTier": "standard"
+      }
     }
   ],
   "capacity_recovery_revision": 2,
@@ -2612,8 +2612,8 @@
       "headline": "Healey is expected to shield low-income pensioners from income tax – but how will it work?"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors": {
-      "attempted_at": "2026-12-09T21:26:53.263713+00:00",
-      "retry_after": "2026-12-10T22:26:53.263713+00:00",
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T23:31:33.407813+00:00",
       "headline": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider"
     },
     "https://www.finextra.com/pressarticle/111438/tech-mahindra-and-mastercard-team-on-embedded-b2b-payments": {
@@ -14647,8 +14647,8 @@
       "headline": "Peru Central Bank Unexpectedly Halts Interest Rate Increases"
     },
     "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f": {
-      "attempted_at": "2026-12-10T23:12:29.216827+00:00",
-      "retry_after": "2026-12-12T00:12:29.216827+00:00",
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T23:31:33.407813+00:00",
       "headline": "These investors didn’t blink when their retirement accounts fell 30%"
     },
     "https://www.wsj.com/business/financial-services-roundup-market-talk-ac0398a4": {
@@ -14927,8 +14927,8 @@
       "headline": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?"
     },
     "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4": {
-      "attempted_at": "2026-12-11T18:18:16.626016+00:00",
-      "retry_after": "2026-12-12T19:18:16.626016+00:00",
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T23:31:33.407813+00:00",
       "headline": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now"
     },
     "https://www.insurancebusinessmag.com/uk/news/breaking-news/rugby-concussion-claims-thrown-out-and-the-risk-moves-to-the-lawyers-insurers-600875.aspx": {
@@ -14975,6 +14975,16 @@
       "attempted_at": "2026-12-12T11:27:57.689603+00:00",
       "retry_after": "2026-12-13T12:27:57.689603+00:00",
       "headline": "Food bank fears closure could lead to shoplifting"
+    },
+    "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england": {
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T23:31:33.407813+00:00",
+      "headline": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy": {
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T23:31:33.407813+00:00",
+      "headline": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets"
     }
   },
   "sources": {
@@ -15011,33 +15021,6 @@
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
       "stage": "alternative_source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/aviva-to-cut-direct-wealth-platform-charges-saving-customers-up-to-nine-hundred-pounds-a-year/": {
-      "attempted_at": "2026-12-05T20:20:42.221053+00:00",
-      "retry_after": "2026-12-05T21:05:42.221053+00:00",
-      "last_result": "No unambiguous original article or publisher-feed publication date",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.ageas.co.uk/press-releases/2026-press-releases/ageas-uk-clearspeed-technology-motor-household-claims/": {
-      "attempted_at": "2026-12-05T20:20:42.221053+00:00",
-      "retry_after": "2026-12-05T21:05:42.221053+00:00",
-      "last_result": "No unambiguous original article or publisher-feed publication date",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement": {
-      "attempted_at": "2026-12-05T20:20:42.221053+00:00",
-      "retry_after": "2026-12-05T21:05:42.221053+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
@@ -15292,16 +15275,6 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
-    "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1": {
-      "attempted_at": "2026-12-05T20:20:42.221053+00:00",
-      "retry_after": "2026-12-06T02:20:42.221053+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-06T00:20:42.221053+00:00"
-    },
     "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news": {
       "attempted_at": "2026-12-06T17:15:20.391222+00:00",
       "retry_after": "2026-12-06T23:15:20.391222+00:00",
@@ -15356,16 +15329,6 @@
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44": {
-      "attempted_at": "2026-12-05T18:18:53.846078+00:00",
-      "retry_after": "2026-12-06T00:18:53.846078+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-05T22:18:53.846078+00:00"
     },
     "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services": {
       "attempted_at": "2026-12-06T10:28:56.891544+00:00",
@@ -15461,15 +15424,6 @@
       "failures": 4,
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-06T14:44:33.779543+00:00"
-    },
-    "https://www.wsj.com/topics/person/brian-moynihan": {
-      "attempted_at": "2026-12-05T11:46:08.373014+00:00",
-      "retry_after": "2026-12-05T17:46:08.373014+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "alternative_source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0": {
       "attempted_at": "2026-12-06T10:44:33.779543+00:00",
@@ -15603,13 +15557,14 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors": {
-      "attempted_at": "2026-12-09T22:19:31.765903+00:00",
-      "retry_after": "2026-12-09T23:04:31.765903+00:00",
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-12T23:16:33.407813+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-13T02:31:33.407813+00:00"
     },
     "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc": {
       "attempted_at": "2026-12-06T18:51:05.836812+00:00",
@@ -18690,28 +18645,27 @@
       "alternative_search_after": "2026-12-12T03:47:33.571157+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances": {
-      "attempted_at": "2026-12-12T11:27:57.689603+00:00",
-      "retry_after": "2026-12-12T17:27:57.689603+00:00",
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T04:31:33.407813+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 3,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing": {
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T04:31:33.407813+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
       "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-12T15:27:57.689603+00:00"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing": {
-      "attempted_at": "2026-12-12T08:22:52.253513+00:00",
-      "retry_after": "2026-12-12T14:22:52.253513+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-12T12:22:52.253513+00:00"
+      "alternative_search_after": "2026-12-13T02:31:33.407813+00:00"
     },
     "https://www.bbc.co.uk/news/articles/c6regp77nw8ro": {
-      "attempted_at": "2026-12-12T11:27:57.689603+00:00",
-      "retry_after": "2026-12-12T15:27:57.689603+00:00",
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T02:31:33.407813+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18742,6 +18696,16 @@
       "stage": "alternative_source",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy": {
+      "attempted_at": "2026-12-12T22:31:33.407813+00:00",
+      "retry_after": "2026-12-13T04:31:33.407813+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-13T02:31:33.407813+00:00"
     }
   },
   "version": 2,
@@ -18749,5 +18713,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-11T17:24:49.956653+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-11T18:19:05.074195+00:00"
+  "last_generated_at": "2026-12-12T22:31:49.266121+00:00"
 }
