@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-13",
     "timezone": "America/Los_Angeles",
-    "requests": 2,
+    "requests": 3,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-06T00:20:09.681643+00:00",
-      "result": "response_received",
-      "prompt_characters": 15410,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 2931,
-        "candidatesTokenCount": 487,
-        "totalTokenCount": 3418,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 2931
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-06T01:53:19.460977+00:00",
       "result": "response_received",
@@ -1577,6 +1558,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 2515
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-13T21:59:50.362056+00:00",
+      "result": "response_received",
+      "prompt_characters": 10811,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 2106,
+        "candidatesTokenCount": 394,
+        "totalTokenCount": 2500,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2106
           }
         ],
         "serviceTier": "standard"
@@ -15015,6 +15015,16 @@
       "attempted_at": "2026-12-13T18:21:59.558688+00:00",
       "retry_after": "2026-12-14T19:21:59.558688+00:00",
       "headline": "Bank of England expected to raise interest rates for second month in row"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/13/895622.htm": {
+      "attempted_at": "2026-12-13T21:59:36.004681+00:00",
+      "retry_after": "2026-12-14T22:59:36.004681+00:00",
+      "headline": "Trump Signs Spending Bill to Avoid Shutdown; Extends Flood Insurance Program"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again": {
+      "attempted_at": "2026-12-13T21:59:36.004681+00:00",
+      "retry_after": "2026-12-14T22:59:36.004681+00:00",
+      "headline": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again"
     }
   },
   "sources": {
@@ -15072,16 +15082,6 @@
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-13T02:31:33.407813+00:00"
-    },
-    "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc": {
-      "attempted_at": "2026-12-06T18:51:05.836812+00:00",
-      "retry_after": "2026-12-07T00:51:05.836812+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-06T22:51:05.836812+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal": {
       "attempted_at": "2026-12-06T23:18:06.850408+00:00",
@@ -18107,34 +18107,43 @@
       "alternative_search_after": "2026-12-13T02:31:33.407813+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say": {
-      "attempted_at": "2026-12-13T13:42:05.153368+00:00",
-      "retry_after": "2026-12-13T19:42:05.153368+00:00",
+      "attempted_at": "2026-12-13T21:59:36.004681+00:00",
+      "retry_after": "2026-12-14T03:59:36.004681+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-13T17:42:05.153368+00:00"
+      "alternative_search_after": "2026-12-14T01:59:36.004681+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil": {
-      "attempted_at": "2026-12-13T13:42:05.153368+00:00",
-      "retry_after": "2026-12-13T19:42:05.153368+00:00",
+      "attempted_at": "2026-12-13T21:59:36.004681+00:00",
+      "retry_after": "2026-12-14T03:59:36.004681+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-13T17:42:05.153368+00:00"
+      "alternative_search_after": "2026-12-14T01:59:36.004681+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund": {
-      "attempted_at": "2026-12-13T13:42:05.153368+00:00",
-      "retry_after": "2026-12-13T19:42:05.153368+00:00",
+      "attempted_at": "2026-12-13T21:59:36.004681+00:00",
+      "retry_after": "2026-12-14T03:59:36.004681+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again": {
+      "attempted_at": "2026-12-13T21:59:36.004681+00:00",
+      "retry_after": "2026-12-14T03:59:36.004681+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-13T17:42:05.153368+00:00"
+      "alternative_search_after": "2026-12-14T01:59:36.004681+00:00"
     }
   },
   "version": 2,
@@ -18142,5 +18151,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-11T17:24:49.956653+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-13T18:22:13.830734+00:00"
+  "last_generated_at": "2026-12-13T21:59:53.794268+00:00"
 }
