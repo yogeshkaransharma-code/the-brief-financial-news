@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-13",
     "timezone": "America/Los_Angeles",
-    "requests": 1,
+    "requests": 2,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-05T20:21:05.327321+00:00",
-      "result": "response_received",
-      "prompt_characters": 21295,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 4246,
-        "candidatesTokenCount": 780,
-        "totalTokenCount": 5026,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 4246
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-06T00:20:09.681643+00:00",
       "result": "response_received",
@@ -1577,6 +1558,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 2901
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-13T18:22:10.039077+00:00",
+      "result": "response_received",
+      "prompt_characters": 12732,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 2515,
+        "candidatesTokenCount": 379,
+        "totalTokenCount": 2894,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2515
           }
         ],
         "serviceTier": "standard"
@@ -14922,8 +14922,8 @@
       "headline": "Sponsor's message: Survey Report – Payments Modernisation Survey 2026"
     },
     "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8": {
-      "attempted_at": "2026-12-11T18:18:16.626016+00:00",
-      "retry_after": "2026-12-12T19:18:16.626016+00:00",
+      "attempted_at": "2026-12-13T18:21:59.558688+00:00",
+      "retry_after": "2026-12-14T19:21:59.558688+00:00",
       "headline": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?"
     },
     "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4": {
@@ -15010,6 +15010,11 @@
       "attempted_at": "2026-12-13T13:42:05.153368+00:00",
       "retry_after": "2026-12-14T14:42:05.153368+00:00",
       "headline": "Saudi Billionaire Offers to Buy Wealth Fund Stake in Riyad Bank"
+    },
+    "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row": {
+      "attempted_at": "2026-12-13T18:21:59.558688+00:00",
+      "retry_after": "2026-12-14T19:21:59.558688+00:00",
+      "headline": "Bank of England expected to raise interest rates for second month in row"
     }
   },
   "sources": {
@@ -15040,69 +15045,6 @@
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:00:20.391222+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "alternative_source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/newsarticle/48848/scotland-launches-project-to-accelerate-quantum-innovation-in-financial-services": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-02/australia-watchdog-fines-broker-shaw-and-partners-for-deal-leaks": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 7,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 7,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/publications/policy-statements/ps26-27-simplifying-pensions-and-investment-advice-rules": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:15:20.391222+00:00",
-      "last_result": "Several central PDFs linked; needs human source selection",
-      "classification": "EVIDENCE_UNUSABLE",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:00:20.391222+00:00",
-      "last_result": "Original document is outside the bounded UK source-date window",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
     "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-expects-face-rising-demand-year-ahead": {
       "attempted_at": "2026-12-10T23:12:29.216827+00:00",
       "retry_after": "2026-12-10T23:57:29.216827+00:00",
@@ -15111,279 +15053,6 @@
       "stage": "alternative_source",
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/eu-and-china-need-to-trade-smarter-not-less-euccc/": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T21:15:20.391222+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.finextra.com/pressarticle/111855/sgx-fx-secures-mtf-licences-in-uk-and-netherlands": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/pressarticle/111850/triple-a-and-openpayd-connect-stablecoin-payments-with-local-currency-rails-across-uk-and-europe": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:00:20.391222+00:00",
-      "last_result": "Listing date conflicts with the original document publication date",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/pressarticle/111867/onyze-and-csc-group-team-on-digital-assets-in-luxembourg": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T21:51:17.985741+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/pressarticle/111866/kyrgyzstans-kicb-goes-live-with-in-house-processing-centre-powered-by-compass-plus-technologies": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 7,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/publications/consultation-papers/cp26-42-quarterly-consultation-paper-no-54": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:15:20.391222+00:00",
-      "last_result": "Several central PDFs linked; needs human source selection",
-      "classification": "EVIDENCE_UNUSABLE",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://news.sky.com/story/hsbc-scrambles-tech-staff-amid-fears-of-industry-cybersecurity-crisis-13619877": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:00:20.391222+00:00",
-      "last_result": "Listing date conflicts with the original document publication date",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.fca.org.uk/news/news-stories/mr-ratcliffe-consultants-limited-enters-administration": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:00:20.391222+00:00",
-      "last_result": "Original document is outside the bounded UK source-date window",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "alternative_source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:00:20.391222+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.commercialriskonline.com/irrational-competition-weighs-on-turkiyes-outlook-fitch/": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.investmentweek.co.uk/news/4540011/oecd-uk-growth-inflation-trajectory-depend-middle-east-conflict-resolution": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insuranceage.co.uk/insight/7959257/fscs-takes-first-step-in-ratcliffes-administration-case": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 6,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 6,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.reinsurancene.ws/fitch-expects-resilient-insurance-markets-across-emerging-emea-in-2027/": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/midwest/2026/12/04/894683.htm": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 6,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.reinsurancene.ws/sompo-appoints-marc-stoopman-as-head-of-marine-for-belgium-and-the-netherlands/": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.finextra.com/pressarticle/111869/transfergo-joins-call-for-europe-to-commit-long-term-support-to-ukraine": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T23:15:20.391222+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 6,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.reinsurancene.ws/abir-members-contributed-record-2-07bn-to-bermuda-economy-in-2025/": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/ai-leaders-call-on-firms-to-upgrade-encryption/": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/ms-reinsurance-strengthens-financial-risks-team-with-justin-brangman-appointment/": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T21:15:20.391222+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T18:00:20.391222+00:00",
-      "last_result": "Original document is outside the bounded UK source-date window",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 7,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T21:51:17.985741+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-06T19:51:17.985741+00:00"
-    },
-    "https://www.insurancejournal.com/news/east/2026/12/04/894669.htm": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/german-insurers-say-proposed-nat-cat-reforms-fall-well-short/": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T21:15:20.391222+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/southeast/2026/12/04/894665.htm": {
-      "attempted_at": "2026-12-06T17:15:20.391222+00:00",
-      "retry_after": "2026-12-06T21:15:20.391222+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insuranceage.co.uk/insight/7959272/everywhen-divisional-head-departs-after-restructure": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.finextra.com/pressarticle/111854/opentrade-names-dan-appleton-cfo": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T21:51:17.985741+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.insuranceage.co.uk/people/7959269/people-moves-30-november-4-december-2026": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T19:51:17.985741+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-wealth-management-firms": {
       "attempted_at": "2026-12-08T16:22:40.317331+00:00",
@@ -15432,15 +15101,6 @@
       "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-07T03:18:06.850408+00:00"
-    },
-    "https://www.finextra.com/pressarticle/111845/vyntra-and-salv-team-on-cross-bank-fraud-investigations": {
-      "attempted_at": "2026-12-06T15:51:17.985741+00:00",
-      "retry_after": "2026-12-06T21:51:17.985741+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/opinion/silicon-valley-bank-report-michelle-bowman-bdeed3fb": {
       "attempted_at": "2026-12-06T23:18:06.850408+00:00",
@@ -18482,5 +18142,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-11T17:24:49.956653+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-13T13:42:19.095269+00:00"
+  "last_generated_at": "2026-12-13T18:22:13.830734+00:00"
 }
