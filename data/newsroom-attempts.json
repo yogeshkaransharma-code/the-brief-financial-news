@@ -1,37 +1,11 @@
 {
   "api_budget": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "timezone": "America/Los_Angeles",
-    "requests": 3,
+    "requests": 2,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-06T01:53:19.460977+00:00",
-      "result": "response_received",
-      "prompt_characters": 24164,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 5193,
-        "candidatesTokenCount": 809,
-        "totalTokenCount": 6002,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 5193
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-12-06T10:13:44.114908+00:00",
-      "result": "failed",
-      "prompt_characters": 20151,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
     {
       "at": "2026-12-06T10:29:15.795622+00:00",
       "result": "response_received",
@@ -1577,6 +1551,44 @@
           {
             "modality": "TEXT",
             "tokenCount": 2106
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-14T08:13:48.996333+00:00",
+      "result": "response_received",
+      "prompt_characters": 23415,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 4504,
+        "candidatesTokenCount": 1104,
+        "totalTokenCount": 5608,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4504
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-14T08:14:04.008408+00:00",
+      "result": "response_received",
+      "prompt_characters": 23081,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 4591,
+        "candidatesTokenCount": 1155,
+        "totalTokenCount": 5746,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4591
           }
         ],
         "serviceTier": "standard"
@@ -15040,6 +15052,36 @@
       "attempted_at": "2026-12-14T04:39:13.059143+00:00",
       "retry_after": "2026-12-15T05:39:13.059143+00:00",
       "headline": "Canadian fintech hires David Merriby as CEO of future Koho Bank"
+    },
+    "https://www.reinsurancene.ws/consilium-establishes-dedicated-transportation-division-to-expand-us-insurance-offering/": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-15T09:13:35.389224+00:00",
+      "headline": "Consilium establishes dedicated transportation division to expand US insurance offering"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/14/895352.htm": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-15T09:13:35.389224+00:00",
+      "headline": "People Moves: Auto Club President and CEO Backley to Chair Cal State Fullerton Insurance School Board"
+    },
+    "https://www.reinsurancene.ws/eiopa-finds-differences-in-reinsurance-supervision-across-european-markets/": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-15T09:13:35.389224+00:00",
+      "headline": "EIOPA finds differences in reinsurance supervision across European markets"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/mergers-acquisitions/gallagher-buys-robins-row-as-high-net-worth-brokers-draw-consolidators-600953.aspx": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-15T09:13:35.389224+00:00",
+      "headline": "Gallagher buys Robins Row as high net worth brokers draw consolidators"
+    },
+    "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-15T09:13:35.389224+00:00",
+      "headline": "Deutsche Bank Closes Long in Two- to 10-Year Treasury Spread, Ready to Re-Enter"
+    },
+    "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-15T09:13:35.389224+00:00",
+      "headline": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks"
     }
   },
   "sources": {
@@ -18151,8 +18193,8 @@
       "alternative_search_after": "2026-12-14T08:39:13.059143+00:00"
     },
     "https://www.insurancejournal.com/news/east/2026/12/13/895642.htm": {
-      "attempted_at": "2026-12-14T04:39:13.059143+00:00",
-      "retry_after": "2026-12-14T08:39:13.059143+00:00",
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18166,6 +18208,72 @@
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-14T08:39:13.059143+00:00"
+    },
+    "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T14:13:35.389224+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-14T12:13:35.389224+00:00"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/14/895627.htm": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/14/895639.htm": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/anv-launchpad-establishes-revolution-risk/": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/14/895632.htm": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/king-risk-partners-name-erin-wendell-as-cfo/": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/14/895581.htm": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/eiopa-finds-differences-in-reinsurance-supervision-across-european-markets/": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/14/895352.htm": {
+      "attempted_at": "2026-12-14T08:13:35.389224+00:00",
+      "retry_after": "2026-12-14T12:13:35.389224+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
     }
   },
   "version": 2,
@@ -18173,5 +18281,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-11T17:24:49.956653+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-13T21:59:53.794268+00:00"
+  "last_generated_at": "2026-12-14T08:14:09.665837+00:00"
 }
