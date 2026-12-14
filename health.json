@@ -1,19 +1,27 @@
 {
   "open": {
-    "schedule": {
-      "key": "schedule",
-      "started_at": "2026-12-13T21:59:02.907060+00:00",
+    "publication": {
+      "key": "3bf2ee49a7c1ebe8d981d018cbec9f1f0f6b7980630edbcabdfce91b75fb02b2",
+      "started_at": "2026-12-14T03:17:23.426494+00:00",
       "checks": 1,
       "attempts": [
         {
-          "at": "2026-12-13T21:59:02.907060+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 217 minutes ago"
+          "at": "2026-12-14T03:17:23.426494+00:00",
+          "workflow": "publish-site.yml",
+          "result": "reserved",
+          "reason": "UK edition date handover is overdue"
         }
       ],
-      "reason": "Last newsroom start was 217 minutes ago",
-      "checked_at": "2026-12-13T21:59:02.907060+00:00"
+      "reason": "UK edition date handover is overdue",
+      "checked_at": "2026-12-14T03:17:23.426494+00:00"
+    },
+    "schedule": {
+      "key": "schedule",
+      "started_at": "2026-12-14T03:17:23.426494+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Last newsroom start was 318 minutes ago",
+      "checked_at": "2026-12-14T03:17:23.426494+00:00"
     }
   },
   "history": [
@@ -1531,9 +1539,31 @@
         "public_run": "49146377523",
         "checked_at": "2026-12-13T21:59:05.592508+00:00"
       }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-13T21:59:02.907060+00:00",
+      "checks": 1,
+      "attempts": [
+        {
+          "at": "2026-12-13T21:59:02.907060+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Last newsroom start was 217 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 217 minutes ago",
+      "checked_at": "2026-12-13T21:59:02.907060+00:00",
+      "component": "schedule",
+      "resolved_at": "2026-12-14T03:17:23.426494+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "49169543308",
+        "checked_at": "2026-12-14T03:17:25.232400+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-13T21:59:02.907060+00:00",
-  "last_successful_public_check": "2026-12-13T21:59:05.592508+00:00",
-  "public_run": "49146377523"
+  "last_check": "2026-12-14T03:17:23.426494+00:00",
+  "last_successful_public_check": "2026-12-14T03:17:25.232400+00:00",
+  "public_run": "49169543308"
 }
