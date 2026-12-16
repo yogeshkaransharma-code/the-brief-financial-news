@@ -1,21 +1,20 @@
 {
   "open": {
-    "schedule": {
-      "key": "schedule",
-      "started_at": "2026-12-16T02:29:32.710409+00:00",
-      "checks": 2,
-      "attempts": [
-        {
-          "at": "2026-12-16T07:30:02.495960+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 361 minutes ago"
-        }
-      ],
-      "reason": "Last newsroom start was 361 minutes ago",
-      "checked_at": "2026-12-16T07:30:02.495960+00:00",
-      "escalated_at": "2026-12-16T07:30:02.495960+00:00",
-      "issue": 65
+    "publication": {
+      "key": "7ead6cc93a1e48561260bc65aef5652eaa349647115fcec34e72fd942c294176",
+      "started_at": "2026-12-16T12:53:50.753435+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Saved and public edition checksums differ",
+      "checked_at": "2026-12-16T12:53:50.753435+00:00"
+    },
+    "newsroom": {
+      "key": "MODEL_UNAVAILABLE",
+      "started_at": "2026-12-16T12:53:50.753435+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 49800806079",
+      "checked_at": "2026-12-16T12:53:50.753435+00:00"
     }
   },
   "history": [
@@ -1712,9 +1711,33 @@
         "public_run": "49693272621",
         "checked_at": "2026-12-16T02:29:34.756546+00:00"
       }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-16T02:29:32.710409+00:00",
+      "checks": 2,
+      "attempts": [
+        {
+          "at": "2026-12-16T07:30:02.495960+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Last newsroom start was 361 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 361 minutes ago",
+      "checked_at": "2026-12-16T07:30:02.495960+00:00",
+      "escalated_at": "2026-12-16T07:30:02.495960+00:00",
+      "issue": 65,
+      "component": "schedule",
+      "resolved_at": "2026-12-16T12:53:50.753435+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "49693272621",
+        "checked_at": "2026-12-16T12:53:52.294186+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-16T07:30:02.495960+00:00",
-  "last_successful_public_check": "2026-12-16T07:30:04.043486+00:00",
+  "last_check": "2026-12-16T12:53:50.753435+00:00",
+  "last_successful_public_check": "2026-12-16T12:53:52.294186+00:00",
   "public_run": "49693272621"
 }
