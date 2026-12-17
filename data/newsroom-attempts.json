@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-17",
     "timezone": "America/Los_Angeles",
-    "requests": 9,
+    "requests": 10,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-08T12:40:57.857352+00:00",
-      "result": "response_received",
-      "prompt_characters": 25999,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 5145,
-        "candidatesTokenCount": 977,
-        "totalTokenCount": 6122,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 5145
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-08T12:41:12.876625+00:00",
       "result": "response_received",
@@ -1555,6 +1536,13 @@
       "at": "2026-12-17T14:24:57.915692+00:00",
       "result": "failed",
       "prompt_characters": 17275,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-17T15:20:39.587033+00:00",
+      "result": "failed",
+      "prompt_characters": 16844,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -15901,12 +15889,72 @@
       "attempted_at": "2026-12-17T14:24:28.822849+00:00",
       "retry_after": "2026-12-18T15:24:28.822849+00:00",
       "headline": "Sponsor's message: Webinar – Building the Agentic Future: A Blueprint for European Banking Institutions"
+    },
+    "https://www.professionalpensions.com/news/4540695/bank-england-holds-rate-knife-edge-vote-inflation-steadies": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Bank of England holds rate at 4% in knife-edge vote after inflation steadies"
+    },
+    "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too."
+    },
+    "https://www.reinsurancene.ws/shell-completes-9bn-of-longevity-swaps-with-metlife-and-partnerre-as-reinsurers/": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Shell completes £9bn of longevity swaps with MetLife and PartnerRe as reinsurers"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/17/896293.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "PwC: Insurance M&A Activity Shifts Toward Quality, Deal Volume Declines"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/17/896286.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Donalds to Keep Yaworsky, Names Injury Lawyers, Insurance Execs to Advisory Team"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/17/896278.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Russian-Insured Oil, LNG Tankers Face Services Ban in New EU Sanctions Package"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/17/896296.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "French Investment Manager Ardian Hit by ‘Major’ Cybersecurity Incident"
+    },
+    "https://www.moneymarketing.co.uk/deutsche-am-and-russell-investments-launch-private-markets-fund/": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Deutsche AM and Russell Investments launch private markets fund"
+    },
+    "https://www.finextra.com/newsarticle/48912/rabobank-agrees-10-year-mortgage-deal-with-cognizant": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Rabobank agrees 10-year mortgage deal with Cognizant"
+    },
+    "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Struggling Wittenberg University Gets Bond Lifeline With Strings Attached"
+    },
+    "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-18T16:20:21.633969+00:00",
+      "headline": "Robinhood files for OCC national trust bank charter in crypto custody move"
     }
   },
   "sources": {
     "https://www.professionalpensions.com/news/4057232/live-blog-pensions-news-digest": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
@@ -15932,8 +15980,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-expects-face-rising-demand-year-ahead": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "alternative_source",
@@ -15941,14 +15989,13 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-17T18:24:28.822849+00:00"
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services": {
       "attempted_at": "2026-12-11T02:18:07.002075+00:00",
@@ -15987,12 +16034,12 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/dont-let-christmas-getaway-turn-financial-headache-warns-financial-ombudsman-service": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "alternative_source",
-      "failures": 5,
+      "failures": 6,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.commercialriskonline.com/ardonagh-adopts-mediass-brand-for-italy-acquisitions/": {
@@ -17568,12 +17615,12 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview": {
-      "attempted_at": "2026-12-16T21:39:41.533019+00:00",
-      "retry_after": "2026-12-16T22:24:41.533019+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 4,
+      "stage": "alternative_source",
+      "failures": 5,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-16/german-pension-fund-may-reach-2-6-trillion-bundesbank-says": {
@@ -18170,12 +18217,12 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bbc.co.uk/news/articles/c3dky111m40o": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 2,
+      "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://news.sky.com/story/early-revolut-backer-balderton-leads-deal-for-cyberthreat-specialist-sablefell-13624828": {
@@ -18188,21 +18235,21 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers": {
-      "attempted_at": "2026-12-17T13:32:47.476576+00:00",
-      "retry_after": "2026-12-17T14:32:47.476576+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:20:21.633969+00:00",
       "last_result": "Several central PDFs linked; needs human source selection",
       "classification": "EVIDENCE_UNUSABLE",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 2,
+      "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028": {
@@ -18296,21 +18343,21 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 2,
+      "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 2,
+      "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.finextra.com/pressarticle/111999/visa-agentic-ready-programme-across-cemea": {
@@ -18469,9 +18516,108 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
-    "https://www.investmentweek.co.uk/news/4540648/blackrock-income-growth-selects-invesco-global-equity-income-merger": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T14:39:28.822849+00:00",
+    "https://www.insurancejournal.com/news/international/2026/12/17/896296.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T19:20:21.633969+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.finextra.com/newsarticle/48912/rabobank-agrees-10-year-mortgage-deal-with-cognizant": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T21:20:21.633969+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-17T19:20:21.633969+00:00"
+    },
+    "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T21:20:21.633969+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-17T19:20:21.633969+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T21:20:21.633969+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-17T19:20:21.633969+00:00"
+    },
+    "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T16:05:21.633969+00:00",
+      "last_result": "Conflicting original publication dates on source page",
+      "classification": "DATE_UNVERIFIED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/17/896301.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T19:20:21.633969+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/17/896293.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T19:20:21.633969+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/17/896295.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T19:20:21.633969+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.investmentweek.co.uk/news/4540686/hanetf-partners-hanwha-launch-korean-focused-thematic-etfs": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T19:20:21.633969+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/17/896286.htm": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T19:20:21.633969+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T21:20:21.633969+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.professionalpensions.com/news/4540695/bank-england-holds-rate-knife-edge-vote-inflation-steadies": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T15:35:21.633969+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.investmentweek.co.uk/news/4540691/man-group-fixed-income-funds-hit-titan-square-mile-rating-removal-downgrade": {
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T15:35:21.633969+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -18479,17 +18625,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.professionalpensions.com/news/4540639/scottish-widows-selects-ubs-asset-management-run-70bn-pensions-brief": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T14:39:28.822849+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.commercialriskonline.com/commercial-risk-and-business-insurance-to-combine-operations/": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T14:39:28.822849+00:00",
+      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
+      "retry_after": "2026-12-17T15:35:21.633969+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -18500,7 +18637,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-17T14:39:28.822849+00:00",
+  "quota_pause_until": "2026-12-17T15:35:21.633969+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-17T13:49:43.044781+00:00"
 }
