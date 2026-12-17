@@ -1,12 +1,19 @@
 {
   "open": {
-    "publication": {
-      "key": "64084f177f2696a98e37c4d419fcdea1eb6fda8a9f84aee6680cb5e67aafbe03",
-      "started_at": "2026-12-17T19:56:41.069618+00:00",
+    "schedule": {
+      "key": "schedule",
+      "started_at": "2026-12-17T22:18:30.489344+00:00",
       "checks": 1,
-      "attempts": [],
-      "reason": "Saved and public edition checksums differ",
-      "checked_at": "2026-12-17T19:56:41.069618+00:00"
+      "attempts": [
+        {
+          "at": "2026-12-17T22:18:30.489344+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "reserved",
+          "reason": "Last newsroom start was 143 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 143 minutes ago",
+      "checked_at": "2026-12-17T22:18:30.489344+00:00"
     }
   },
   "history": [
@@ -1954,9 +1961,24 @@
         "public_run": "50128876247",
         "checked_at": "2026-12-17T19:56:43.114138+00:00"
       }
+    },
+    {
+      "key": "64084f177f2696a98e37c4d419fcdea1eb6fda8a9f84aee6680cb5e67aafbe03",
+      "started_at": "2026-12-17T19:56:41.069618+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Saved and public edition checksums differ",
+      "checked_at": "2026-12-17T19:56:41.069618+00:00",
+      "component": "publication",
+      "resolved_at": "2026-12-17T22:18:30.489344+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "50144010898",
+        "checked_at": "2026-12-17T22:18:32.088407+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-17T19:56:41.069618+00:00",
-  "last_successful_public_check": "2026-12-17T19:56:43.114138+00:00",
-  "public_run": "50128876247"
+  "last_check": "2026-12-17T22:18:30.489344+00:00",
+  "last_successful_public_check": "2026-12-17T22:18:32.088407+00:00",
+  "public_run": "50144010898"
 }
