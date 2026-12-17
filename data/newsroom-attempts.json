@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-16",
     "timezone": "America/Los_Angeles",
-    "requests": 19,
+    "requests": 20,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-08T08:50:01.463261+00:00",
-      "result": "response_received",
-      "prompt_characters": 16008,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3198,
-        "candidatesTokenCount": 1009,
-        "totalTokenCount": 4207,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3198
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-08T08:50:16.482746+00:00",
       "result": "response_received",
@@ -1577,6 +1558,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 2944
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-17T06:23:48.506534+00:00",
+      "result": "response_received",
+      "prompt_characters": 17464,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3349,
+        "candidatesTokenCount": 663,
+        "totalTokenCount": 4012,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3349
           }
         ],
         "serviceTier": "standard"
@@ -15615,6 +15615,41 @@
       "attempted_at": "2026-12-17T01:54:47.217162+00:00",
       "retry_after": "2026-12-18T02:54:47.217162+00:00",
       "headline": "How Japan Plans to Unlock Investment With a Bigger Corporate Bond Market"
+    },
+    "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-18T07:23:37.152138+00:00",
+      "headline": "US and UK banks enjoy $2.2tn boost from watered-down capital rules"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/17/896141.htm": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-18T07:23:37.152138+00:00",
+      "headline": "15 New ‘Demo Days’ for Insurance Technology Discovery in 2027"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/17/895942.htm": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-18T07:23:37.152138+00:00",
+      "headline": "Schrager Hampson Aviation Insurance Announces Leadership Transition"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-17/canada-s-banks-have-their-eyes-on-europe": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-18T07:23:37.152138+00:00",
+      "headline": "Canada's Banks Have Their Eyes on Europe"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-18T07:23:37.152138+00:00",
+      "headline": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-17/australian-pension-funds-on-track-for-weakest-returns-since-2022": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-18T07:23:37.152138+00:00",
+      "headline": "Australian Pension Funds on Track for Weakest Returns Since 2022"
+    },
+    "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-18T07:23:37.152138+00:00",
+      "headline": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls"
     }
   },
   "sources": {
@@ -15681,51 +15716,12 @@
       "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.bloomberg.com/news/articles/2026-12-10/japan-five-year-bond-sale-demand-in-line-with-12-month-average-mxh0bg3b": {
-      "attempted_at": "2026-12-10T06:17:54.807810+00:00",
-      "retry_after": "2026-12-10T12:17:54.807810+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-10T10:17:54.807810+00:00"
-    },
-    "https://www.finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets": {
-      "attempted_at": "2026-12-10T06:17:54.807810+00:00",
-      "retry_after": "2026-12-10T12:17:54.807810+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-10T10:17:54.807810+00:00"
-    },
-    "https://www.finextra.com/newsarticle/48881/karta-raises-50m-to-bring-us-credit-cards-to-affluent-foreigners": {
-      "attempted_at": "2026-12-10T06:17:54.807810+00:00",
-      "retry_after": "2026-12-10T12:17:54.807810+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-10T10:17:54.807810+00:00"
-    },
     "https://www.insurancejournal.com/news/east/2026/12/10/895182.htm": {
       "attempted_at": "2026-12-10T11:36:57.046038+00:00",
       "retry_after": "2026-12-10T15:36:57.046038+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-10/samurai-bond-sales-hit-seven-year-high-in-global-funding-race": {
-      "attempted_at": "2026-12-10T06:17:54.807810+00:00",
-      "retry_after": "2026-12-10T12:17:54.807810+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/international/2026/12/10/895169.htm": {
       "attempted_at": "2026-12-10T11:36:57.046038+00:00",
@@ -18008,6 +18004,61 @@
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-17T05:54:47.217162+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-17T12:23:37.152138+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-17T10:23:37.152138+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-17/australian-pension-funds-on-track-for-weakest-returns-since-2022": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-17T12:23:37.152138+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-17T10:23:37.152138+00:00"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/17/896179.htm": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-17T10:23:37.152138+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/17/896141.htm": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-17T10:23:37.152138+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/17/895942.htm": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-17T10:23:37.152138+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/17/896185.htm": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-17T10:23:37.152138+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/17/896170.htm": {
+      "attempted_at": "2026-12-17T06:23:37.152138+00:00",
+      "retry_after": "2026-12-17T10:23:37.152138+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
     }
   },
   "version": 2,
@@ -18015,5 +18066,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-16T17:41:58.959947+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-17T00:24:48.803154+00:00"
+  "last_generated_at": "2026-12-17T06:23:52.254453+00:00"
 }
