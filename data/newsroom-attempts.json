@@ -2,36 +2,10 @@
   "api_budget": {
     "date": "2026-12-18",
     "timezone": "America/Los_Angeles",
-    "requests": 9,
+    "requests": 11,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-09T18:44:33.360312+00:00",
-      "result": "failed",
-      "prompt_characters": 10497,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
-    {
-      "at": "2026-12-09T19:18:15.968402+00:00",
-      "result": "response_received",
-      "prompt_characters": 13529,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 2688,
-        "candidatesTokenCount": 508,
-        "totalTokenCount": 3196,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 2688
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-09T19:18:30.985308+00:00",
       "result": "response_received",
@@ -1555,6 +1529,32 @@
       "at": "2026-12-18T14:16:54.860980+00:00",
       "result": "failed",
       "prompt_characters": 15703,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-18T14:36:52.819892+00:00",
+      "result": "response_received",
+      "prompt_characters": 15679,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3214,
+        "candidatesTokenCount": 643,
+        "totalTokenCount": 3857,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3214
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-18T14:37:07.834509+00:00",
+      "result": "failed",
+      "prompt_characters": 16922,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -16376,7 +16376,8 @@
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-18T18:36:39.709016+00:00"
     },
     "https://www.professionalpensions.com/news/4045103/people-moves": {
       "attempted_at": "2026-12-17T23:33:05.156560+00:00",
@@ -19236,8 +19237,8 @@
       "alternative_search_after": "2026-12-18T12:45:09.935757+00:00"
     },
     "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19250,8 +19251,8 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/axa-xl-combines-americas-captive-and-structured-risk-units/": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T17:06:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19345,8 +19346,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19381,22 +19382,22 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/southcentral/2026/12/18/896453.htm": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insuranceage.co.uk/broker/7959320/aub-sells-tysers-specialist-entertainment-and-sports-arm": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/scor-finalises-reinsurance-transactions-with-japan-post-insurance/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19418,18 +19419,19 @@
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-18T18:36:39.709016+00:00"
     },
     "https://www.insurancejournal.com/news/national/2026/12/18/896410.htm": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T17:06:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/deutsche-ruck-secures-100m-of-retro-reinsurance-for-german-earthquake-risks/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19442,29 +19444,29 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/axa-xl-appoints-alonso-tello-as-head-of-alternative-risk-transfer/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/allianz-trade-agrees-sale-of-brazil-business-to-solunion/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/howden-us-appoints-gary-giulietti-as-vice-chairman-to-drive-real-estate-and-construction-growth/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/farmer-mac-expands-agricultural-lending-capacity-through-first-reinsurance-deal/": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T17:06:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19496,64 +19498,64 @@
       "alternative_search_after": "2026-12-18T18:00:22.894861+00:00"
     },
     "https://www.insurancejournal.com/news/national/2026/12/18/896405.htm": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/ec-calls-on-tiktok-to-correct-addictive-design-as-it-issues-record-e1-9bn-fine/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southcentral/2026/12/18/896466.htm": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/midwest/2026/12/18/896462.htm": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/rwe-faces-fresh-lawsuit-for-climate-change-impacts-in-peru/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/midwest/2026/12/18/896458.htm": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/allianz-trade-selling-brazilian-operations-to-solunion/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/us-pc-sector-sees-strong-growth-in-2026/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/agers-names-new-board-members/": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T18:16:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19568,18 +19570,16 @@
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-18T18:16:23.517844+00:00"
     },
-    "https://www.investmentweek.co.uk/news/4540739/henderson-companies-proposes-tender-offer-following-saba-standstill-agreement": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T14:31:23.517844+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+    "https://www.reinsurancene.ws/allstate-recognises-net-cat-benefit-of-123m-as-wildfire-subrogation-recoveries-offset-losses/": {
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T18:36:39.709016+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
     },
-    "https://www.professionalpensions.com/news/4540736/people-moves-friday-december-2026": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T14:31:23.517844+00:00",
+    "https://www.professionalpensions.com/news/4540731/nest-advances-nicotine-investment-ban-following-member-assembly": {
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T14:51:39.709016+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -19587,8 +19587,17 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.investmentweek.co.uk/news/4540732/home-reit-subsidiaries-enter-wind-beleaguered-trust-collapse": {
-      "attempted_at": "2026-12-18T14:16:23.517844+00:00",
-      "retry_after": "2026-12-18T14:31:23.517844+00:00",
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T14:51:39.709016+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.professionalpensions.com/news/4540724/professional-pensions-stories": {
+      "attempted_at": "2026-12-18T14:36:39.709016+00:00",
+      "retry_after": "2026-12-18T14:51:39.709016+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -19599,7 +19608,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-18T14:31:23.517844+00:00",
+  "quota_pause_until": "2026-12-18T14:51:39.709016+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-18T14:16:47.595115+00:00"
+  "last_generated_at": "2026-12-18T14:37:00.275133+00:00"
 }
