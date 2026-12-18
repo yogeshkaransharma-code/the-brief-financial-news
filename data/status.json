@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-18T09:01:40.376044+00:00",
+  "checked_at": "2026-12-18T09:18:18.870116+00:00",
   "uk_date": "2026-12-18",
-  "outcome": "BLOCKED",
-  "editorial_outcome": "BLOCKED",
-  "technical_status": "ASSESSED",
-  "pipeline_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-18T07:17:20.239354+00:00",
+  "outcome": "PUBLISHED",
+  "editorial_outcome": "PUBLISHED",
+  "technical_status": "SAVED",
+  "pipeline_condition": "OK",
+  "last_generated_at": "2026-12-18T09:18:18.134730+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
     "result": "NOT_RUN"
   },
-  "published_this_run": 0,
-  "genuine_same_day_articles": 3,
+  "published_this_run": 9,
+  "genuine_same_day_articles": 12,
   "editorial_selection": {
     "result": "SELECTED",
     "requests": 0,
@@ -20,6 +20,11 @@
       {
         "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/dale-moves-100m-lloyds-bank-facility-into-london-bridge-2-in-market-first-601602.aspx",
         "category": "Banking",
+        "reason": "Relevant current development supported by a complete accessible source"
+      },
+      {
+        "url": "https://www.insuranceage.co.uk/insight/7959311/people-moves-14-18-december-2026",
+        "category": "Insurance",
         "reason": "Relevant current development supported by a complete accessible source"
       },
       {
@@ -61,56 +66,69 @@
     "skipped": [],
     "deferred": []
   },
-  "published_total": 1422,
-  "last_article_at": "2026-12-18T07:17:20.804413+00:00",
-  "fresh_source_candidates": 38,
-  "verified_original_candidates": 9,
+  "published_total": 1431,
+  "last_article_at": "2026-12-18T09:18:18.635963+00:00",
+  "fresh_source_candidates": 42,
+  "verified_original_candidates": 10,
   "candidates_by_sector": {
-    "Insurance": 25,
-    "Banking": 13
+    "Banking": 15,
+    "Insurance": 27
   },
   "verified_by_sector": {
     "Banking": 1,
-    "Insurance": 8
+    "Insurance": 9
   },
-  "articles_commissioned": 8,
-  "articles_held": 4,
+  "articles_commissioned": 9,
+  "articles_held": 2,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-  "articles_ready_to_publish": 1,
+  "articles_ready_to_publish": 10,
   "primary_indexes_checked": 31,
   "primary_index_failures": 6,
-  "feeds_working": 40,
-  "feed_failures": 1,
+  "feeds_working": 41,
+  "feed_failures": 0,
   "ai_budget": {
     "quota_date": "2026-12-18",
     "quota_timezone": "America/Los_Angeles",
-    "requests_this_run": 1,
-    "requests_today_including_this_run": 2,
+    "requests_this_run": 3,
+    "requests_today_including_this_run": 5,
     "run_limit": 7,
     "daily_limit": null,
     "remaining_today": null,
     "daily_limit_source": "provider",
-    "remaining_this_run": 6
+    "remaining_this_run": 4
   },
-  "quota_pause_until": "2026-12-18T09:16:25.445557+00:00",
+  "quota_pause_until": null,
   "pipeline_metrics": {
-    "discovered_unique": 514,
-    "outside_uk_date": 251,
-    "already_published_or_retired": 88,
+    "discovered_unique": 501,
+    "outside_uk_date": 237,
+    "already_published_or_retired": 86,
     "irrelevant": 5,
-    "unsupported_route": 132,
-    "fresh_relevant_candidates": 38,
-    "sources_successfully_retrieved": 5,
-    "source_checkpoints_reused": 20,
-    "outside_uk_market": 15,
-    "outside_sector_content": 1,
-    "verified_original_candidates": 9,
-    "articles_ready_to_publish": 1,
-    "drafts_recovered": 1
+    "unsupported_route": 131,
+    "fresh_relevant_candidates": 42,
+    "source_failures": 1,
+    "sources_successfully_retrieved": 3,
+    "source_checkpoints_reused": 25,
+    "outside_sector_content": 2,
+    "outside_uk_market": 16,
+    "verified_original_candidates": 10,
+    "articles_ready_to_publish": 10,
+    "drafts_recovered": 1,
+    "articles_drafted": 9
   },
-  "source_fallbacks": [],
+  "source_fallbacks": [
+    {
+      "source": "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey",
+      "result": "Public alternative search completed",
+      "candidates": 0
+    },
+    {
+      "source": "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey",
+      "alternatives_found": 0,
+      "result": "No matching alternative in checked sources"
+    }
+  ],
   "candidate_outcomes": [
     {
       "title": "Skills gaps putting pressure on UK’s manufacturing and industrial workforce",
@@ -185,29 +203,6 @@
       "source_date": "2026-12-01"
     },
     {
-      "title": "Keep your online banking safe – do not share login details with third-party agents",
-      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
-      "title": "Innovation must not come at the expense of member security, says TPR",
-      "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/innovation-must-not-come-at-the-expense-of-member-security",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
-    },
-    {
-      "title": "TPR sets expectations with new guidance on sole trustee pension models",
-      "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/tpr-sets-expectations-with-new-guidance-on-sole-trustee-pension-models",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
       "title": "Read more about the 'Financial Ombudsman Service appoints Executive Director of Casework Operations and Deputy Chief Ombudsman' news item",
       "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman",
       "result": "excluded",
@@ -230,6 +225,29 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-02"
+    },
+    {
+      "title": "Innovation must not come at the expense of member security, says TPR",
+      "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/innovation-must-not-come-at-the-expense-of-member-security",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
+    },
+    {
+      "title": "TPR sets expectations with new guidance on sole trustee pension models",
+      "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/tpr-sets-expectations-with-new-guidance-on-sole-trustee-pension-models",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
+      "title": "Keep your online banking safe – do not share login details with third-party agents",
+      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
     },
     {
       "title": "Making mortgages fit real lives, for all of life 17/12/2026",
@@ -312,6 +330,30 @@
       "source_date": "2026-12-09"
     },
     {
+      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-14"
+    },
+    {
+      "title": "SME lending almost a quarter higher than last year",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/sme-lending-almost-quarter-higher-last-year",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
+    },
+    {
+      "title": "Mortgage lending slows while households continue to build savings",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-lending-slows-while-households-continue-build-savings",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-01"
+    },
+    {
       "title": "Spatial Finance in Action: Lloyds Banking Group and Ordnance Survey test AI to match property addres",
       "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
       "result": "excluded",
@@ -352,35 +394,12 @@
       "source_date": "2026-12-03"
     },
     {
-      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-14"
-    },
-    {
-      "title": "SME lending almost a quarter higher than last year",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/sme-lending-almost-quarter-higher-last-year",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
-    },
-    {
-      "title": "Mortgage lending slows while households continue to build savings",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-lending-slows-while-households-continue-build-savings",
+      "title": "Ageas UK introduces Clearspeed technology across motor and household claims",
+      "source": "https://www.ageas.co.uk/press-releases/2026-press-releases/ageas-uk-clearspeed-technology-motor-household-claims/",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-01"
-    },
-    {
-      "title": "Press Release • 2 Dec 2026 ‘The Human Element’ announced as theme for The BIBA Conference 2027",
-      "source": "https://www.biba.org.uk/press-releases/biba-conference-2027-theme-the-human-element/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
     },
     {
       "title": "Prudential Regulation // Policy statement 16 December 2026 LIAF03/26 – Low Impact Amendments Finalisation... LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -391,16 +410,16 @@
       "source_date": "2026-12-16"
     },
     {
-      "title": "Prudential Regulation // Policy statement 11 December 2026 PS23/26 – Funded reinsurance PS23/26 – Funded reinsurance",
-      "source": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
+      "title": "Prudential Regulation // Supervisory statement 11 December 2026 SS5/24 – Funded reinsurance SS5/24 – Funded reinsurance",
+      "source": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-11"
     },
     {
-      "title": "Prudential Regulation // Supervisory statement 11 December 2026 SS5/24 – Funded reinsurance SS5/24 – Funded reinsurance",
-      "source": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
+      "title": "Prudential Regulation // Policy statement 11 December 2026 PS23/26 – Funded reinsurance PS23/26 – Funded reinsurance",
+      "source": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
@@ -478,6 +497,13 @@
       "source_date": "2026-11-30"
     },
     {
+      "title": "Press Release • 2 Dec 2026 ‘The Human Element’ announced as theme for The BIBA Conference 2027",
+      "source": "https://www.biba.org.uk/press-releases/biba-conference-2027-theme-the-human-element/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
       "title": "LMA and IUA announce 2027 committee election results",
       "source": "https://lmalloyds.com/lma-and-iua-announce-2027-committee-election-results/",
       "result": "excluded",
@@ -550,124 +576,6 @@
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Already published or retired"
-    },
-    {
-      "title": "Great American UK Hires Ashleigh Gwilliam to Drive MGA Capacity Partnerships",
-      "source": "https://mgaa.co.uk/great-american-uk-hires-ashleigh-gwilliam-to-drive-mga-capacity-partnerships/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "Lumara Insurance: Autonomy, creativity and consolidation: where the MGA market is moving in 2027",
-      "source": "https://mgaa.co.uk/lumara-insurance-autonomy-creativity-and-consolidation-where-the-mga-market-is-moving-in-2027/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-17"
-    },
-    {
-      "title": "Independent Review of the Building Safety Regulatory Regime: Call for Evidence",
-      "source": "https://mgaa.co.uk/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
-      "title": "Ventis: Price rises, underpriced risks and the homogenising impact of AI will all impact the property market in 2027, predicts Ventis CEO",
-      "source": "https://mgaa.co.uk/ventis-price-rises-underpriced-risks-and-the-homogenising-impact-of-ai-will-all-impact-the-property-market-in-2027-predicts-ventis-ceo/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
-      "title": "Majesco: Modernize Underwriting and Eliminate the Bottlenecks",
-      "source": "https://mgaa.co.uk/majesco-modernize-underwriting-and-eliminate-the-bottlenecks/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-15"
-    },
-    {
-      "title": "Model Cyber Policy Wording for SME Insureds Published",
-      "source": "https://mgaa.co.uk/model-cyber-policy-wording-for-sme-insureds-published/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "MGAA launches Technical Claims Working Group",
-      "source": "https://mgaa.co.uk/mgaa-launches-technical-claims-working-group/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-08"
-    },
-    {
-      "title": "VIPR: Delegated authority needs to fix its data problem once and for all",
-      "source": "https://mgaa.co.uk/delegated-authority-needs-to-fix-its-data-problem-once-and-for-all/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Websure: Turning Data into a Strategic Advantage",
-      "source": "https://mgaa.co.uk/websure-turning-data-into-a-strategic-advantage/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Total Systems: Beyond the bordereaux – Why connected policy administration is key to MGA growth",
-      "source": "https://mgaa.co.uk/total-systems-beyond-the-bordereaux-why-connected-policy-administration-is-key-to-mga-growth/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "The Administration Hub: Beyond the Technology – Why Operational Support Matters for Policy Administration and Bordereaux in 2026",
-      "source": "https://mgaa.co.uk/the-administration-hub-beyond-the-technology-why-operational-support-matters-for-policy-administration-and-bordereaux-in-2026/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "TCG Process: Scaling Submission Intake Without Expanding Operational Overhead",
-      "source": "https://mgaa.co.uk/tcg-process-scaling-submission-intake-without-expanding-operational-overhead/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "RDT: When the market softens, the back office speaks up",
-      "source": "https://mgaa.co.uk/rdt-when-the-market-softens-the-back-office-speaks-up/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Outrun: The two levers of growth – speed and control",
-      "source": "https://mgaa.co.uk/outrun-the-two-levers-of-growth-speed-and-control/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Earnix: 2027 – Why MGAs Must Turn AI Intelligence Into Action",
-      "source": "https://mgaa.co.uk/earnix-2027-why-mgas-must-turn-ai-intelligence-into-action/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
     },
     {
       "title": "Cyber’s soft market has room to run in 2027— but risks are catching up",
@@ -3538,22 +3446,6 @@
       "source_date": "2026-12-16"
     },
     {
-      "title": "PG&E Completes 400 Miles of Underground Power Lines in 2026",
-      "source": "https://www.insurancejournal.com/news/west/2026/12/16/896014.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
-      "title": "Element Risk Reports Acquisition of Virginia’s Garlow Insurance Agency",
-      "source": "https://www.insurancejournal.com/news/east/2026/12/16/895929.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
       "title": "California Targets Brokers in Fight Against Secret Home Listings",
       "source": "https://www.insurancejournal.com/news/west/2026/12/16/895807.htm",
       "result": "excluded",
@@ -3689,13 +3581,6 @@
       "reason": "No reviewed article route in source registry"
     },
     {
-      "title": "Near prime high-LTV options are insufficient, say brokers",
-      "source": "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/11/near-prime-high-ltv-options-are-insufficient-say-brokers/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
       "title": "Eurozone Bond Yields Little Changed as Quiet Sessions Loom",
       "source": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24",
       "result": "retry deferred",
@@ -3813,6 +3698,15 @@
       "retry_after": "2026-12-18T14:45:09.935757+00:00"
     },
     {
+      "title": "Finextra & Volante release the sixth edition of The Payments Modernisation Survey",
+      "source": "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-18T15:17:29.073066+00:00"
+    },
+    {
       "title": "Dale moves $100m Lloyds Bank facility into London Bridge 2 in market first",
       "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/dale-moves-100m-lloyds-bank-facility-into-london-bridge-2-in-market-first-601602.aspx",
       "result": "source verified",
@@ -3822,8 +3716,24 @@
       "capture_method": "checkpoint"
     },
     {
-      "title": "Zurich appoints Petra Riga-Müller as Global Head of Customer & Distribution Management",
-      "source": "https://www.reinsurancene.ws/zurich-appoints-petra-riga-muller-as-global-head-of-customer-distribution-management/",
+      "title": "www.silvertideventures.pro",
+      "source": "https://www.fca.org.uk/news/warnings/wwwsilvertideventurespro",
+      "result": "rejected",
+      "stage": "sector",
+      "reason": "No substantive insurance, banking or related financial-services story"
+    },
+    {
+      "title": "People Moves: 14 – 18 December 2026",
+      "source": "https://www.insuranceage.co.uk/insight/7959311/people-moves-14-18-december-2026",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "18e6391b23202beb58133f39103a4b0203625b281be5a21ffa042e384bc37b57",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "Supply Chain Fallout After Woolworths Hack Leaves Australian Farmers Shaken",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/18/896438.htm",
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
@@ -3835,14 +3745,7 @@
       "stage": "source",
       "reason": "Complete dated source, with UK financial subject established in the full source",
       "source_sha256": "2e27cfc480202bd1b9ef967b5a117ee22454ccf995c51b3edf30d427115c9c11",
-      "capture_method": "retrieved"
-    },
-    {
-      "title": "How One Obscure Hack Hit Long List of Australian Businesses",
-      "source": "https://www.insurancejournal.com/news/international/2026/12/18/896434.htm",
-      "result": "rejected",
-      "stage": "sector",
-      "reason": "No substantive insurance, banking or related financial-services story"
+      "capture_method": "checkpoint"
     },
     {
       "title": "Everest names Mark Shaw as Head of Portfolio Solutions for Global Wholesale & Specialty",
@@ -3854,13 +3757,20 @@
       "capture_method": "checkpoint"
     },
     {
+      "title": "How One Obscure Hack Hit Long List of Australian Businesses",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/18/896434.htm",
+      "result": "rejected",
+      "stage": "sector",
+      "reason": "No substantive insurance, banking or related financial-services story"
+    },
+    {
       "title": "Zurich reshapes broker-facing leadership at both ends of the group ahead of 2027",
       "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/zurich-reshapes-brokerfacing-leadership-at-both-ends-of-the-group-ahead-of-2027-601611.aspx",
       "result": "source verified",
       "stage": "source",
       "reason": "Complete dated source, with UK financial subject established in the full source",
       "source_sha256": "0fce91fe418abad785360c43833125c0f76e029d477f9d41e4666e9f54fc980e",
-      "capture_method": "retrieved"
+      "capture_method": "checkpoint"
     },
     {
       "title": "London market extends GEMINI Claims Platform deal with Ecliptic",
@@ -3878,7 +3788,7 @@
       "stage": "source",
       "reason": "Complete dated source, with UK financial subject established in the full source",
       "source_sha256": "5bd55173b9a009110c7a8e52c052b6e8d6035c78d90d54c435d6395d9935029b",
-      "capture_method": "retrieved"
+      "capture_method": "checkpoint"
     },
     {
       "title": "Kingfisher and Greenlight turn motorsport crash stories into YouTube series",
@@ -3887,7 +3797,7 @@
       "stage": "source",
       "reason": "Complete dated source, with UK financial subject established in the full source",
       "source_sha256": "93e315d5f989f8f55740aaafdbb9187236450acf7e1acb9397b295fef9a2feed",
-      "capture_method": "retrieved"
+      "capture_method": "checkpoint"
     },
     {
       "title": "S&P lifts ARAG UK outlook to positive as DAS integration nears end",
@@ -3908,8 +3818,8 @@
       "capture_method": "checkpoint"
     },
     {
-      "title": "Mandarin Re joins the Insurance Association of the Caribbean",
-      "source": "https://www.reinsurancene.ws/mandarin-re-joins-the-insurance-association-of-the-caribbean/",
+      "title": "Zurich appoints Petra Riga-Müller as Global Head of Customer & Distribution Management",
+      "source": "https://www.reinsurancene.ws/zurich-appoints-petra-riga-muller-as-global-head-of-customer-distribution-management/",
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
@@ -3936,8 +3846,8 @@
       "reason": "No UK insurance or banking connection in the complete source"
     },
     {
-      "title": "Lincoln Financial appoints Max Brodén as Chief Financial Officer",
-      "source": "https://www.reinsurancene.ws/lincoln-financial-appoints-max-broden-as-chief-financial-officer/",
+      "title": "Mandarin Re joins the Insurance Association of the Caribbean",
+      "source": "https://www.reinsurancene.ws/mandarin-re-joins-the-insurance-association-of-the-caribbean/",
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
@@ -3952,6 +3862,13 @@
     {
       "title": "The New Energy Permitting Law Will Likely Reshape Environmental Litigation",
       "source": "https://www.insurancejournal.com/news/national/2026/12/18/896378.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Lincoln Financial appoints Max Brodén as Chief Financial Officer",
+      "source": "https://www.reinsurancene.ws/lincoln-financial-appoints-max-broden-as-chief-financial-officer/",
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
@@ -4015,29 +3932,65 @@
     {
       "title": "Dale moves $100m Lloyds Bank facility into London Bridge 2 in market first",
       "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/dale-moves-100m-lloyds-bank-facility-into-london-bridge-2-in-market-first-601602.aspx",
-      "result": "held back",
+      "result": "ready to publish",
       "stage": "writing",
-      "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "retry_after": "2026-12-18T09:16:25.445557+00:00"
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "People Moves: 14 – 18 December 2026",
+      "source": "https://www.insuranceage.co.uk/insight/7959311/people-moves-14-18-december-2026",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
     },
     {
       "title": "Speed is the pitch. Loss ratios are the proof",
       "source": "https://www.insurancebusinessmag.com/uk/news/technology/speed-is-the-pitch--loss-ratios-are-the-proof-601617.aspx",
-      "result": "held back",
+      "result": "ready to publish",
       "stage": "writing",
-      "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "retry_after": "2026-12-18T09:16:25.445557+00:00"
+      "reason": "Source-based article complete; no independent AI review requested"
     },
     {
       "title": "Everest names Mark Shaw as Head of Portfolio Solutions for Global Wholesale & Specialty",
       "source": "https://www.reinsurancene.ws/everest-names-mark-shaw-as-head-of-portfolio-solutions-for-global-wholesale-specialty/",
-      "result": "held back",
+      "result": "ready to publish",
       "stage": "writing",
-      "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "retry_after": "2026-12-18T09:16:25.445557+00:00"
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "Zurich reshapes broker-facing leadership at both ends of the group ahead of 2027",
+      "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/zurich-reshapes-brokerfacing-leadership-at-both-ends-of-the-group-ahead-of-2027-601611.aspx",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "Insurance DataLab brings insurer scorecards closer to BIBA broker network",
+      "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/insurance-datalab-brings-insurer-scorecards-closer-to-biba-broker-network-601610.aspx",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "Kingfisher and Greenlight turn motorsport crash stories into YouTube series",
+      "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/kingfisher-and-greenlight-turn-motorsport-crash-stories-into-youtube-series-601609.aspx",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "S&P lifts ARAG UK outlook to positive as DAS integration nears end",
+      "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/sandp-lifts-arag-uk-outlook-to-positive-as-das-integration-nears-end-601601.aspx",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "Insurance moves: Arch, Everywhen, Miller, MetLife UK",
+      "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/insurance-moves-arch-everywhen-miller-metlife-uk-601600.aspx",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
     }
   ],
   "discovery_errors": [
@@ -4045,13 +3998,8 @@
     "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "Association of British Insurers: HTTPError HTTP Error 403: Forbidden",
     "Chubb UK: HTTPError HTTP Error 403: Forbidden",
-    "QBE Europe: HTTPError HTTP Error 403: Forbidden",
     "Revolut UK: HTTPError HTTP Error 403: Forbidden",
-    {
-      "source": "Money Marketing",
-      "url": "https://www.moneymarketing.co.uk/feed/",
-      "error": "HTTP Error 403: Forbidden"
-    }
+    "QBE Europe: HTTPError HTTP Error 403: Forbidden"
   ],
   "publication_holds": [
     {
@@ -4061,116 +4009,13 @@
       ]
     }
   ],
-  "run_id": "50262014310",
+  "run_id": "50264635375",
   "event": "workflow_dispatch",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/50262014310",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/50264635375",
   "publisher_links": 0,
   "discovery_headlines": 30,
-  "publisher_desk_checked_at": "2026-12-18T09:01:23.250628+00:00",
+  "publisher_desk_checked_at": "2026-12-18T09:17:25.991353+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "49693136117",
-      "event": "schedule",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/49693136117",
-      "editorial_outcome": "PUBLISHED",
-      "published_this_run": 1,
-      "publisher_links": 0,
-      "discovery_headlines": 3,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 4,
-      "verified_by_sector": {
-        "Insurance": 1
-      },
-      "ai_budget": {
-        "quota_date": "2026-12-15",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 1,
-        "requests_today_including_this_run": 2,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 6
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 498,
-        "outside_uk_date": 313,
-        "already_published_or_retired": 49,
-        "irrelevant": 5,
-        "unsupported_route": 127,
-        "fresh_relevant_candidates": 4,
-        "source_failures": 3,
-        "sources_successfully_retrieved": 1,
-        "source_checkpoints_reused": 0,
-        "verified_original_candidates": 1,
-        "articles_ready_to_publish": 1,
-        "articles_drafted": 1
-      },
-      "source_fallbacks": [
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-16/south-korean-won-falls-1-as-investors-sell-tech-bank-stocks",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-16/south-korean-won-falls-1-as-investors-sell-tech-bank-stocks",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-16/bank-indonesia-faces-another-tough-rate-call-on-weak-rupiah-poor-sentiment",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-16/bank-indonesia-faces-another-tough-rate-call-on-weak-rupiah-poor-sentiment",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        }
-      ],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 1,
-      "technical_status": "LIVE_VERIFIED",
-      "pipeline_condition": "OK",
-      "commissioned_stories": [
-        {
-          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/ai-hackers-are-about-to-go-solo--brokers-have-a-short-window-to-get-clients-ready-601239.aspx",
-          "category": "Insurance",
-          "reason": "Relevant current development supported by a complete accessible source"
-        }
-      ],
-      "checked_at": "2026-12-16T01:29:57.404494+00:00",
-      "saved_article_ids": [
-        "ai-f7edaf77d8fb5fa9154f"
-      ],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 489,
-        "eligibility:rejected": 5,
-        "source:held back": 3,
-        "source:source verified": 1,
-        "writing:ready to publish": 1
-      },
-      "deployment": "success",
-      "live_check": "success",
-      "browser_check": "success",
-      "articles_visible_this_run": 1,
-      "live_article_ids": [
-        "ai-f7edaf77d8fb5fa9154f"
-      ],
-      "public_verified_at": "2026-12-16T01:31:50.405080+00:00",
-      "deployment_run_id": "49693272621"
-    },
     {
       "run_id": "49744292828",
       "event": "workflow_dispatch",
@@ -8333,6 +8178,107 @@
         "uk_market:rejected": 14,
         "source:source verified": 5,
         "sector:rejected": 2,
+        "writing:ready to publish": 1,
+        "writing:held back": 3
+      }
+    },
+    {
+      "run_id": "50262014310",
+      "event": "workflow_dispatch",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/50262014310",
+      "editorial_outcome": "BLOCKED",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 30,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 38,
+      "verified_by_sector": {
+        "Banking": 1,
+        "Insurance": 8
+      },
+      "ai_budget": {
+        "quota_date": "2026-12-18",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 1,
+        "requests_today_including_this_run": 2,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 6
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 514,
+        "outside_uk_date": 251,
+        "already_published_or_retired": 88,
+        "irrelevant": 5,
+        "unsupported_route": 132,
+        "fresh_relevant_candidates": 38,
+        "sources_successfully_retrieved": 5,
+        "source_checkpoints_reused": 20,
+        "outside_uk_market": 15,
+        "outside_sector_content": 1,
+        "verified_original_candidates": 9,
+        "articles_ready_to_publish": 1,
+        "drafts_recovered": 1
+      },
+      "source_fallbacks": [],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 1,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "MODEL_UNAVAILABLE",
+      "commissioned_stories": [
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/dale-moves-100m-lloyds-bank-facility-into-london-bridge-2-in-market-first-601602.aspx",
+          "category": "Banking",
+          "reason": "Relevant current development supported by a complete accessible source"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/technology/speed-is-the-pitch--loss-ratios-are-the-proof-601617.aspx",
+          "category": "Insurance",
+          "reason": "Relevant current development supported by a complete accessible source"
+        },
+        {
+          "url": "https://www.reinsurancene.ws/everest-names-mark-shaw-as-head-of-portfolio-solutions-for-global-wholesale-specialty/",
+          "category": "Insurance",
+          "reason": "Relevant current development supported by a complete accessible source"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/zurich-reshapes-brokerfacing-leadership-at-both-ends-of-the-group-ahead-of-2027-601611.aspx",
+          "category": "Insurance",
+          "reason": "Relevant current development supported by a complete accessible source"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/insurance-datalab-brings-insurer-scorecards-closer-to-biba-broker-network-601610.aspx",
+          "category": "Insurance",
+          "reason": "Relevant current development supported by a complete accessible source"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/kingfisher-and-greenlight-turn-motorsport-crash-stories-into-youtube-series-601609.aspx",
+          "category": "Insurance",
+          "reason": "Relevant current development supported by a complete accessible source"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/sandp-lifts-arag-uk-outlook-to-positive-as-das-integration-nears-end-601601.aspx",
+          "category": "Insurance",
+          "reason": "Relevant current development supported by a complete accessible source"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/insurance-moves-arch-everywhen-miller-metlife-uk-601600.aspx",
+          "category": "Insurance",
+          "reason": "Relevant current development supported by a complete accessible source"
+        }
+      ],
+      "checked_at": "2026-12-18T09:01:40.376044+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 471,
+        "eligibility:rejected": 5,
+        "source:retry deferred": 13,
+        "source:source verified": 9,
+        "uk_market:rejected": 15,
+        "sector:rejected": 1,
         "writing:ready to publish": 1,
         "writing:held back": 3
       }
