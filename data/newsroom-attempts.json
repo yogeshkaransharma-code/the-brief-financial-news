@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-18",
     "timezone": "America/Los_Angeles",
-    "requests": 6,
+    "requests": 7,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-09T18:43:48.305390+00:00",
-      "result": "response_received",
-      "prompt_characters": 15982,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3173,
-        "candidatesTokenCount": 721,
-        "totalTokenCount": 3894,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3173
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-09T18:44:03.326935+00:00",
       "result": "response_received",
@@ -1579,6 +1560,13 @@
       "at": "2026-12-18T13:06:25.737928+00:00",
       "result": "failed",
       "prompt_characters": 18441,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-18T14:00:45.764509+00:00",
+      "result": "failed",
+      "prompt_characters": 22484,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -16290,12 +16278,72 @@
       "attempted_at": "2026-12-18T13:06:04.897297+00:00",
       "retry_after": "2026-12-19T14:06:04.897297+00:00",
       "headline": "Advisers urged to rethink wealth transfer as longevity complicates gifting"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/18/896451.htm": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals"
+    },
+    "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/18/896458.htm": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "AM Best Downgrades Credit Ratings of Catholic Order of Foresters"
+    },
+    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-18/belgian-coalition-collapse-risks-market-trust-central-bank-says": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "Belgian Coalition Collapse Risks Market Trust, Central Bank Says"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/automated-policy-switching-puts-broker-retention-in-focus-601626.aspx": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "Automated policy switching puts broker retention in focus"
+    },
+    "https://www.professionalpensions.com/news/4540731/nest-advances-nicotine-investment-ban-following-member-assembly": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "Nest advances nicotine investment ban following member assembly"
+    },
+    "https://www.professionalpensions.com/opinion/4540563/db-flexibilities-wont-deliver-pension-outcomes": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "Greater DB flexibilities won't deliver better pension outcomes on their own"
+    },
+    "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/18/the-mortgage-protection-hub-extends-partnership-with-stonebridge/": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "The Mortgage & Protection Hub extends partnership with Stonebridge"
+    },
+    "https://www.professionalpensions.com/news/4540724/professional-pensions-stories": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "Professional Pensions: Stories of the week"
+    },
+    "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/18/gatehouse-bank-launches-in-house-document-translation-service/": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "Gatehouse Bank launches in-house document translation service"
+    },
+    "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-19T15:00:22.894861+00:00",
+      "headline": "The Year That AI Tanked the Corporate Bond Market"
     }
   },
   "sources": {
     "https://www.professionalpensions.com/news/4057232/live-blog-pensions-news-digest": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T13:51:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T14:45:22.894861+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
@@ -19053,38 +19101,35 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T13:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T20:00:22.894861+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-18T11:16:42.521549+00:00"
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/bni-replaces-private-credit-in-indonesia-pharma-shareholder-deal": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T13:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T20:00:22.894861+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-18T11:16:42.521549+00:00"
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T13:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T20:00:22.894861+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-18T11:16:42.521549+00:00"
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/lincoln-financial-appoints-max-broden-as-chief-financial-officer/": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19097,50 +19142,50 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/18/896378.htm": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896166.htm": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896266.htm": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896309.htm": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896325.htm": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/18/896402.htm": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/18/896357.htm": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19184,8 +19229,8 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.commercialriskonline.com/howden-us-appoints-giulietti-vice-chairman-as-lockton-files-suit/": {
-      "attempted_at": "2026-12-18T09:17:29.073066+00:00",
-      "retry_after": "2026-12-18T13:17:29.073066+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19279,22 +19324,24 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T13:51:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T14:45:22.894861+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-18T18:00:22.894861+00:00"
     },
     "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T13:51:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T14:45:22.894861+00:00",
       "last_result": "Conflicting original publication dates on source page",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-18T18:00:22.894861+00:00"
     },
     "https://www.finextra.com/pressarticle/112005/bitget-secures-full-licence-from-dubais-virtual-assets-regulatory-authority": {
       "attempted_at": "2026-12-18T13:06:04.897297+00:00",
@@ -19327,21 +19374,21 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.fca.org.uk/publications/policy-statements/ps26-31-fscs-compensation-limit-building-guarantee-insurance": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T13:51:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T14:45:22.894861+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T13:51:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T14:45:22.894861+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/national/2026/12/18/896410.htm": {
@@ -19409,9 +19456,91 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
+    "https://www.bloomberg.com/news/articles/2026-12-18/belgian-coalition-collapse-risks-market-trust-central-bank-says": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T20:00:22.894861+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-18T18:00:22.894861+00:00"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/18/896405.htm": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.commercialriskonline.com/ec-calls-on-tiktok-to-correct-addictive-design-as-it-issues-record-e1-9bn-fine/": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southcentral/2026/12/18/896466.htm": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/18/896462.htm": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.commercialriskonline.com/rwe-faces-fresh-lawsuit-for-climate-change-impacts-in-peru/": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/18/896458.htm": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.commercialriskonline.com/allianz-trade-selling-brazilian-operations-to-solunion/": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.commercialriskonline.com/us-pc-sector-sees-strong-growth-in-2026/": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.commercialriskonline.com/agers-names-new-board-members/": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T18:00:22.894861+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/18/896451.htm": {
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T14:15:22.894861+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
     "https://www.reinsurancene.ws/pra-fca-and-lloyds-to-streamline-senior-management-appointments/": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T13:21:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T14:15:22.894861+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -19419,17 +19548,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.professionalpensions.com/news/4540750/inflexion-takes-minority-private-equity-stake-lcp-charterhouse-exits": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T13:21:04.897297+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.investmentweek.co.uk/news/4540739/henderson-companies-proposes-tender-offer-following-saba-standstill-agreement": {
-      "attempted_at": "2026-12-18T13:06:04.897297+00:00",
-      "retry_after": "2026-12-18T13:21:04.897297+00:00",
+      "attempted_at": "2026-12-18T14:00:22.894861+00:00",
+      "retry_after": "2026-12-18T14:15:22.894861+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -19440,7 +19560,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-18T13:21:04.897297+00:00",
+  "quota_pause_until": "2026-12-18T14:15:22.894861+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-18T09:18:18.134730+00:00"
 }
