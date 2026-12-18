@@ -1,30 +1,11 @@
 {
   "api_budget": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "timezone": "America/Los_Angeles",
-    "requests": 22,
+    "requests": 1,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-09T12:18:29.251194+00:00",
-      "result": "response_received",
-      "prompt_characters": 16581,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3343,
-        "candidatesTokenCount": 846,
-        "totalTokenCount": 4189,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3343
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-09T12:18:44.263022+00:00",
       "result": "response_received",
@@ -1617,6 +1598,13 @@
         ],
         "serviceTier": "standard"
       }
+    },
+    {
+      "at": "2026-12-18T08:45:24.676691+00:00",
+      "result": "failed",
+      "prompt_characters": 19769,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
     }
   ],
   "capacity_recovery_revision": 2,
@@ -16226,6 +16214,31 @@
       "attempted_at": "2026-12-18T07:16:42.521549+00:00",
       "retry_after": "2026-12-19T08:16:42.521549+00:00",
       "headline": "Bank of Japan raises rates to 31-year high"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/dale-moves-100m-lloyds-bank-facility-into-london-bridge-2-in-market-first-601602.aspx": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-19T09:45:09.935757+00:00",
+      "headline": "Dale moves $100m Lloyds Bank facility into London Bridge 2 in market first"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/insurance-moves-arch-everywhen-miller-metlife-uk-601600.aspx": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-19T09:45:09.935757+00:00",
+      "headline": "Insurance moves: Arch, Everywhen, Miller, MetLife UK"
+    },
+    "https://www.reinsurancene.ws/mandarin-re-joins-the-insurance-association-of-the-caribbean/": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-19T09:45:09.935757+00:00",
+      "headline": "Mandarin Re joins the Insurance Association of the Caribbean"
+    },
+    "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-19T09:45:09.935757+00:00",
+      "headline": "US cyber insurance claims hit record after surge in AI-powered attacks"
+    },
+    "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-19T09:45:09.935757+00:00",
+      "headline": "Eurozone Bond Yields Little Changed as Quiet Sessions Loom"
     }
   },
   "sources": {
@@ -18914,87 +18927,86 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 401: HTTP Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-18T06:40:23.252282+00:00"
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/hsbc-leaps-15-spots-into-top-five-of-hong-kong-equity-rankings": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-18T06:40:23.252282+00:00"
+      "alternative_search_after": "2026-12-18T12:45:09.935757+00:00"
     },
     "https://www.finextra.com/newsarticle/48916/lloyds-tackles-data-poverty-with-refurbished-phones-to-help-people-access-online-services": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-18T06:40:23.252282+00:00"
+      "alternative_search_after": "2026-12-18T12:45:09.935757+00:00"
     },
     "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 401: HTTP Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 401: HTTP Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 401: HTTP Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/fitch-downgrades-equitrust-the-insurer-sold-by-magic-johnson": {
-      "attempted_at": "2026-12-18T02:40:23.252282+00:00",
-      "retry_after": "2026-12-18T08:40:23.252282+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks": {
@@ -19028,80 +19040,145 @@
       "alternative_search_after": "2026-12-18T11:16:42.521549+00:00"
     },
     "https://www.reinsurancene.ws/lincoln-financial-appoints-max-broden-as-chief-financial-officer/": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/18/896389.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/18/896378.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896166.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896266.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896309.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896325.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/18/896402.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/18/896357.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/18/896396.htm": {
-      "attempted_at": "2026-12-18T07:16:42.521549+00:00",
-      "retry_after": "2026-12-18T11:16:42.521549+00:00",
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T14:45:09.935757+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-18T12:45:09.935757+00:00"
+    },
+    "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/mandarin-re-joins-the-insurance-association-of-the-caribbean/": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.commercialriskonline.com/axa-xl-combines-americas-captive-and-structured-risk-units/": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.commercialriskonline.com/howden-us-appoints-giulietti-vice-chairman-as-lockton-files-suit/": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T12:45:09.935757+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/dale-moves-100m-lloyds-bank-facility-into-london-bridge-2-in-market-first-601602.aspx": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T09:00:09.935757+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/sandp-lifts-arag-uk-outlook-to-positive-as-das-integration-nears-end-601601.aspx": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T09:00:09.935757+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.reinsurancene.ws/everest-names-mark-shaw-as-head-of-portfolio-solutions-for-global-wholesale-specialty/": {
+      "attempted_at": "2026-12-18T08:45:09.935757+00:00",
+      "retry_after": "2026-12-18T09:00:09.935757+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     }
   },
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-17T15:35:21.633969+00:00",
+  "quota_pause_until": "2026-12-18T09:00:09.935757+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-18T07:17:20.239354+00:00"
 }
