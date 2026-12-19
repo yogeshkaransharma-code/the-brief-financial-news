@@ -1,29 +1,5 @@
 {
-  "open": {
-    "publication": {
-      "key": "5540f57426a12f1ec51b8a600fa1550bdd19d6a3a29cf9f97b1b02c98a6b0748",
-      "started_at": "2026-12-19T01:37:45.910730+00:00",
-      "checks": 1,
-      "attempts": [
-        {
-          "at": "2026-12-19T01:37:45.910730+00:00",
-          "workflow": "publish-site.yml",
-          "result": "dispatched",
-          "reason": "UK edition date handover is overdue"
-        }
-      ],
-      "reason": "UK edition date handover is overdue",
-      "checked_at": "2026-12-19T01:37:45.910730+00:00"
-    },
-    "schedule": {
-      "key": "schedule",
-      "started_at": "2026-12-19T01:37:45.910730+00:00",
-      "checks": 1,
-      "attempts": [],
-      "reason": "Last newsroom start was 106 minutes ago",
-      "checked_at": "2026-12-19T01:37:45.910730+00:00"
-    }
-  },
+  "open": {},
   "history": [
     {
       "key": "schedule",
@@ -2227,9 +2203,46 @@
         "public_run": "50381926713",
         "checked_at": "2026-12-18T22:29:38.079341+00:00"
       }
+    },
+    {
+      "key": "5540f57426a12f1ec51b8a600fa1550bdd19d6a3a29cf9f97b1b02c98a6b0748",
+      "started_at": "2026-12-19T01:37:45.910730+00:00",
+      "checks": 1,
+      "attempts": [
+        {
+          "at": "2026-12-19T01:37:45.910730+00:00",
+          "workflow": "publish-site.yml",
+          "result": "dispatched",
+          "reason": "UK edition date handover is overdue"
+        }
+      ],
+      "reason": "UK edition date handover is overdue",
+      "checked_at": "2026-12-19T01:37:45.910730+00:00",
+      "component": "publication",
+      "resolved_at": "2026-12-19T04:57:39.698814+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "50426465390",
+        "checked_at": "2026-12-19T04:57:41.762386+00:00"
+      }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-19T01:37:45.910730+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Last newsroom start was 106 minutes ago",
+      "checked_at": "2026-12-19T01:37:45.910730+00:00",
+      "component": "schedule",
+      "resolved_at": "2026-12-19T04:57:39.698814+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "50426465390",
+        "checked_at": "2026-12-19T04:57:41.762386+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-19T01:37:45.910730+00:00",
-  "last_successful_public_check": "2026-12-19T01:37:47.499512+00:00",
-  "public_run": "50381926713"
+  "last_check": "2026-12-19T04:57:39.698814+00:00",
+  "last_successful_public_check": "2026-12-19T04:57:41.762386+00:00",
+  "public_run": "50426465390"
 }
