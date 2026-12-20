@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-20T01:24:03.848212+00:00",
+  "checked_at": "2026-12-20T07:01:48.183765+00:00",
   "uk_date": "2026-12-20",
-  "outcome": "NO_QUALIFYING_NEWS",
-  "editorial_outcome": "NO_QUALIFYING_NEWS",
+  "outcome": "BLOCKED",
+  "editorial_outcome": "BLOCKED",
   "technical_status": "ASSESSED",
-  "pipeline_condition": "OK",
+  "pipeline_condition": "EDITORIAL_HOLD",
   "last_generated_at": "2026-12-18T20:28:13.596074+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
@@ -20,9 +20,11 @@
   },
   "published_total": 1450,
   "last_article_at": "2026-12-18T20:28:13.923580+00:00",
-  "fresh_source_candidates": 0,
+  "fresh_source_candidates": 2,
   "verified_original_candidates": 0,
-  "candidates_by_sector": {},
+  "candidates_by_sector": {
+    "Banking": 2
+  },
   "verified_by_sector": {},
   "articles_commissioned": 0,
   "articles_held": 0,
@@ -32,8 +34,8 @@
   "articles_ready_to_publish": 0,
   "primary_indexes_checked": 31,
   "primary_index_failures": 6,
-  "feeds_working": 41,
-  "feed_failures": 0,
+  "feeds_working": 40,
+  "feed_failures": 1,
   "ai_budget": {
     "quota_date": "2026-12-19",
     "quota_timezone": "America/Los_Angeles",
@@ -47,12 +49,16 @@
   },
   "quota_pause_until": null,
   "pipeline_metrics": {
-    "discovered_unique": 514,
-    "outside_uk_date": 293,
-    "already_published_or_retired": 86,
+    "discovered_unique": 513,
+    "outside_uk_date": 291,
+    "already_published_or_retired": 85,
     "irrelevant": 5,
     "unsupported_route": 130,
-    "fresh_relevant_candidates": 0,
+    "fresh_relevant_candidates": 2,
+    "sources_successfully_retrieved": 2,
+    "source_checkpoints_reused": 0,
+    "outside_sector_content": 1,
+    "outside_uk_market": 1,
     "verified_original_candidates": 0
   },
   "source_fallbacks": [],
@@ -130,14 +136,6 @@
       "source_date": "2026-12-01"
     },
     {
-      "title": "Keep your online banking safe – do not share login details with third-party agents",
-      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
       "title": "Innovation must not come at the expense of member security, says TPR",
       "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/innovation-must-not-come-at-the-expense-of-member-security",
       "result": "excluded",
@@ -151,6 +149,30 @@
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Already published or retired"
+    },
+    {
+      "title": "Read more about the 'Financial Ombudsman Service appoints Executive Director of Casework Operations and Deputy Chief Ombudsman' news item",
+      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-17"
+    },
+    {
+      "title": "Read more about the 'Don’t let a Christmas getaway turn into a financial headache, warns Financial Ombudsman Service' news item",
+      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/dont-let-christmas-getaway-turn-financial-headache-warns-financial-ombudsman-service",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
+    },
+    {
+      "title": "Read more about the 'Financial Ombudsman Service expects to face rising demand in the year ahead' news item",
+      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-expects-face-rising-demand-year-ahead",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-02"
     },
     {
       "title": "FCA secures court order to shut down Beauforce Corporation Limited 18/12/2026",
@@ -233,28 +255,44 @@
       "source_date": "2026-12-11"
     },
     {
-      "title": "Read more about the 'Financial Ombudsman Service appoints Executive Director of Casework Operations and Deputy Chief Ombudsman' news item",
-      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman",
+      "title": "Spatial Finance in Action: Lloyds Banking Group and Ordnance Survey test AI to match property addres",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-17"
+      "source_date": "2026-12-15"
     },
     {
-      "title": "Read more about the 'Don’t let a Christmas getaway turn into a financial headache, warns Financial Ombudsman Service' news item",
-      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/dont-let-christmas-getaway-turn-financial-headache-warns-financial-ombudsman-service",
+      "title": "Lloyds launch private digital asset wallet on public blockchain",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
+      "source_date": "2026-12-07"
     },
     {
-      "title": "Read more about the 'Financial Ombudsman Service expects to face rising demand in the year ahead' news item",
-      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-expects-face-rising-demand-year-ahead",
+      "title": "Lloyds Banking Group named UK's Best Bank by The Banker",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-named-uks-best-bank.html",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-02"
+      "source_date": "2026-12-07"
+    },
+    {
+      "title": "Lloyds strengthens Manchester team with senior appointment",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-manchester-team-senior-appointment.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-07"
+    },
+    {
+      "title": "National Grid secures £1.2bn from National Wealth Fund as part of £3.2bn package",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/national-grid-national-wealth-fund.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-03"
     },
     {
       "title": "Prudential Regulation // Policy statement 16 December 2026 LIAF03/26 – Low Impact Amendments Finalisation... LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -336,84 +374,12 @@
       "source_date": "2026-12-04"
     },
     {
-      "title": "Spatial Finance in Action: Lloyds Banking Group and Ordnance Survey test AI to match property addres",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
+      "title": "Keep your online banking safe – do not share login details with third-party agents",
+      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-15"
-    },
-    {
-      "title": "Lloyds launch private digital asset wallet on public blockchain",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Lloyds Banking Group named UK's Best Bank by The Banker",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-named-uks-best-bank.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Lloyds strengthens Manchester team with senior appointment",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-manchester-team-senior-appointment.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "National Grid secures £1.2bn from National Wealth Fund as part of £3.2bn package",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/national-grid-national-wealth-fund.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-03"
-    },
-    {
-      "title": "Ageas UK introduces Clearspeed technology across motor and household claims",
-      "source": "https://www.ageas.co.uk/press-releases/2026-press-releases/ageas-uk-clearspeed-technology-motor-household-claims/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-01"
-    },
-    {
-      "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-18"
-    },
-    {
-      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-14"
-    },
-    {
-      "title": "SME lending almost a quarter higher than last year",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/sme-lending-almost-quarter-higher-last-year",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
-    },
-    {
-      "title": "Mortgage lending slows while households continue to build savings",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-lending-slows-while-households-continue-build-savings",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-01"
+      "source_date": "2026-12-16"
     },
     {
       "title": "LMA and IUA announce 2027 committee election results",
@@ -448,6 +414,38 @@
       "source_date": "2026-11-30"
     },
     {
+      "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-18"
+    },
+    {
+      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-14"
+    },
+    {
+      "title": "SME lending almost a quarter higher than last year",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/sme-lending-almost-quarter-higher-last-year",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
+    },
+    {
+      "title": "Mortgage lending slows while households continue to build savings",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-lending-slows-while-households-continue-build-savings",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-01"
+    },
+    {
       "title": "Press Release • 2 Dec 2026 ‘The Human Element’ announced as theme for The BIBA Conference 2027",
       "source": "https://www.biba.org.uk/press-releases/biba-conference-2027-theme-the-human-element/",
       "result": "excluded",
@@ -474,6 +472,27 @@
       "result": "rejected",
       "stage": "eligibility",
       "reason": "Outside Insurance/Banking or promotional/lifestyle material"
+    },
+    {
+      "title": "14th December 2026 Starling launches industry-first AI service to help customers struggling with the cost of living, in collaboration with PayPlan",
+      "source": "https://www.starlingbank.com/news/payplan-press-release",
+      "result": "rejected",
+      "stage": "eligibility",
+      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
+    },
+    {
+      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
+      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
+      "title": "Cyber insurance recommended as a key resilience measure in the National Cyber Action Plan",
+      "source": "https://www.zurich.co.uk/media-centre/cyber-insurance-recommended-as-a-key-resilience-measure",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
     },
     {
       "title": "Elitium: 2027 Prediction – Specialist Expertise will Shape Broker Choice in 2027",
@@ -599,27 +618,6 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-07"
-    },
-    {
-      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
-      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "Cyber insurance recommended as a key resilience measure in the National Cyber Action Plan",
-      "source": "https://www.zurich.co.uk/media-centre/cyber-insurance-recommended-as-a-key-resilience-measure",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "14th December 2026 Starling launches industry-first AI service to help customers struggling with the cost of living, in collaboration with PayPlan",
-      "source": "https://www.starlingbank.com/news/payplan-press-release",
-      "result": "rejected",
-      "stage": "eligibility",
-      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -3793,21 +3791,6 @@
       "reason": "No reviewed article route in source registry"
     },
     {
-      "title": "Fund managers stick to bullish outlook with inflation expectations moderating",
-      "source": "https://www.investmentweek.co.uk/news/4540614/fund-managers-stick-bullish-outlook-inflation-expectations-moderating",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "Flooding Shuts Down Central Florida Zoo as More Rainfall Pounds State",
-      "source": "https://www.insurancejournal.com/news/southeast/2026/12/16/896116.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
       "title": "MNK International Poland secures Lloyd’s Broker accreditation",
       "source": "https://www.reinsurancene.ws/mnk-international-poland-secures-lloyds-broker-accreditation/",
       "result": "excluded",
@@ -3947,203 +3930,43 @@
       "result": "excluded",
       "stage": "eligibility",
       "reason": "No reviewed article route in source registry"
+    },
+    {
+      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+      "source": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "result": "rejected",
+      "stage": "sector",
+      "reason": "No substantive insurance, banking or related financial-services story"
+    },
+    {
+      "title": "The food banks relieving Christmas anxiety",
+      "source": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
     }
   ],
   "discovery_errors": [
-    "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "UK Parliament: HTTPError HTTP Error 403: Forbidden",
+    "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "Association of British Insurers: HTTPError HTTP Error 403: Forbidden",
     "Chubb UK: HTTPError HTTP Error 403: Forbidden",
     "Revolut UK: HTTPError HTTP Error 403: Forbidden",
-    "QBE Europe: HTTPError HTTP Error 403: Forbidden"
+    "QBE Europe: HTTPError HTTP Error 403: Forbidden",
+    {
+      "source": "Insurance Age",
+      "url": "https://www.insuranceage.co.uk/feeds/rss/category/broker",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    }
   ],
   "publication_holds": [],
-  "run_id": "50564616316",
+  "run_id": "50594130583",
   "event": "schedule",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/50564616316",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/50594130583",
   "publisher_links": 0,
-  "discovery_headlines": 0,
-  "publisher_desk_checked_at": "2026-12-20T01:23:48.799037+00:00",
+  "discovery_headlines": 2,
+  "publisher_desk_checked_at": "2026-12-20T07:01:35.254765+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "50184021479",
-      "event": "schedule",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/50184021479",
-      "editorial_outcome": "PUBLISHED",
-      "published_this_run": 1,
-      "publisher_links": 0,
-      "discovery_headlines": 30,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 103,
-      "verified_by_sector": {
-        "Banking": 3,
-        "Insurance": 1
-      },
-      "ai_budget": {
-        "quota_date": "2026-12-17",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 1,
-        "requests_today_including_this_run": 20,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 6
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 520,
-        "outside_uk_date": 191,
-        "already_published_or_retired": 85,
-        "irrelevant": 5,
-        "unsupported_route": 135,
-        "published_development": 1,
-        "fresh_relevant_candidates": 103,
-        "source_failures": 16,
-        "sources_successfully_retrieved": 0,
-        "source_checkpoints_reused": 24,
-        "outside_sector_content": 4,
-        "outside_uk_market": 16,
-        "verified_original_candidates": 4,
-        "articles_ready_to_publish": 4,
-        "drafts_recovered": 3,
-        "articles_drafted": 1
-      },
-      "source_fallbacks": [
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-17/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-17/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.finextra.com/pressarticle/111993/klover-brings-bnpl-beyond-the-checkout-page",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.finextra.com/pressarticle/111993/klover-brings-bnpl-beyond-the-checkout-page",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman",
-          "alternatives_found": 2,
-          "result": "Alternative retrieval attempted"
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-17/vi-asset-management-to-buy-australia-s-tanarra-credit-partners",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.professionalpensions.com/news/4045103/people-moves",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.professionalpensions.com/news/4057232/live-blog-pensions-news-digest",
-          "alternatives_found": 1,
-          "result": "Alternative retrieval attempted"
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.finextra.com/pressarticle/111999/visa-agentic-ready-programme-across-cemea",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        }
-      ],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 4,
-      "technical_status": "LIVE_VERIFIED",
-      "pipeline_condition": "OK",
-      "commissioned_stories": [
-        {
-          "url": "https://www.reinsurancene.ws/human-expertise-to-become-key-mga-differentiator-as-ai-reshapes-insurance-market-in-2027-mission/",
-          "category": "Insurance",
-          "reason": "Relevant current development supported by a complete accessible source"
-        }
-      ],
-      "checked_at": "2026-12-17T23:33:29.315623+00:00",
-      "saved_article_ids": [
-        "ai-74678307b93fbfbef3e6"
-      ],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 411,
-        "eligibility:rejected": 5,
-        "eligibility:duplicate": 1,
-        "source:retry deferred": 50,
-        "source:deferred": 13,
-        "source:held back": 16,
-        "source:source verified": 4,
-        "sector:rejected": 4,
-        "alternative_source:held back": 2,
-        "uk_market:rejected": 16,
-        "writing:ready to publish": 4
-      },
-      "deployment": "success",
-      "live_check": "success",
-      "browser_check": "success",
-      "articles_visible_this_run": 1,
-      "live_article_ids": [
-        "ai-74678307b93fbfbef3e6"
-      ],
-      "public_verified_at": "2026-12-17T23:34:41.847890+00:00",
-      "deployment_run_id": "50184186719"
-    },
     {
       "run_id": "50211176368",
       "event": "schedule",
@@ -7078,6 +6901,51 @@
         "source:retry deferred": 4,
         "source:held back": 2
       }
+    },
+    {
+      "run_id": "50564616316",
+      "event": "schedule",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/50564616316",
+      "editorial_outcome": "NO_QUALIFYING_NEWS",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 0,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 0,
+      "verified_by_sector": {},
+      "ai_budget": {
+        "quota_date": "2026-12-19",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 0,
+        "requests_today_including_this_run": 0,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 7
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 514,
+        "outside_uk_date": 293,
+        "already_published_or_retired": 86,
+        "irrelevant": 5,
+        "unsupported_route": 130,
+        "fresh_relevant_candidates": 0,
+        "verified_original_candidates": 0
+      },
+      "source_fallbacks": [],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 0,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "OK",
+      "commissioned_stories": [],
+      "checked_at": "2026-12-20T01:24:03.848212+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 509,
+        "eligibility:rejected": 5
+      }
     }
   ],
   "launch_acceptance": {
@@ -7089,7 +6957,7 @@
       "article_site_live_verified": false,
       "mobile_and_desktop_reading": false,
       "latest_run_technically_healthy": false,
-      "latest_editorial_run_unblocked": false
+      "latest_editorial_run_unblocked": true
     },
     "verified_scheduled_runs": 0,
     "commissioned_sectors": [],
@@ -7099,8 +6967,7 @@
       "worthwhile_same_day_developments_across_sectors",
       "article_site_live_verified",
       "mobile_and_desktop_reading",
-      "latest_run_technically_healthy",
-      "latest_editorial_run_unblocked"
+      "latest_run_technically_healthy"
     ],
     "note": "Operational evidence checkpoint, not a guarantee of future events or error-free journalism."
   },
