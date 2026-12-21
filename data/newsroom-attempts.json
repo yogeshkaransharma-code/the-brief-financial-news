@@ -2,74 +2,10 @@
   "api_budget": {
     "date": "2026-12-21",
     "timezone": "America/Los_Angeles",
-    "requests": 2,
+    "requests": 6,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-10T11:17:04.497709+00:00",
-      "result": "failed",
-      "prompt_characters": 16073,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
-    {
-      "at": "2026-12-10T11:37:25.437679+00:00",
-      "result": "response_received",
-      "prompt_characters": 16138,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3236,
-        "candidatesTokenCount": 665,
-        "totalTokenCount": 3901,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3236
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-12-10T11:37:40.450810+00:00",
-      "result": "response_received",
-      "prompt_characters": 19900,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3924,
-        "candidatesTokenCount": 959,
-        "totalTokenCount": 4883,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3924
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-12-10T11:37:55.465139+00:00",
-      "result": "response_received",
-      "prompt_characters": 17919,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3433,
-        "candidatesTokenCount": 806,
-        "totalTokenCount": 4239,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3433
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-10T11:38:10.479575+00:00",
       "result": "failed",
@@ -1543,6 +1479,70 @@
       "at": "2026-12-21T16:18:11.996133+00:00",
       "result": "failed",
       "prompt_characters": 15933,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-21T16:33:46.438255+00:00",
+      "result": "response_received",
+      "prompt_characters": 15933,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3202,
+        "candidatesTokenCount": 663,
+        "totalTokenCount": 3865,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3202
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-21T16:34:01.451249+00:00",
+      "result": "response_received",
+      "prompt_characters": 15924,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3161,
+        "candidatesTokenCount": 571,
+        "totalTokenCount": 3732,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3161
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-21T16:34:16.465726+00:00",
+      "result": "response_received",
+      "prompt_characters": 15633,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3231,
+        "candidatesTokenCount": 732,
+        "totalTokenCount": 3963,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3231
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-21T16:34:31.480512+00:00",
+      "result": "failed",
+      "prompt_characters": 17811,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -16674,6 +16674,11 @@
       "attempted_at": "2026-12-21T16:17:50.258498+00:00",
       "retry_after": "2026-12-22T17:17:50.258498+00:00",
       "headline": "'Trust cannot simply be transferred' when veteran brokers retire"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/21/896667.htm": {
+      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
+      "retry_after": "2026-12-22T17:33:33.042431+00:00",
+      "headline": "Business Moves: Gallagher Acquires UK Broker Robins Row; Australia’s AUB Agrees to Sell UK Entertainment Unit, Tysers Live"
     }
   },
   "sources": {
@@ -19689,27 +19694,41 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
-    "https://www.professionalpensions.com/news/4540832/db-schemes-willing-pay-extra-enhanced-member-experience": {
-      "attempted_at": "2026-12-21T16:17:50.258498+00:00",
-      "retry_after": "2026-12-21T16:32:50.258498+00:00",
+    "https://www.insurancejournal.com/news/southcentral/2026/12/21/896678.htm": {
+      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
+      "retry_after": "2026-12-21T20:33:33.042431+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southcentral/2026/12/21/896671.htm": {
+      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
+      "retry_after": "2026-12-21T20:33:33.042431+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/octa-re-appoints-joseph-john-kaithayil-as-head-of-marine-underwriting/": {
+      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
+      "retry_after": "2026-12-21T16:48:33.042431+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.investmentweek.co.uk/news/4540824/partners-daiwa-asset-management-launch-systematic-active-etf": {
-      "attempted_at": "2026-12-21T16:17:50.258498+00:00",
-      "retry_after": "2026-12-21T16:32:50.258498+00:00",
+    "https://www.insurancebusinessmag.com/uk/news/breaking-news/ai-explainability-gap-widens-as-google-safety-engineers-quit-601724.aspx": {
+      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
+      "retry_after": "2026-12-21T16:48:33.042431+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.professionalpensions.com/news/4540831/rothesay-makes-225m-investment-deliver-energy-efficient-homes": {
-      "attempted_at": "2026-12-21T16:17:50.258498+00:00",
-      "retry_after": "2026-12-21T16:32:50.258498+00:00",
+    "https://www.commercialriskonline.com/london-market-underwriters-report-pressure-to-amend-policy-terms/": {
+      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
+      "retry_after": "2026-12-21T16:48:33.042431+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -19720,7 +19739,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-21T16:32:50.258498+00:00",
+  "quota_pause_until": "2026-12-21T16:48:33.042431+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-18T20:28:13.596074+00:00"
+  "last_generated_at": "2026-12-21T16:34:20.815313+00:00"
 }
