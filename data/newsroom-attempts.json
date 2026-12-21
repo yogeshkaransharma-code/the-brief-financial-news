@@ -2,17 +2,10 @@
   "api_budget": {
     "date": "2026-12-21",
     "timezone": "America/Los_Angeles",
-    "requests": 6,
+    "requests": 7,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-10T11:38:10.479575+00:00",
-      "result": "failed",
-      "prompt_characters": 17050,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
     {
       "at": "2026-12-10T23:13:07.213318+00:00",
       "result": "failed",
@@ -1543,6 +1536,13 @@
       "at": "2026-12-21T16:34:31.480512+00:00",
       "result": "failed",
       "prompt_characters": 17811,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-21T16:54:10.326971+00:00",
+      "result": "failed",
+      "prompt_characters": 16983,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -16679,17 +16679,23 @@
       "attempted_at": "2026-12-21T16:33:33.042431+00:00",
       "retry_after": "2026-12-22T17:33:33.042431+00:00",
       "headline": "Business Moves: Gallagher Acquires UK Broker Robins Row; Australia’s AUB Agrees to Sell UK Entertainment Unit, Tysers Live"
+    },
+    "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments": {
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-22T17:53:55.767295+00:00",
+      "headline": "Raiffeisen Bank International pilots cross-border stablecoin payments"
     }
   },
   "sources": {
     "https://www.professionalpensions.com/news/4057232/live-blog-pensions-news-digest": {
-      "attempted_at": "2026-12-21T15:52:43.093582+00:00",
-      "retry_after": "2026-12-21T16:37:43.093582+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T17:38:55.767295+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-21T20:53:55.767295+00:00"
     },
     "https://www.professionalpensions.com/news/4045103/people-moves": {
       "attempted_at": "2026-12-17T23:33:05.156560+00:00",
@@ -16710,14 +16716,14 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors": {
-      "attempted_at": "2026-12-21T15:52:43.093582+00:00",
-      "retry_after": "2026-12-21T16:37:43.093582+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T17:38:55.767295+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 8,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-21T19:52:43.093582+00:00"
+      "alternative_search_after": "2026-12-21T20:53:55.767295+00:00"
     },
     "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use": {
       "attempted_at": "2026-12-14T21:42:42.080022+00:00",
@@ -19452,14 +19458,13 @@
       "alternative_search_after": "2026-12-21T01:28:41.542509+00:00"
     },
     "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html": {
-      "attempted_at": "2026-12-21T15:52:43.093582+00:00",
-      "retry_after": "2026-12-21T16:37:43.093582+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T17:38:55.767295+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-21T19:52:43.093582+00:00"
+      "failures": 4,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.bloomberg.com/news/articles/2026-12-21/huafa-offshore-bonds-jump-as-guangdong-authorities-calm-fears": {
       "attempted_at": "2026-12-21T15:52:43.093582+00:00",
@@ -19500,8 +19505,8 @@
       "alternative_search_after": "2026-12-21T20:05:24.507600+00:00"
     },
     "https://www.insurancejournal.com/news/national/2026/12/21/896483.htm": {
-      "attempted_at": "2026-12-21T06:17:46.707373+00:00",
-      "retry_after": "2026-12-21T10:17:46.707373+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T20:53:55.767295+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19516,22 +19521,22 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/national/2026/12/21/896382.htm": {
-      "attempted_at": "2026-12-21T06:17:46.707373+00:00",
-      "retry_after": "2026-12-21T10:17:46.707373+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T20:53:55.767295+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/21/896567.htm": {
-      "attempted_at": "2026-12-21T06:17:46.707373+00:00",
-      "retry_after": "2026-12-21T10:17:46.707373+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T20:53:55.767295+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/21/896577.htm": {
-      "attempted_at": "2026-12-21T06:17:46.707373+00:00",
-      "retry_after": "2026-12-21T10:17:46.707373+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T20:53:55.767295+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19708,9 +19713,40 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
+    "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments": {
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T22:53:55.767295+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-21T20:53:55.767295+00:00"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/21/896689.htm": {
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T20:53:55.767295+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/21/896684.htm": {
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T20:53:55.767295+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/21/896675.htm": {
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T20:53:55.767295+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
     "https://www.reinsurancene.ws/octa-re-appoints-joseph-john-kaithayil-as-head-of-marine-underwriting/": {
-      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
-      "retry_after": "2026-12-21T16:48:33.042431+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T17:08:55.767295+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -19718,17 +19754,17 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancebusinessmag.com/uk/news/breaking-news/ai-explainability-gap-widens-as-google-safety-engineers-quit-601724.aspx": {
-      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
-      "retry_after": "2026-12-21T16:48:33.042431+00:00",
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T17:08:55.767295+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.commercialriskonline.com/london-market-underwriters-report-pressure-to-amend-policy-terms/": {
-      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
-      "retry_after": "2026-12-21T16:48:33.042431+00:00",
+    "https://www.insuranceage.co.uk/insight/7959322/prestige-secures-additional-capacity-as-antares-enters-non-standard-home-insurance": {
+      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
+      "retry_after": "2026-12-21T17:08:55.767295+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -19739,7 +19775,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-21T16:48:33.042431+00:00",
+  "quota_pause_until": "2026-12-21T17:08:55.767295+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-21T16:34:20.815313+00:00"
 }
