@@ -1,37 +1,30 @@
 {
   "open": {
     "newsroom": {
-      "key": "workflow",
-      "started_at": "2026-12-22T11:48:54.108523+00:00",
+      "key": "MODEL_UNAVAILABLE",
+      "started_at": "2026-12-22T14:25:23.282923+00:00",
       "checks": 1,
       "attempts": [],
-      "reason": "Newsroom run 51047896213 ended with failure",
-      "checked_at": "2026-12-22T11:48:54.108523+00:00"
-    }
-  },
-  "history": [
-    {
-      "key": "eb85dbdc8ec54df9f0bb6d000887a4fb851acf207ac210a359f9069c3fa520f7",
-      "started_at": "2026-12-07T00:25:48.384600+00:00",
+      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 51044880088",
+      "checked_at": "2026-12-22T14:25:23.282923+00:00"
+    },
+    "schedule": {
+      "key": "schedule",
+      "started_at": "2026-12-22T14:25:23.282923+00:00",
       "checks": 1,
       "attempts": [
         {
-          "at": "2026-12-07T00:25:48.384600+00:00",
-          "workflow": "publish-site.yml",
-          "result": "dispatched",
-          "reason": "UK edition date handover is overdue"
+          "at": "2026-12-22T14:25:23.282923+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "reserved",
+          "reason": "Last newsroom start was 167 minutes ago"
         }
       ],
-      "reason": "UK edition date handover is overdue",
-      "checked_at": "2026-12-07T00:25:48.384600+00:00",
-      "component": "publication",
-      "resolved_at": "2026-12-07T00:48:34.717320+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "47722342369",
-        "checked_at": "2026-12-07T00:48:36.877773+00:00"
-      }
-    },
+      "reason": "Last newsroom start was 167 minutes ago",
+      "checked_at": "2026-12-22T14:25:23.282923+00:00"
+    }
+  },
+  "history": [
     {
       "key": "schedule",
       "started_at": "2026-12-07T00:25:48.384600+00:00",
@@ -2211,9 +2204,20 @@
       "component": "newsroom",
       "ended_at": "2026-12-22T11:48:54.108523+00:00",
       "result": "superseded"
+    },
+    {
+      "key": "workflow",
+      "started_at": "2026-12-22T11:48:54.108523+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Newsroom run 51047896213 ended with failure",
+      "checked_at": "2026-12-22T11:48:54.108523+00:00",
+      "component": "newsroom",
+      "ended_at": "2026-12-22T14:25:23.282923+00:00",
+      "result": "superseded"
     }
   ],
-  "last_check": "2026-12-22T11:48:54.108523+00:00",
-  "last_successful_public_check": "2026-12-22T11:48:55.737741+00:00",
+  "last_check": "2026-12-22T14:25:23.282923+00:00",
+  "last_successful_public_check": "2026-12-22T14:25:25.279085+00:00",
   "public_run": "51045096284"
 }
