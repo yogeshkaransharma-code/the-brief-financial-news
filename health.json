@@ -1,39 +1,22 @@
 {
   "open": {
-    "newsroom": {
-      "key": "workflow",
-      "started_at": "2026-12-24T03:10:38.453929+00:00",
+    "schedule": {
+      "key": "schedule",
+      "started_at": "2026-12-24T09:16:23.339325+00:00",
       "checks": 1,
-      "attempts": [],
-      "reason": "Newsroom run 51497872178 ended with failure",
-      "checked_at": "2026-12-24T03:10:38.453929+00:00"
+      "attempts": [
+        {
+          "at": "2026-12-24T09:16:23.339325+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "reserved",
+          "reason": "Last newsroom start was 367 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 367 minutes ago",
+      "checked_at": "2026-12-24T09:16:23.339325+00:00"
     }
   },
   "history": [
-    {
-      "key": "schedule",
-      "started_at": "2026-12-09T01:17:29.108918+00:00",
-      "checks": 2,
-      "attempts": [
-        {
-          "at": "2026-12-09T04:56:42.082753+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 279 minutes ago"
-        }
-      ],
-      "reason": "Last newsroom start was 279 minutes ago",
-      "checked_at": "2026-12-09T04:56:42.082753+00:00",
-      "escalated_at": "2026-12-09T04:56:42.082753+00:00",
-      "issue": 52,
-      "component": "schedule",
-      "resolved_at": "2026-12-09T07:05:26.958861+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "48194879762",
-        "checked_at": "2026-12-09T07:05:29.798632+00:00"
-      }
-    },
     {
       "key": "b760057f103d40a58e5e29b56ab63553f1bb3843bc064f7e4ad93f00df41c83c",
       "started_at": "2026-12-09T07:05:26.958861+00:00",
@@ -2149,9 +2132,24 @@
         "public_run": "51492510549",
         "checked_at": "2026-12-24T03:10:40.842392+00:00"
       }
+    },
+    {
+      "key": "workflow",
+      "started_at": "2026-12-24T03:10:38.453929+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Newsroom run 51497872178 ended with failure",
+      "checked_at": "2026-12-24T03:10:38.453929+00:00",
+      "component": "newsroom",
+      "resolved_at": "2026-12-24T09:16:23.339325+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "51492510549",
+        "checked_at": "2026-12-24T09:16:25.394872+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-24T03:10:38.453929+00:00",
-  "last_successful_public_check": "2026-12-24T03:10:40.842392+00:00",
+  "last_check": "2026-12-24T09:16:23.339325+00:00",
+  "last_successful_public_check": "2026-12-24T09:16:25.394872+00:00",
   "public_run": "51492510549"
 }
