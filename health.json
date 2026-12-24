@@ -1,69 +1,15 @@
 {
   "open": {
-    "publication": {
-      "key": "fd9e10036561e4ecb8f90ead4b89d5dd311d191bf0820da218c93f076e82ccc3",
-      "started_at": "2026-12-24T02:33:28.712597+00:00",
-      "checks": 1,
-      "attempts": [
-        {
-          "at": "2026-12-24T02:33:28.712597+00:00",
-          "workflow": "publish-site.yml",
-          "result": "dispatched",
-          "reason": "UK edition date handover is overdue"
-        }
-      ],
-      "reason": "UK edition date handover is overdue",
-      "checked_at": "2026-12-24T02:33:28.712597+00:00"
-    },
-    "schedule": {
-      "key": "schedule",
-      "started_at": "2026-12-24T02:33:28.712597+00:00",
+    "newsroom": {
+      "key": "workflow",
+      "started_at": "2026-12-24T03:10:38.453929+00:00",
       "checks": 1,
       "attempts": [],
-      "reason": "Last newsroom start was 224 minutes ago",
-      "checked_at": "2026-12-24T02:33:28.712597+00:00"
+      "reason": "Newsroom run 51497872178 ended with failure",
+      "checked_at": "2026-12-24T03:10:38.453929+00:00"
     }
   },
   "history": [
-    {
-      "key": "MODEL_UNAVAILABLE",
-      "started_at": "2026-12-08T14:08:38.988373+00:00",
-      "checks": 8,
-      "attempts": [],
-      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 48174956299",
-      "checked_at": "2026-12-09T00:18:04.259324+00:00",
-      "escalated_at": "2026-12-08T16:22:15.630977+00:00",
-      "issue": 51,
-      "component": "newsroom",
-      "resolved_at": "2026-12-09T01:17:29.108918+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "48194879762",
-        "checked_at": "2026-12-09T01:17:31.317239+00:00"
-      }
-    },
-    {
-      "key": "schedule",
-      "started_at": "2026-12-09T00:18:04.259324+00:00",
-      "checks": 1,
-      "attempts": [
-        {
-          "at": "2026-12-09T00:18:04.259324+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 119 minutes ago"
-        }
-      ],
-      "reason": "Last newsroom start was 119 minutes ago",
-      "checked_at": "2026-12-09T00:18:04.259324+00:00",
-      "component": "schedule",
-      "resolved_at": "2026-12-09T01:17:29.108918+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "48194879762",
-        "checked_at": "2026-12-09T01:17:31.317239+00:00"
-      }
-    },
     {
       "key": "schedule",
       "started_at": "2026-12-09T01:17:29.108918+00:00",
@@ -2166,9 +2112,46 @@
         "public_run": "51457451994",
         "checked_at": "2026-12-23T23:18:48.704247+00:00"
       }
+    },
+    {
+      "key": "fd9e10036561e4ecb8f90ead4b89d5dd311d191bf0820da218c93f076e82ccc3",
+      "started_at": "2026-12-24T02:33:28.712597+00:00",
+      "checks": 1,
+      "attempts": [
+        {
+          "at": "2026-12-24T02:33:28.712597+00:00",
+          "workflow": "publish-site.yml",
+          "result": "dispatched",
+          "reason": "UK edition date handover is overdue"
+        }
+      ],
+      "reason": "UK edition date handover is overdue",
+      "checked_at": "2026-12-24T02:33:28.712597+00:00",
+      "component": "publication",
+      "resolved_at": "2026-12-24T03:10:38.453929+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "51492510549",
+        "checked_at": "2026-12-24T03:10:40.842392+00:00"
+      }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-24T02:33:28.712597+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Last newsroom start was 224 minutes ago",
+      "checked_at": "2026-12-24T02:33:28.712597+00:00",
+      "component": "schedule",
+      "resolved_at": "2026-12-24T03:10:38.453929+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "51492510549",
+        "checked_at": "2026-12-24T03:10:40.842392+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-24T02:33:28.712597+00:00",
-  "last_successful_public_check": "2026-12-24T02:33:30.905558+00:00",
-  "public_run": "51457451994"
+  "last_check": "2026-12-24T03:10:38.453929+00:00",
+  "last_successful_public_check": "2026-12-24T03:10:40.842392+00:00",
+  "public_run": "51492510549"
 }
