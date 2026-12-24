@@ -1,39 +1,22 @@
 {
   "open": {
-    "newsroom": {
-      "key": "workflow",
-      "started_at": "2026-12-24T17:14:40.667091+00:00",
+    "schedule": {
+      "key": "schedule",
+      "started_at": "2026-12-24T21:30:03.665998+00:00",
       "checks": 1,
-      "attempts": [],
-      "reason": "Newsroom run 51632219796 ended with failure",
-      "checked_at": "2026-12-24T17:14:40.667091+00:00"
+      "attempts": [
+        {
+          "at": "2026-12-24T21:30:03.665998+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "reserved",
+          "reason": "Last newsroom start was 256 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 256 minutes ago",
+      "checked_at": "2026-12-24T21:30:03.665998+00:00"
     }
   },
   "history": [
-    {
-      "key": "schedule",
-      "started_at": "2026-12-09T10:17:19.552557+00:00",
-      "checks": 3,
-      "attempts": [
-        {
-          "at": "2026-12-09T11:17:26.206593+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 120 minutes ago"
-        }
-      ],
-      "reason": "Last newsroom start was 60 minutes ago",
-      "checked_at": "2026-12-09T12:17:31.313594+00:00",
-      "escalated_at": "2026-12-09T12:17:31.313594+00:00",
-      "issue": 53,
-      "component": "schedule",
-      "resolved_at": "2026-12-09T12:27:40.714414+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "48300464667",
-        "checked_at": "2026-12-09T12:27:42.655147+00:00"
-      }
-    },
     {
       "key": "schedule",
       "started_at": "2026-12-09T13:17:25.970081+00:00",
@@ -2137,9 +2120,24 @@
       "component": "newsroom",
       "ended_at": "2026-12-24T17:14:40.667091+00:00",
       "result": "superseded"
+    },
+    {
+      "key": "workflow",
+      "started_at": "2026-12-24T17:14:40.667091+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Newsroom run 51632219796 ended with failure",
+      "checked_at": "2026-12-24T17:14:40.667091+00:00",
+      "component": "newsroom",
+      "resolved_at": "2026-12-24T21:30:03.665998+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "51626511058",
+        "checked_at": "2026-12-24T21:30:06.097610+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-24T17:14:40.667091+00:00",
-  "last_successful_public_check": "2026-12-24T17:14:42.695959+00:00",
+  "last_check": "2026-12-24T21:30:03.665998+00:00",
+  "last_successful_public_check": "2026-12-24T21:30:06.097610+00:00",
   "public_run": "51626511058"
 }
