@@ -1,30 +1,11 @@
 {
   "api_budget": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "timezone": "America/Los_Angeles",
-    "requests": 10,
+    "requests": 1,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-14T21:43:06.038083+00:00",
-      "result": "response_received",
-      "prompt_characters": 18334,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3544,
-        "candidatesTokenCount": 705,
-        "totalTokenCount": 4249,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3544
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-14T21:43:21.058530+00:00",
       "result": "response_received",
@@ -1529,6 +1510,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 3340
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-24T09:17:11.825427+00:00",
+      "result": "response_received",
+      "prompt_characters": 9876,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 1895,
+        "candidatesTokenCount": 281,
+        "totalTokenCount": 2176,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1895
           }
         ],
         "serviceTier": "standard"
@@ -17097,6 +17097,21 @@
       "attempted_at": "2026-12-23T22:50:10.288934+00:00",
       "retry_after": "2026-12-24T23:50:10.288934+00:00",
       "headline": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits"
+    },
+    "https://www.reinsurancene.ws/darag-finalises-acquisition-of-isle-of-man-based-rq-insurance-business/": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-25T10:17:00.629922+00:00",
+      "headline": "DARAG finalises acquisition of Isle of Man-based R&Q Insurance business"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-25T10:17:00.629922+00:00",
+      "headline": "Nissan Credit Outlook Brightens on Reported Honda, Toyota Ties"
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-25T10:17:00.629922+00:00",
+      "headline": "India's Bank Reforms Hinge on Investor Confidence"
     }
   },
   "sources": {
@@ -19888,6 +19903,59 @@
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.finextra.com/pressarticle/112014/santanders-getnet-offers-tap-to-pay-on-iphone-in-spain": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-24T15:17:00.629922+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-24T13:17:00.629922+00:00"
+    },
+    "https://www.reinsurancene.ws/voya-expands-business-owner-retirement-solutions-with-gallagher-partnership/": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-24T13:17:00.629922+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-24T15:17:00.629922+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-24T13:17:00.629922+00:00"
+    },
+    "https://www.finextra.com/newsarticle/48910/finextras-year-in-review": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-24T15:17:00.629922+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-24T13:17:00.629922+00:00"
+    },
+    "https://www.finextra.com/pressarticle/112015/paysera-launches-visa-letting-clients-receive-money-by-mobile-number": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-24T15:17:00.629922+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.reinsurancene.ws/darag-finalises-acquisition-of-isle-of-man-based-rq-insurance-business/": {
+      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
+      "retry_after": "2026-12-24T13:17:00.629922+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
     }
   },
   "version": 2,
@@ -19895,5 +19963,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-23T18:06:52.768339+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-23T22:51:30.525575+00:00"
+  "last_generated_at": "2026-12-24T09:17:16.452716+00:00"
 }
