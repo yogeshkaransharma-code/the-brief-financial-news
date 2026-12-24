@@ -2,48 +2,10 @@
   "api_budget": {
     "date": "2026-12-24",
     "timezone": "America/Los_Angeles",
-    "requests": 3,
+    "requests": 5,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-14T21:43:51.098385+00:00",
-      "result": "response_received",
-      "prompt_characters": 15852,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3131,
-        "candidatesTokenCount": 712,
-        "totalTokenCount": 3843,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3131
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-12-14T21:44:06.120167+00:00",
-      "result": "response_received",
-      "prompt_characters": 19602,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3871,
-        "candidatesTokenCount": 691,
-        "totalTokenCount": 4562,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3871
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-14T21:44:21.140649+00:00",
       "result": "response_received",
@@ -1521,6 +1483,44 @@
       "prompt_characters": 21716,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-24T16:37:41.609860+00:00",
+      "result": "response_received",
+      "prompt_characters": 14910,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3038,
+        "candidatesTokenCount": 918,
+        "totalTokenCount": 3956,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3038
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-24T16:37:56.636922+00:00",
+      "result": "response_received",
+      "prompt_characters": 20280,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 4004,
+        "candidatesTokenCount": 1051,
+        "totalTokenCount": 5055,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4004
+          }
+        ],
+        "serviceTier": "standard"
+      }
     }
   ],
   "capacity_recovery_revision": 2,
@@ -17140,18 +17140,42 @@
       "attempted_at": "2026-12-24T14:09:20.261793+00:00",
       "retry_after": "2026-12-25T15:09:20.261793+00:00",
       "headline": "Merry Christmas from Professional Pensions"
+    },
+    "https://www.moneymarketing.co.uk/ftse-100-extends-santa-rally-as-london-faces-fresh-takeover-threat/": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-25T17:37:27.523860+00:00",
+      "headline": "FTSE 100 extends Santa rally as London faces fresh takeover threat"
+    },
+    "https://www.reinsurancene.ws/wtw-warns-tougher-airline-insurance-renewals-will-persist-into-2027/": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-25T17:37:27.523860+00:00",
+      "headline": "WTW warns tougher airline insurance renewals will persist into 2027"
+    },
+    "https://www.reinsurancene.ws/goosehead-insurance-reports-17-revenue-growth-in-q326-as-written-premiums-rise-11/": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-25T17:37:27.523860+00:00",
+      "headline": "Goosehead Insurance reports 17% revenue growth in Q3’26 as written premiums rise 11%"
+    },
+    "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-25T17:37:27.523860+00:00",
+      "headline": "Council seeks to reassure people over bank details request"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-25T17:37:27.523860+00:00",
+      "headline": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties"
     }
   },
   "sources": {
     "https://www.professionalpensions.com/news/4057232/live-blog-pensions-news-digest": {
-      "attempted_at": "2026-12-24T14:09:20.261793+00:00",
-      "retry_after": "2026-12-24T14:54:20.261793+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T17:22:27.523860+00:00",
       "last_result": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-24T18:09:20.261793+00:00"
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.professionalpensions.com/news/4045103/people-moves": {
       "attempted_at": "2026-12-23T22:50:10.288934+00:00",
@@ -17208,33 +17232,6 @@
       "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview": {
-      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
-      "retry_after": "2026-12-17T16:05:21.633969+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "alternative_source",
-      "failures": 5,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T20:24:28.822849+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-17/brazil-backs-bank-access-bill-despite-warnings-it-may-aid-crime": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T20:24:28.822849+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
     "https://www.bloomberg.com/news/articles/2026-12-17/how-japan-plans-to-unlock-investment-with-a-bigger-corporate-bond-market": {
       "attempted_at": "2026-12-18T20:27:55.743936+00:00",
       "retry_after": "2026-12-19T02:27:55.743936+00:00",
@@ -17276,15 +17273,6 @@
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
       "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-17/indian-banks-face-worst-cash-crunch-in-21-months-on-tax-outflows": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T20:24:28.822849+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/arbol-introduces-private-flood-insurance-programme-for-us-commercial-property-market/": {
@@ -17386,24 +17374,6 @@
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
       "failures": 7,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee": {
-      "attempted_at": "2026-12-17T14:24:28.822849+00:00",
-      "retry_after": "2026-12-17T15:09:28.822849+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "alternative_source",
-      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.commercialriskonline.com/aigcc-releases-guidance-for-investors-in-palm-oil-companies/": {
@@ -17644,15 +17614,6 @@
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
       "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026": {
-      "attempted_at": "2026-12-17T15:20:21.633969+00:00",
-      "retry_after": "2026-12-17T16:05:21.633969+00:00",
-      "last_result": "Conflicting original publication dates on source page",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/17/896301.htm": {
@@ -19860,68 +19821,67 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.finextra.com/pressarticle/112014/santanders-getnet-offers-tap-to-pay-on-iphone-in-spain": {
-      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
-      "retry_after": "2026-12-24T15:17:00.629922+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T22:37:27.523860+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-24T13:17:00.629922+00:00"
+      "alternative_search_after": "2026-12-24T20:37:27.523860+00:00"
     },
     "https://www.reinsurancene.ws/voya-expands-business-owner-retirement-solutions-with-gallagher-partnership/": {
-      "attempted_at": "2026-12-24T14:09:20.261793+00:00",
-      "retry_after": "2026-12-24T18:09:20.261793+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T20:37:27.523860+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties": {
-      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
-      "retry_after": "2026-12-24T15:17:00.629922+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T22:37:27.523860+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-24T13:17:00.629922+00:00"
+      "alternative_search_after": "2026-12-24T20:37:27.523860+00:00"
     },
     "https://www.finextra.com/newsarticle/48910/finextras-year-in-review": {
-      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
-      "retry_after": "2026-12-24T15:17:00.629922+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T22:37:27.523860+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-24T13:17:00.629922+00:00"
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.finextra.com/pressarticle/112015/paysera-launches-visa-letting-clients-receive-money-by-mobile-number": {
-      "attempted_at": "2026-12-24T09:17:00.629922+00:00",
-      "retry_after": "2026-12-24T15:17:00.629922+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T22:37:27.523860+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/darag-finalises-acquisition-of-isle-of-man-based-rq-insurance-business/": {
-      "attempted_at": "2026-12-24T14:09:20.261793+00:00",
-      "retry_after": "2026-12-24T18:09:20.261793+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T20:37:27.523860+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/assured-guaranty-highlights-reinsurance-expansion-in-2026-strategic-review/": {
-      "attempted_at": "2026-12-24T14:09:20.261793+00:00",
-      "retry_after": "2026-12-24T18:09:20.261793+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T20:37:27.523860+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insuranceage.co.uk/insight/7959271/end-of-year-review-2026-covernets-jim-campbell": {
-      "attempted_at": "2026-12-24T14:09:20.261793+00:00",
-      "retry_after": "2026-12-24T18:09:20.261793+00:00",
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T20:37:27.523860+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -19936,32 +19896,38 @@
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-24T18:09:20.261793+00:00"
     },
-    "https://www.professionalpensions.com/news/4540915/merry-christmas-professional-pensions": {
-      "attempted_at": "2026-12-24T14:09:20.261793+00:00",
-      "retry_after": "2026-12-24T14:24:20.261793+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
+    "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T22:37:27.523860+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-24T20:37:27.523860+00:00"
+    },
+    "https://www.reinsurancene.ws/wtw-warns-tougher-airline-insurance-renewals-will-persist-into-2027/": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T20:37:27.523860+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T22:37:27.523860+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.reinsurancene.ws/jan-1-renewals-run-late-as-property-cat-pricing-faces-declines-of-up-to-20-citizens/": {
-      "attempted_at": "2026-12-24T14:09:20.261793+00:00",
-      "retry_after": "2026-12-24T14:24:20.261793+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.reinsurancene.ws/pc-insurers-see-strong-profitability-but-slowing-premium-growth-in-2026-swiss-re/": {
-      "attempted_at": "2026-12-24T14:09:20.261793+00:00",
-      "retry_after": "2026-12-24T14:24:20.261793+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
+    "https://www.reinsurancene.ws/goosehead-insurance-reports-17-revenue-growth-in-q326-as-written-premiums-rise-11/": {
+      "attempted_at": "2026-12-24T16:37:27.523860+00:00",
+      "retry_after": "2026-12-24T20:37:27.523860+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
     }
   },
   "version": 2,
@@ -19969,5 +19935,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-24T14:24:20.261793+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-24T10:11:08.652333+00:00"
+  "last_generated_at": "2026-12-24T16:38:06.835996+00:00"
 }
