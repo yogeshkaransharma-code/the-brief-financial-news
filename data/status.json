@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-25T02:29:41.560046+00:00",
+  "checked_at": "2026-12-25T08:09:24.156155+00:00",
   "uk_date": "2026-12-25",
-  "outcome": "NO_QUALIFYING_NEWS",
-  "editorial_outcome": "NO_QUALIFYING_NEWS",
+  "outcome": "BLOCKED",
+  "editorial_outcome": "BLOCKED",
   "technical_status": "ASSESSED",
-  "pipeline_condition": "OK",
+  "pipeline_condition": "EDITORIAL_HOLD",
   "last_generated_at": "2026-12-24T16:38:06.835996+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
@@ -20,25 +20,27 @@
   },
   "published_total": 1513,
   "last_article_at": "2026-12-24T16:38:07.157827+00:00",
-  "fresh_source_candidates": 0,
+  "fresh_source_candidates": 1,
   "verified_original_candidates": 0,
-  "candidates_by_sector": {},
+  "candidates_by_sector": {
+    "Banking": 1
+  },
   "verified_by_sector": {},
   "articles_commissioned": 0,
-  "articles_held": 0,
+  "articles_held": 1,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
   "articles_ready_to_publish": 0,
   "primary_indexes_checked": 31,
-  "primary_index_failures": 6,
+  "primary_index_failures": 7,
   "feeds_working": 41,
   "feed_failures": 0,
   "ai_budget": {
-    "quota_date": "2026-12-24",
+    "quota_date": "2026-12-25",
     "quota_timezone": "America/Los_Angeles",
     "requests_this_run": 0,
-    "requests_today_including_this_run": 5,
+    "requests_today_including_this_run": 0,
     "run_limit": 7,
     "daily_limit": null,
     "remaining_today": null,
@@ -47,15 +49,27 @@
   },
   "quota_pause_until": null,
   "pipeline_metrics": {
-    "discovered_unique": 511,
+    "discovered_unique": 509,
     "outside_uk_date": 295,
-    "already_published_or_retired": 87,
+    "already_published_or_retired": 85,
     "irrelevant": 6,
-    "unsupported_route": 123,
-    "fresh_relevant_candidates": 0,
+    "unsupported_route": 122,
+    "fresh_relevant_candidates": 1,
+    "source_failures": 1,
     "verified_original_candidates": 0
   },
-  "source_fallbacks": [],
+  "source_fallbacks": [
+    {
+      "source": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+      "result": "Public alternative search completed",
+      "candidates": 0
+    },
+    {
+      "source": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+      "alternatives_found": 0,
+      "result": "No matching alternative in checked sources"
+    }
+  ],
   "candidate_outcomes": [
     {
       "title": "Skills gaps putting pressure on UK’s manufacturing and industrial workforce",
@@ -120,6 +134,14 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-07"
+    },
+    {
+      "title": "Keep your online banking safe – do not share login details with third-party agents",
+      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
     },
     {
       "title": "Innovation must not come at the expense of member security, says TPR",
@@ -232,78 +254,6 @@
       "reason": "Already published or retired"
     },
     {
-      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "UK businesses end 2026 more confident than in January",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-15"
-    },
-    {
-      "title": "Lloyds launch private digital asset wallet on public blockchain",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-18"
-    },
-    {
-      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-14"
-    },
-    {
-      "title": "SME lending almost a quarter higher than last year",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/sme-lending-almost-quarter-higher-last-year",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
-    },
-    {
-      "title": "Keep your online banking safe – do not share login details with third-party agents",
-      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
       "title": "Prudential Regulation // Policy statement 16 December 2026 LIAF03/26 – Low Impact Amendments Finalisation... LIAF03/26 – Low Impact Amendments Finalisation December 2026",
       "source": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
       "result": "excluded",
@@ -375,6 +325,70 @@
       "source_date": "2026-12-09"
     },
     {
+      "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-18"
+    },
+    {
+      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-14"
+    },
+    {
+      "title": "SME lending almost a quarter higher than last year",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/sme-lending-almost-quarter-higher-last-year",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
+    },
+    {
+      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "UK businesses end 2026 more confident than in January",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-21"
+    },
+    {
+      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-15"
+    },
+    {
+      "title": "Lloyds launch private digital asset wallet on public blockchain",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-07"
+    },
+    {
       "title": "LMA and IUA announce 2027 committee election results",
       "source": "https://lmalloyds.com/lma-and-iua-announce-2027-committee-election-results/",
       "result": "excluded",
@@ -397,27 +411,6 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-08"
-    },
-    {
-      "title": "Lloyds housing market review and outlook",
-      "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-housing-market-review-and-outlook.html",
-      "result": "rejected",
-      "stage": "eligibility",
-      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
-    },
-    {
-      "title": "Lloyds appoints Tarannum Syed as Head of Lloyds Intermediaries​",
-      "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-appoints-tarannum-syed-as-head-of-lloyds-intermediaries.html",
-      "result": "rejected",
-      "stage": "eligibility",
-      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
-    },
-    {
-      "title": "Travel made simpler: Lloyds customers to get free mobile data abroad",
-      "source": "https://www.lloydsbank.com/news-and-insights/2026/travel-made-simpler--lloyds-customers-to-get-free-mobile-data-ab.html",
-      "result": "rejected",
-      "stage": "eligibility",
-      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
       "title": "Elitium: 2027 Prediction – Specialist Expertise will Shape Broker Choice in 2027",
@@ -545,18 +538,25 @@
       "source_date": "2026-12-07"
     },
     {
-      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
-      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
-      "result": "excluded",
+      "title": "Lloyds housing market review and outlook",
+      "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-housing-market-review-and-outlook.html",
+      "result": "rejected",
       "stage": "eligibility",
-      "reason": "Already published or retired"
+      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
-      "title": "Cyber insurance recommended as a key resilience measure in the National Cyber Action Plan",
-      "source": "https://www.zurich.co.uk/media-centre/cyber-insurance-recommended-as-a-key-resilience-measure",
-      "result": "excluded",
+      "title": "Lloyds appoints Tarannum Syed as Head of Lloyds Intermediaries​",
+      "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-appoints-tarannum-syed-as-head-of-lloyds-intermediaries.html",
+      "result": "rejected",
       "stage": "eligibility",
-      "reason": "Already published or retired"
+      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
+    },
+    {
+      "title": "Travel made simpler: Lloyds customers to get free mobile data abroad",
+      "source": "https://www.lloydsbank.com/news-and-insights/2026/travel-made-simpler--lloyds-customers-to-get-free-mobile-data-ab.html",
+      "result": "rejected",
+      "stage": "eligibility",
+      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
       "title": "14th December 2026 Starling launches industry-first AI service to help customers struggling with the cost of living, in collaboration with PayPlan",
@@ -3835,13 +3835,6 @@
       "source_date": "2026-12-18"
     },
     {
-      "title": "Norton Home Loans intros Optimal 3 criteria for first and second charges",
-      "source": "https://www.mortgagesolutions.co.uk/specialist-lending/second-charge-lending/2026/12/18/norton-home-loans-intros-optimal-3-criteria-for-first-and-second-charges/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
       "title": "Automated policy switching puts broker retention in focus",
       "source": "https://www.insurancebusinessmag.com/uk/news/breaking-news/automated-policy-switching-puts-broker-retention-in-focus-601626.aspx",
       "result": "excluded",
@@ -3928,89 +3921,34 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-17"
+    },
+    {
+      "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-25T14:09:07.770645+00:00"
     }
   ],
   "discovery_errors": [
-    "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "UK Parliament: HTTPError HTTP Error 403: Forbidden",
+    "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "Association of British Insurers: HTTPError HTTP Error 403: Forbidden",
     "Chubb UK: HTTPError HTTP Error 403: Forbidden",
     "Revolut UK: HTTPError HTTP Error 403: Forbidden",
-    "QBE Europe: HTTPError HTTP Error 403: Forbidden"
+    "QBE Europe: HTTPError HTTP Error 403: Forbidden",
+    "Zurich UK: RemoteDisconnected Remote end closed connection without response"
   ],
   "publication_holds": [],
-  "run_id": "51709592581",
-  "event": "schedule",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/51709592581",
+  "run_id": "51752757176",
+  "event": "workflow_dispatch",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/51752757176",
   "publisher_links": 0,
-  "discovery_headlines": 0,
-  "publisher_desk_checked_at": "2026-12-25T02:29:25.732781+00:00",
+  "discovery_headlines": 1,
+  "publisher_desk_checked_at": "2026-12-25T08:09:04.997534+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "50702362711",
-      "event": "schedule",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/50702362711",
-      "editorial_outcome": "BLOCKED",
-      "published_this_run": 0,
-      "publisher_links": 0,
-      "discovery_headlines": 0,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 1,
-      "verified_by_sector": {},
-      "ai_budget": {
-        "quota_date": "2026-12-20",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 0,
-        "requests_today_including_this_run": 0,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 7
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 498,
-        "outside_uk_date": 279,
-        "already_published_or_retired": 82,
-        "irrelevant": 5,
-        "unsupported_route": 131,
-        "fresh_relevant_candidates": 1,
-        "source_failures": 1,
-        "verified_original_candidates": 0
-      },
-      "source_fallbacks": [
-        {
-          "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        }
-      ],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 0,
-      "technical_status": "LIVE_VERIFIED",
-      "pipeline_condition": "EDITORIAL_HOLD",
-      "commissioned_stories": [],
-      "checked_at": "2026-12-21T00:40:49.766135+00:00",
-      "saved_article_ids": [],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 492,
-        "eligibility:rejected": 5,
-        "source:held back": 1
-      },
-      "deployment": "success",
-      "live_check": "success",
-      "browser_check": "success",
-      "articles_visible_this_run": 0,
-      "live_article_ids": [],
-      "public_verified_at": "2026-12-21T00:42:29.118901+00:00",
-      "deployment_run_id": "50702458573"
-    },
     {
       "run_id": "50741706467",
       "event": "schedule",
@@ -7662,7 +7600,7 @@
       "publication_policy": "newsroom-single-pass-2026-10-26-v1",
       "independent_review": false,
       "articles_ready_to_publish": 0,
-      "technical_status": "ASSESSED",
+      "technical_status": "LIVE_VERIFIED",
       "pipeline_condition": "OK",
       "commissioned_stories": [],
       "checked_at": "2026-12-24T22:10:15.013946+00:00",
@@ -7672,13 +7610,65 @@
         "eligibility:rejected": 6,
         "source:retry deferred": 8,
         "uk_market:rejected": 8
+      },
+      "deployment": "success",
+      "live_check": "success",
+      "browser_check": "success",
+      "articles_visible_this_run": 0,
+      "live_article_ids": [],
+      "public_verified_at": "2026-12-25T01:45:00.338385+00:00",
+      "deployment_run_id": "51703795473"
+    },
+    {
+      "run_id": "51709592581",
+      "event": "schedule",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/51709592581",
+      "editorial_outcome": "NO_QUALIFYING_NEWS",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 0,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 0,
+      "verified_by_sector": {},
+      "ai_budget": {
+        "quota_date": "2026-12-24",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 0,
+        "requests_today_including_this_run": 5,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 7
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 511,
+        "outside_uk_date": 295,
+        "already_published_or_retired": 87,
+        "irrelevant": 6,
+        "unsupported_route": 123,
+        "fresh_relevant_candidates": 0,
+        "verified_original_candidates": 0
+      },
+      "source_fallbacks": [],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 0,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "OK",
+      "commissioned_stories": [],
+      "checked_at": "2026-12-25T02:29:41.560046+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 505,
+        "eligibility:rejected": 6
       }
     }
   ],
   "launch_acceptance": {
     "result": "EVIDENCE_PENDING",
     "checks": {
-      "repeated_scheduled_hourly_runs": false,
+      "repeated_scheduled_hourly_runs": true,
       "original_gemini_publication_live_verified": true,
       "worthwhile_same_day_developments_across_sectors": true,
       "article_site_live_verified": true,
@@ -7686,13 +7676,12 @@
       "latest_run_technically_healthy": false,
       "latest_editorial_run_unblocked": true
     },
-    "verified_scheduled_runs": 1,
+    "verified_scheduled_runs": 2,
     "commissioned_sectors": [
       "Banking",
       "Insurance"
     ],
     "pending": [
-      "repeated_scheduled_hourly_runs",
       "latest_run_technically_healthy"
     ],
     "note": "Operational evidence checkpoint, not a guarantee of future events or error-free journalism."
