@@ -1,37 +1,6 @@
 {
-  "open": {
-    "schedule": {
-      "key": "schedule",
-      "started_at": "2026-12-26T06:55:20.619856+00:00",
-      "checks": 1,
-      "attempts": [
-        {
-          "at": "2026-12-26T06:55:20.619856+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 282 minutes ago"
-        }
-      ],
-      "reason": "Last newsroom start was 282 minutes ago",
-      "checked_at": "2026-12-26T06:55:20.619856+00:00"
-    }
-  },
+  "open": {},
   "history": [
-    {
-      "key": "MODEL_UNAVAILABLE",
-      "started_at": "2026-12-11T12:17:30.859104+00:00",
-      "checks": 1,
-      "attempts": [],
-      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 48762272946",
-      "checked_at": "2026-12-11T12:17:30.859104+00:00",
-      "component": "newsroom",
-      "resolved_at": "2026-12-11T16:17:32.173203+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "48781360744",
-        "checked_at": "2026-12-11T16:17:34.272400+00:00"
-      }
-    },
     {
       "key": "b17be7d8c4bb2fae6a15368be9b77f7d2e83e6a368aed78f7da30d6da35e6894",
       "started_at": "2026-12-10T19:17:31.613674+00:00",
@@ -2097,9 +2066,31 @@
         "public_run": "51873813567",
         "checked_at": "2026-12-26T02:15:05.023174+00:00"
       }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-26T06:55:20.619856+00:00",
+      "checks": 1,
+      "attempts": [
+        {
+          "at": "2026-12-26T06:55:20.619856+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Last newsroom start was 282 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 282 minutes ago",
+      "checked_at": "2026-12-26T06:55:20.619856+00:00",
+      "component": "schedule",
+      "resolved_at": "2026-12-26T09:00:02.672847+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "51873813567",
+        "checked_at": "2026-12-26T09:00:04.795815+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-26T06:55:20.619856+00:00",
-  "last_successful_public_check": "2026-12-26T06:55:22.419118+00:00",
+  "last_check": "2026-12-26T09:00:02.672847+00:00",
+  "last_successful_public_check": "2026-12-26T09:00:04.795815+00:00",
   "public_run": "51873813567"
 }
