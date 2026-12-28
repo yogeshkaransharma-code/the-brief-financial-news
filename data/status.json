@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-28T00:56:17.341498+00:00",
+  "checked_at": "2026-12-28T03:02:53.064011+00:00",
   "uk_date": "2026-12-28",
-  "outcome": "NO_QUALIFYING_NEWS",
-  "editorial_outcome": "NO_QUALIFYING_NEWS",
+  "outcome": "BLOCKED",
+  "editorial_outcome": "BLOCKED",
   "technical_status": "ASSESSED",
-  "pipeline_condition": "OK",
+  "pipeline_condition": "EDITORIAL_HOLD",
   "last_generated_at": "2026-12-24T16:38:06.835996+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
@@ -20,20 +20,22 @@
   },
   "published_total": 1513,
   "last_article_at": "2026-12-24T16:38:07.157827+00:00",
-  "fresh_source_candidates": 0,
+  "fresh_source_candidates": 1,
   "verified_original_candidates": 0,
-  "candidates_by_sector": {},
+  "candidates_by_sector": {
+    "Banking": 1
+  },
   "verified_by_sector": {},
   "articles_commissioned": 0,
-  "articles_held": 0,
+  "articles_held": 1,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
   "articles_ready_to_publish": 0,
   "primary_indexes_checked": 31,
   "primary_index_failures": 6,
-  "feeds_working": 40,
-  "feed_failures": 1,
+  "feeds_working": 29,
+  "feed_failures": 12,
   "ai_budget": {
     "quota_date": "2026-12-27",
     "quota_timezone": "America/Los_Angeles",
@@ -47,16 +49,36 @@
   },
   "quota_pause_until": null,
   "pipeline_metrics": {
-    "discovered_unique": 511,
-    "outside_uk_date": 295,
-    "already_published_or_retired": 84,
+    "discovered_unique": 493,
+    "outside_uk_date": 281,
+    "already_published_or_retired": 79,
     "irrelevant": 6,
     "unsupported_route": 126,
-    "fresh_relevant_candidates": 0,
+    "fresh_relevant_candidates": 1,
+    "source_failures": 1,
     "verified_original_candidates": 0
   },
-  "source_fallbacks": [],
+  "source_fallbacks": [
+    {
+      "source": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea",
+      "result": "Public alternative search completed",
+      "candidates": 0
+    },
+    {
+      "source": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea",
+      "alternatives_found": 0,
+      "result": "No matching alternative in checked sources"
+    }
+  ],
   "candidate_outcomes": [
+    {
+      "title": "Keep your online banking safe – do not share login details with third-party agents",
+      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
+    },
     {
       "title": "Skills gaps putting pressure on UK’s manufacturing and industrial workforce",
       "source": "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/skills-gaps-putting-pressure-on-uks-manufacturing-and-industrial-workforce/",
@@ -232,12 +254,44 @@
       "reason": "Already published or retired"
     },
     {
-      "title": "Keep your online banking safe – do not share login details with third-party agents",
-      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "UK businesses end 2026 more confident than in January",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-21"
+    },
+    {
+      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-15"
+    },
+    {
+      "title": "Lloyds launch private digital asset wallet on public blockchain",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-07"
     },
     {
       "title": "Prudential Regulation // Policy statement 16 December 2026 LIAF03/26 – Low Impact Amendments Finalisation... LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -311,44 +365,28 @@
       "source_date": "2026-12-09"
     },
     {
-      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "UK businesses end 2026 more confident than in January",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
+      "title": "LMA and IUA announce 2027 committee election results",
+      "source": "https://lmalloyds.com/lma-and-iua-announce-2027-committee-election-results/",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-15"
     },
     {
-      "title": "Lloyds launch private digital asset wallet on public blockchain",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+      "title": "LMA publishes new US Accident and Sickness model policy",
+      "source": "https://lmalloyds.com/lma-publishes-new-us-accident-and-sickness-model-policy/",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
+      "source_date": "2026-12-14"
+    },
+    {
+      "title": "LMA launches climate scenario analysis playbook for insurers",
+      "source": "https://lmalloyds.com/lma-launches-climate-scenario-analysis-playbook-for-insurers/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-08"
     },
     {
       "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
@@ -375,30 +413,6 @@
       "source_date": "2026-12-10"
     },
     {
-      "title": "LMA and IUA announce 2027 committee election results",
-      "source": "https://lmalloyds.com/lma-and-iua-announce-2027-committee-election-results/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-15"
-    },
-    {
-      "title": "LMA publishes new US Accident and Sickness model policy",
-      "source": "https://lmalloyds.com/lma-publishes-new-us-accident-and-sickness-model-policy/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-14"
-    },
-    {
-      "title": "LMA launches climate scenario analysis playbook for insurers",
-      "source": "https://lmalloyds.com/lma-launches-climate-scenario-analysis-playbook-for-insurers/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-08"
-    },
-    {
       "title": "Lloyds housing market review and outlook",
       "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-housing-market-review-and-outlook.html",
       "result": "rejected",
@@ -420,145 +434,6 @@
       "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
-      "title": "Elitium: 2027 Prediction – Specialist Expertise will Shape Broker Choice in 2027",
-      "source": "https://mgaa.co.uk/elitium-2027-prediction-specialist-expertise-will-shape-broker-choice-in-2027/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "Great American UK Hires Ashleigh Gwilliam to Drive MGA Capacity Partnerships",
-      "source": "https://mgaa.co.uk/great-american-uk-hires-ashleigh-gwilliam-to-drive-mga-capacity-partnerships/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "Lumara Insurance: Autonomy, creativity and consolidation: where the MGA market is moving in 2027",
-      "source": "https://mgaa.co.uk/lumara-insurance-autonomy-creativity-and-consolidation-where-the-mga-market-is-moving-in-2027/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-17"
-    },
-    {
-      "title": "Independent Review of the Building Safety Regulatory Regime: Call for Evidence",
-      "source": "https://mgaa.co.uk/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
-      "title": "Ventis: Price rises, underpriced risks and the homogenising impact of AI will all impact the property market in 2027, predicts Ventis CEO",
-      "source": "https://mgaa.co.uk/ventis-price-rises-underpriced-risks-and-the-homogenising-impact-of-ai-will-all-impact-the-property-market-in-2027-predicts-ventis-ceo/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
-      "title": "Majesco: Modernize Underwriting and Eliminate the Bottlenecks",
-      "source": "https://mgaa.co.uk/majesco-modernize-underwriting-and-eliminate-the-bottlenecks/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-15"
-    },
-    {
-      "title": "Model Cyber Policy Wording for SME Insureds Published",
-      "source": "https://mgaa.co.uk/model-cyber-policy-wording-for-sme-insureds-published/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "MGAA launches Technical Claims Working Group",
-      "source": "https://mgaa.co.uk/mgaa-launches-technical-claims-working-group/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-08"
-    },
-    {
-      "title": "VIPR: Delegated authority needs to fix its data problem once and for all",
-      "source": "https://mgaa.co.uk/delegated-authority-needs-to-fix-its-data-problem-once-and-for-all/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Websure: Turning Data into a Strategic Advantage",
-      "source": "https://mgaa.co.uk/websure-turning-data-into-a-strategic-advantage/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Total Systems: Beyond the bordereaux – Why connected policy administration is key to MGA growth",
-      "source": "https://mgaa.co.uk/total-systems-beyond-the-bordereaux-why-connected-policy-administration-is-key-to-mga-growth/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "The Administration Hub: Beyond the Technology – Why Operational Support Matters for Policy Administration and Bordereaux in 2026",
-      "source": "https://mgaa.co.uk/the-administration-hub-beyond-the-technology-why-operational-support-matters-for-policy-administration-and-bordereaux-in-2026/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "TCG Process: Scaling Submission Intake Without Expanding Operational Overhead",
-      "source": "https://mgaa.co.uk/tcg-process-scaling-submission-intake-without-expanding-operational-overhead/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "RDT: When the market softens, the back office speaks up",
-      "source": "https://mgaa.co.uk/rdt-when-the-market-softens-the-back-office-speaks-up/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Outrun: The two levers of growth – speed and control",
-      "source": "https://mgaa.co.uk/outrun-the-two-levers-of-growth-speed-and-control/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Earnix: 2027 – Why MGAs Must Turn AI Intelligence Into Action",
-      "source": "https://mgaa.co.uk/earnix-2027-why-mgas-must-turn-ai-intelligence-into-action/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-07"
-    },
-    {
-      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
-      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "Cyber insurance recommended as a key resilience measure in the National Cyber Action Plan",
-      "source": "https://www.zurich.co.uk/media-centre/cyber-insurance-recommended-as-a-key-resilience-measure",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
       "title": "14th December 2026 Starling launches industry-first AI service to help customers struggling with the cost of living, in collaboration with PayPlan",
       "source": "https://www.starlingbank.com/news/payplan-press-release",
       "result": "rejected",
@@ -572,6 +447,13 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-07"
+    },
+    {
+      "title": "HSBC cracks down on property loans in Hong Kong",
+      "source": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "No reviewed article route in source registry"
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -3812,21 +3694,6 @@
       "reason": "No reviewed article route in source registry"
     },
     {
-      "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
-      "source": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
-      "title": "Blackstone’s Head of European Infrastructure Lending Leaves Firm",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-18/blackstone-s-head-of-european-infrastructure-lending-leaves-firm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-18"
-    },
-    {
       "title": "Top 10 most read mortgage broker stories this week – 18/12/2026",
       "source": "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/18/top-10-most-read-mortgage-broker-stories-this-week-18-12-2026/",
       "result": "excluded",
@@ -3928,6 +3795,15 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-17"
+    },
+    {
+      "title": "Japanese Stocks First, Bonds Later in 2027",
+      "source": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-28T09:02:44.850418+00:00"
     }
   ],
   "discovery_errors": [
@@ -3938,78 +3814,74 @@
     "Revolut UK: HTTPError HTTP Error 403: Forbidden",
     "QBE Europe: HTTPError HTTP Error 403: Forbidden",
     {
+      "source": "Finextra",
+      "url": "https://www.finextra.com/rss/headlines.aspx",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Finextra payments",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=payments",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "source": "Insurance Age",
       "url": "https://www.insuranceage.co.uk/feeds/rss/category/broker",
       "error": "not well-formed (invalid token): line 1, column 0"
+    },
+    {
+      "source": "Commercial Risk",
+      "url": "https://www.commercialriskonline.com/feed/",
+      "error": "mismatched tag: line 93, column 2"
+    },
+    {
+      "source": "Finextra retail banking",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=retail",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Finextra wholesale banking",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=wholesale",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Finextra market infrastructure",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=execution",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Finextra banking regulation",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=risk",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Finextra financial crime",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=security",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Finextra wealth",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=wealth",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Finextra transaction banking",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=transaction",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Finextra payments and cards",
+      "url": "https://www.finextra.com/rss/channel.aspx?channel=cards",
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "publication_holds": [],
-  "run_id": "52198443233",
-  "event": "schedule",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52198443233",
+  "run_id": "52213785241",
+  "event": "workflow_dispatch",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52213785241",
   "publisher_links": 0,
-  "discovery_headlines": 0,
-  "publisher_desk_checked_at": "2026-12-28T00:56:02.203908+00:00",
+  "discovery_headlines": 1,
+  "publisher_desk_checked_at": "2026-12-28T03:02:43.130754+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "51797051342",
-      "event": "workflow_dispatch",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/51797051342",
-      "editorial_outcome": "BLOCKED",
-      "published_this_run": 0,
-      "publisher_links": 0,
-      "discovery_headlines": 2,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 2,
-      "verified_by_sector": {},
-      "ai_budget": {
-        "quota_date": "2026-12-25",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 0,
-        "requests_today_including_this_run": 0,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 7
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 511,
-        "outside_uk_date": 294,
-        "already_published_or_retired": 87,
-        "irrelevant": 6,
-        "unsupported_route": 122,
-        "fresh_relevant_candidates": 2,
-        "source_failures": 1,
-        "verified_original_candidates": 0
-      },
-      "source_fallbacks": [
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        }
-      ],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 0,
-      "technical_status": "ASSESSED",
-      "pipeline_condition": "EDITORIAL_HOLD",
-      "commissioned_stories": [],
-      "checked_at": "2026-12-25T14:07:39.865348+00:00",
-      "saved_article_ids": [],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 503,
-        "eligibility:rejected": 6,
-        "source:retry deferred": 1,
-        "source:held back": 1
-      }
-    },
     {
       "run_id": "51809254074",
       "event": "workflow_dispatch",
@@ -5265,6 +5137,51 @@
         "source:retry deferred": 3,
         "source:held back": 2
       }
+    },
+    {
+      "run_id": "52198443233",
+      "event": "schedule",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52198443233",
+      "editorial_outcome": "NO_QUALIFYING_NEWS",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 0,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 0,
+      "verified_by_sector": {},
+      "ai_budget": {
+        "quota_date": "2026-12-27",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 0,
+        "requests_today_including_this_run": 0,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 7
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 511,
+        "outside_uk_date": 295,
+        "already_published_or_retired": 84,
+        "irrelevant": 6,
+        "unsupported_route": 126,
+        "fresh_relevant_candidates": 0,
+        "verified_original_candidates": 0
+      },
+      "source_fallbacks": [],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 0,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "OK",
+      "commissioned_stories": [],
+      "checked_at": "2026-12-28T00:56:17.341498+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 505,
+        "eligibility:rejected": 6
+      }
     }
   ],
   "launch_acceptance": {
@@ -5276,7 +5193,7 @@
       "article_site_live_verified": false,
       "mobile_and_desktop_reading": false,
       "latest_run_technically_healthy": false,
-      "latest_editorial_run_unblocked": false
+      "latest_editorial_run_unblocked": true
     },
     "verified_scheduled_runs": 0,
     "commissioned_sectors": [],
@@ -5286,8 +5203,7 @@
       "worthwhile_same_day_developments_across_sectors",
       "article_site_live_verified",
       "mobile_and_desktop_reading",
-      "latest_run_technically_healthy",
-      "latest_editorial_run_unblocked"
+      "latest_run_technically_healthy"
     ],
     "note": "Operational evidence checkpoint, not a guarantee of future events or error-free journalism."
   },
