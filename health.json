@@ -1,30 +1,30 @@
 {
   "open": {
     "newsroom": {
-      "key": "workflow",
-      "started_at": "2026-12-28T18:54:58.260885+00:00",
+      "key": "MODEL_UNAVAILABLE",
+      "started_at": "2026-12-28T21:31:45.424198+00:00",
       "checks": 1,
       "attempts": [],
-      "reason": "Newsroom run 52362712161 ended with failure",
-      "checked_at": "2026-12-28T18:54:58.260885+00:00"
+      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 52342597793",
+      "checked_at": "2026-12-28T21:31:45.424198+00:00"
+    },
+    "schedule": {
+      "key": "schedule",
+      "started_at": "2026-12-28T21:31:45.424198+00:00",
+      "checks": 1,
+      "attempts": [
+        {
+          "at": "2026-12-28T21:31:45.424198+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "reserved",
+          "reason": "Last newsroom start was 158 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 158 minutes ago",
+      "checked_at": "2026-12-28T21:31:45.424198+00:00"
     }
   },
   "history": [
-    {
-      "key": "6a4bc11be766500886c7abb2873e83164ebbf8641379d117b437789f60b0545a",
-      "started_at": "2026-12-13T18:22:32.700450+00:00",
-      "checks": 1,
-      "attempts": [],
-      "reason": "Saved and public edition checksums differ",
-      "checked_at": "2026-12-13T18:22:32.700450+00:00",
-      "component": "publication",
-      "resolved_at": "2026-12-13T21:59:02.907060+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "49146377523",
-        "checked_at": "2026-12-13T21:59:05.592508+00:00"
-      }
-    },
     {
       "key": "schedule",
       "started_at": "2026-12-13T21:59:02.907060+00:00",
@@ -2042,9 +2042,20 @@
         "public_run": "52198544411",
         "checked_at": "2026-12-28T18:55:00.325331+00:00"
       }
+    },
+    {
+      "key": "workflow",
+      "started_at": "2026-12-28T18:54:58.260885+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Newsroom run 52362712161 ended with failure",
+      "checked_at": "2026-12-28T18:54:58.260885+00:00",
+      "component": "newsroom",
+      "ended_at": "2026-12-28T21:31:45.424198+00:00",
+      "result": "superseded"
     }
   ],
-  "last_check": "2026-12-28T18:54:58.260885+00:00",
-  "last_successful_public_check": "2026-12-28T18:55:00.325331+00:00",
+  "last_check": "2026-12-28T21:31:45.424198+00:00",
+  "last_successful_public_check": "2026-12-28T21:31:47.361842+00:00",
   "public_run": "52198544411"
 }
