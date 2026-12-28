@@ -1,30 +1,11 @@
 {
   "api_budget": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "timezone": "America/Los_Angeles",
-    "requests": 0,
+    "requests": 1,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-14T21:44:21.140649+00:00",
-      "result": "response_received",
-      "prompt_characters": 19027,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3784,
-        "candidatesTokenCount": 665,
-        "totalTokenCount": 4449,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3784
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-14T21:44:36.160309+00:00",
       "result": "failed",
@@ -1521,6 +1502,13 @@
         ],
         "serviceTier": "standard"
       }
+    },
+    {
+      "at": "2026-12-28T17:01:11.261250+00:00",
+      "result": "failed",
+      "prompt_characters": 17255,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
     }
   ],
   "capacity_recovery_revision": 2,
@@ -17235,6 +17223,51 @@
       "attempted_at": "2026-12-28T07:58:38.462247+00:00",
       "retry_after": "2026-12-29T08:58:38.462247+00:00",
       "headline": "As Jay Data Center Project Restarts, Maine Advisory Council Recommends 50 New Regulations"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/28/897209.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "Inszone Acquires Michigan’s Domitrovich Insurance"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/28/896997.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "People Moves: Arch Insurance North America Appoints Olsen Head of Surety"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897184.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount"
+    },
+    "https://www.reinsurancene.ws/reinsurance-value-proposition-comes-into-focus-at-jan-1-renewals-paretchan-marsh-re/": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "Reinsurance value proposition comes into focus at Jan 1 renewals: Paretchan, Marsh Re"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897145.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "Standard Chartered Online Banking Hit by Outages Across Asia"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897128.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "Bank of India Halts Fund Transfers After Suspected Data Breach"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "As AI Raises Cyber Risks for Financial Firms, What Does It Mean for Consumers?"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897120.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "China Tightens Corporate Payment Controls Following Cyberattacks"
+    },
+    "https://www.moneymarketing.co.uk/the-traditional-story-has-flipped-investments-outlook-for-2027/": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-29T18:00:46.934805+00:00",
+      "headline": "‘The traditional story has flipped’: Investments outlook for 2027"
     }
   },
   "sources": {
@@ -17312,32 +17345,6 @@
       "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.bloomberg.com/news/articles/2026-12-21/india-eyes-banking-reforms-in-unusually-short-parliament-session": {
-      "attempted_at": "2026-12-21T15:52:43.093582+00:00",
-      "retry_after": "2026-12-21T21:52:43.093582+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report": {
-      "attempted_at": "2026-12-21T16:05:24.507600+00:00",
-      "retry_after": "2026-12-21T22:05:24.507600+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-21T20:05:24.507600+00:00"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/21/896483.htm": {
-      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
-      "retry_after": "2026-12-21T20:53:55.767295+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
     "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac": {
       "attempted_at": "2026-12-21T22:57:44.234456+00:00",
       "retry_after": "2026-12-22T04:57:44.234456+00:00",
@@ -17346,27 +17353,6 @@
       "stage": "source",
       "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/21/896382.htm": {
-      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
-      "retry_after": "2026-12-21T20:53:55.767295+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/southeast/2026/12/21/896567.htm": {
-      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
-      "retry_after": "2026-12-21T20:53:55.767295+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/21/896577.htm": {
-      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
-      "retry_after": "2026-12-21T20:53:55.767295+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
     },
     "https://www.investmentweek.co.uk/news/4540826/invesco-promotes-david-aujla-emea-apac-portfolio-management-head-reshuffle": {
       "attempted_at": "2026-12-21T22:57:44.234456+00:00",
@@ -17378,13 +17364,6 @@
     "https://www.insurancejournal.com/news/international/2026/12/21/896618.htm": {
       "attempted_at": "2026-12-21T22:57:44.234456+00:00",
       "retry_after": "2026-12-22T02:57:44.234456+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.investmentweek.co.uk/news/4540823/sjp-cuts-multi-asset-us-equity-exposure-amid-concentration-fears": {
-      "attempted_at": "2026-12-21T15:52:43.093582+00:00",
-      "retry_after": "2026-12-21T19:52:43.093582+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -17428,86 +17407,9 @@
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
-    "https://www.insurancejournal.com/news/east/2026/12/21/896651.htm": {
-      "attempted_at": "2026-12-21T15:52:43.093582+00:00",
-      "retry_after": "2026-12-21T19:52:43.093582+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
     "https://www.reinsurancene.ws/porch-group-receives-approval-for-allied-trust-acquisition/": {
       "attempted_at": "2026-12-21T22:57:44.234456+00:00",
       "retry_after": "2026-12-22T02:57:44.234456+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/corebridge-and-equitable-secure-final-approvals-ahead-of-jan-1-merger/": {
-      "attempted_at": "2026-12-21T16:05:24.507600+00:00",
-      "retry_after": "2026-12-21T20:05:24.507600+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/greco-welcomes-anti-corruption-progress-in-portugal/": {
-      "attempted_at": "2026-12-21T16:05:24.507600+00:00",
-      "retry_after": "2026-12-21T20:05:24.507600+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/international/2026/12/21/896623.htm": {
-      "attempted_at": "2026-12-21T16:05:24.507600+00:00",
-      "retry_after": "2026-12-21T20:05:24.507600+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/markel-and-enstar-complete-4-8bn-adc-reinsurance-agreement/": {
-      "attempted_at": "2026-12-21T16:05:24.507600+00:00",
-      "retry_after": "2026-12-21T20:05:24.507600+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/us-national-association-of-realtors-names-risk-management-director/": {
-      "attempted_at": "2026-12-21T16:05:24.507600+00:00",
-      "retry_after": "2026-12-21T20:05:24.507600+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/cyberattacks-could-threaten-insurers-ratings-fitch/": {
-      "attempted_at": "2026-12-21T16:17:50.258498+00:00",
-      "retry_after": "2026-12-21T20:17:50.258498+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/international/2026/12/21/896612.htm": {
-      "attempted_at": "2026-12-21T16:17:50.258498+00:00",
-      "retry_after": "2026-12-21T20:17:50.258498+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/adb-agrees-us50m-project-to-bolster-nepals-resilience/": {
-      "attempted_at": "2026-12-21T16:17:50.258498+00:00",
-      "retry_after": "2026-12-21T20:17:50.258498+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/southcentral/2026/12/21/896678.htm": {
-      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
-      "retry_after": "2026-12-21T20:33:33.042431+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/southcentral/2026/12/21/896671.htm": {
-      "attempted_at": "2026-12-21T16:33:33.042431+00:00",
-      "retry_after": "2026-12-21T20:33:33.042431+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -17534,22 +17436,6 @@
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/east/2026/12/21/896675.htm": {
-      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
-      "retry_after": "2026-12-21T20:53:55.767295+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/octa-re-appoints-joseph-john-kaithayil-as-head-of-marine-underwriting/": {
-      "attempted_at": "2026-12-21T16:53:55.767295+00:00",
-      "retry_after": "2026-12-21T17:08:55.767295+00:00",
-      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "classification": "TEMPORARY_FAILURE",
-      "stage": "writing",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f": {
       "attempted_at": "2026-12-21T22:57:44.234456+00:00",
@@ -18569,76 +18455,227 @@
       "alternative_search_after": "2026-12-28T02:31:41.470823+00:00"
     },
     "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea": {
-      "attempted_at": "2026-12-28T03:02:44.850418+00:00",
-      "retry_after": "2026-12-28T09:02:44.850418+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T23:00:46.934805+00:00",
       "last_result": "HTTP Error 401: HTTP Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-28T07:02:44.850418+00:00"
+      "alternative_search_after": "2026-12-28T21:00:46.934805+00:00"
     },
     "https://www.insurancejournal.com/news/east/2026/12/28/897088.htm": {
-      "attempted_at": "2026-12-28T07:58:38.462247+00:00",
-      "retry_after": "2026-12-28T11:58:38.462247+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/28/897069.htm": {
-      "attempted_at": "2026-12-28T07:58:38.462247+00:00",
-      "retry_after": "2026-12-28T11:58:38.462247+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/28/897077.htm": {
-      "attempted_at": "2026-12-28T07:58:38.462247+00:00",
-      "retry_after": "2026-12-28T11:58:38.462247+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/28/897054.htm": {
-      "attempted_at": "2026-12-28T07:58:38.462247+00:00",
-      "retry_after": "2026-12-28T11:58:38.462247+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/28/897074.htm": {
-      "attempted_at": "2026-12-28T07:58:38.462247+00:00",
-      "retry_after": "2026-12-28T11:58:38.462247+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/28/897059.htm": {
-      "attempted_at": "2026-12-28T07:58:38.462247+00:00",
-      "retry_after": "2026-12-28T11:58:38.462247+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/28/897062.htm": {
-      "attempted_at": "2026-12-28T07:58:38.462247+00:00",
-      "retry_after": "2026-12-28T11:58:38.462247+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/28/897101.htm": {
-      "attempted_at": "2026-12-28T07:58:38.462247+00:00",
-      "retry_after": "2026-12-28T11:58:38.462247+00:00",
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897145.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897139.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897128.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897125.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897120.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/28/897209.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/reinsurance-value-proposition-comes-into-focus-at-jan-1-renewals-paretchan-marsh-re/": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/28/897206.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/28/896997.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897184.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/28/897180.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/28/897175.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/28/897092.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/28/897165.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/28/897157.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897136.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southcentral/2026/12/28/897104.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southcentral/2026/12/28/897108.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T21:00:46.934805+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/cedents-benefit-from-softer-conditions-and-broader-coverage-at-jan-1-as-abundant-capacity-drives-competition-marsh/": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T17:15:46.934805+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/28/897151.htm": {
+      "attempted_at": "2026-12-28T17:00:46.934805+00:00",
+      "retry_after": "2026-12-28T17:15:46.934805+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     }
   },
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-24T14:24:20.261793+00:00",
+  "quota_pause_until": "2026-12-28T17:15:46.934805+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-24T16:38:06.835996+00:00"
 }
