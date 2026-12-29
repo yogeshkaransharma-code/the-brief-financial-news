@@ -1,46 +1,15 @@
 {
   "open": {
     "newsroom": {
-      "key": "MODEL_UNAVAILABLE",
-      "started_at": "2026-12-29T09:58:40.119541+00:00",
-      "checks": 2,
-      "attempts": [
-        {
-          "at": "2026-12-29T10:13:07.826257+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Newsroom reports MODEL_UNAVAILABLE in run 52495997756"
-        }
-      ],
-      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 52495997756",
-      "checked_at": "2026-12-29T10:13:07.826257+00:00"
+      "key": "workflow",
+      "started_at": "2026-12-29T10:23:20.930824+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Newsroom run 52498610682 ended with failure",
+      "checked_at": "2026-12-29T10:23:20.930824+00:00"
     }
   },
   "history": [
-    {
-      "key": "schedule",
-      "started_at": "2026-12-14T21:42:13.164436+00:00",
-      "checks": 2,
-      "attempts": [
-        {
-          "at": "2026-12-14T21:42:13.164436+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 809 minutes ago"
-        }
-      ],
-      "reason": "Last newsroom start was 276 minutes ago",
-      "checked_at": "2026-12-15T02:17:50.182513+00:00",
-      "escalated_at": "2026-12-15T02:17:50.182513+00:00",
-      "issue": 64,
-      "component": "schedule",
-      "resolved_at": "2026-12-15T05:37:02.836757+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "49445555093",
-        "checked_at": "2026-12-15T05:37:05.225232+00:00"
-      }
-    },
     {
       "key": "schedule",
       "started_at": "2026-12-15T15:45:29.466757+00:00",
@@ -2038,9 +2007,27 @@
         "public_run": "52429640500",
         "checked_at": "2026-12-29T09:58:43.303024+00:00"
       }
+    },
+    {
+      "key": "MODEL_UNAVAILABLE",
+      "started_at": "2026-12-29T09:58:40.119541+00:00",
+      "checks": 2,
+      "attempts": [
+        {
+          "at": "2026-12-29T10:13:07.826257+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Newsroom reports MODEL_UNAVAILABLE in run 52495997756"
+        }
+      ],
+      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 52495997756",
+      "checked_at": "2026-12-29T10:13:07.826257+00:00",
+      "component": "newsroom",
+      "ended_at": "2026-12-29T10:23:20.930824+00:00",
+      "result": "superseded"
     }
   ],
-  "last_check": "2026-12-29T10:13:07.826257+00:00",
-  "last_successful_public_check": "2026-12-29T10:13:09.602889+00:00",
+  "last_check": "2026-12-29T10:23:20.930824+00:00",
+  "last_successful_public_check": "2026-12-29T10:23:22.555045+00:00",
   "public_run": "52429640500"
 }
