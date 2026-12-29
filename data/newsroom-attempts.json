@@ -1,18 +1,11 @@
 {
   "api_budget": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "timezone": "America/Los_Angeles",
-    "requests": 2,
+    "requests": 1,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-15T15:46:18.421750+00:00",
-      "result": "failed",
-      "prompt_characters": 21384,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
     {
       "at": "2026-12-16T01:29:50.404525+00:00",
       "result": "response_received",
@@ -1521,6 +1514,13 @@
         ],
         "serviceTier": "standard"
       }
+    },
+    {
+      "at": "2026-12-29T09:58:06.892676+00:00",
+      "result": "failed",
+      "prompt_characters": 31351,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
     }
   ],
   "capacity_recovery_revision": 2,
@@ -16247,8 +16247,8 @@
       "headline": "AM Best Downgrades Credit Ratings of Catholic Order of Foresters"
     },
     "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053": {
-      "attempted_at": "2026-12-28T00:56:05.158361+00:00",
-      "retry_after": "2026-12-29T01:56:05.158361+00:00",
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-30T10:57:52.272830+00:00",
       "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
     },
     "https://www.bloomberg.com/news/articles/2026-12-18/belgian-coalition-collapse-risks-market-trust-central-bank-says": {
@@ -17290,6 +17290,36 @@
       "attempted_at": "2026-12-29T03:58:10.095339+00:00",
       "retry_after": "2026-12-30T04:58:10.095339+00:00",
       "headline": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering"
+    },
+    "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-30T10:57:52.272830+00:00",
+      "headline": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
+    },
+    "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-30T10:57:52.272830+00:00",
+      "headline": "Global property cat reinsurance rates fall 15% as cedents strengthen risk protection: Marsh Re"
+    },
+    "https://www.reinsurancene.ws/rbc-capital-markets-establishes-new-division-to-connect-businesses-with-insurance-backed-investment-capital/": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-30T10:57:52.272830+00:00",
+      "headline": "RBC Capital Markets establishes new division to connect businesses with insurance-backed investment capital"
+    },
+    "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-30T10:57:52.272830+00:00",
+      "headline": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-30T10:57:52.272830+00:00",
+      "headline": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-30T10:57:52.272830+00:00",
+      "headline": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta"
     }
   },
   "sources": {
@@ -18517,12 +18547,101 @@
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-29T07:58:10.095339+00:00"
+    },
+    "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T15:57:52.272830+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-29T13:57:52.272830+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T15:57:52.272830+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-29T13:57:52.272830+00:00"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/29/897220.htm": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/29/897192.htm": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/rbc-capital-markets-establishes-new-division-to-connect-businesses-with-insurance-backed-investment-capital/": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/29/897189.htm": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/w-r-berkley-names-stacy-paquet-as-president-of-berkley-program-specialists/": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/29/897234.htm": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T10:12:52.272830+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T10:12:52.272830+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/": {
+      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
+      "retry_after": "2026-12-29T10:12:52.272830+00:00",
+      "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "stage": "writing",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     }
   },
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-28T17:15:46.934805+00:00",
+  "quota_pause_until": "2026-12-29T10:12:52.272830+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-28T21:32:35.820419+00:00"
 }

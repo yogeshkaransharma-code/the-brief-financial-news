@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-29T03:58:23.420593+00:00",
+  "checked_at": "2026-12-29T09:58:13.950485+00:00",
   "uk_date": "2026-12-29",
   "outcome": "BLOCKED",
   "editorial_outcome": "BLOCKED",
   "technical_status": "ASSESSED",
-  "pipeline_condition": "EDITORIAL_HOLD",
+  "pipeline_condition": "MODEL_UNAVAILABLE",
   "last_generated_at": "2026-12-28T21:32:35.820419+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
@@ -13,72 +13,104 @@
   "published_this_run": 0,
   "genuine_same_day_articles": 0,
   "editorial_selection": {
-    "result": "NO_VERIFIED_CANDIDATES",
+    "result": "SELECTED",
     "requests": 0,
-    "selected": [],
-    "skipped": []
+    "method": "deterministic-source-supported",
+    "selected": [
+      {
+        "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+        "category": "Banking",
+        "reason": "Relevant current development supported by a complete accessible source"
+      },
+      {
+        "url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
+        "category": "Banking",
+        "reason": "Relevant current development supported by a complete accessible source"
+      },
+      {
+        "url": "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/",
+        "category": "Insurance",
+        "reason": "Relevant current development supported by a complete accessible source"
+      },
+      {
+        "url": "https://www.insuranceage.co.uk/insight/7959270/end-of-year-review-2026-ssps-martyn-mathews",
+        "category": "Insurance",
+        "reason": "Relevant current development supported by a complete accessible source"
+      }
+    ],
+    "skipped": [],
+    "deferred": []
   },
   "published_total": 1515,
   "last_article_at": "2026-12-28T21:32:36.292825+00:00",
-  "fresh_source_candidates": 1,
-  "verified_original_candidates": 0,
+  "fresh_source_candidates": 13,
+  "verified_original_candidates": 4,
   "candidates_by_sector": {
-    "Banking": 1
+    "Insurance": 7,
+    "Banking": 6
   },
-  "verified_by_sector": {},
-  "articles_commissioned": 0,
-  "articles_held": 1,
+  "verified_by_sector": {
+    "Banking": 2,
+    "Insurance": 2
+  },
+  "articles_commissioned": 4,
+  "articles_held": 5,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
   "articles_ready_to_publish": 0,
   "primary_indexes_checked": 31,
   "primary_index_failures": 6,
-  "feeds_working": 41,
-  "feed_failures": 0,
+  "feeds_working": 40,
+  "feed_failures": 1,
   "ai_budget": {
-    "quota_date": "2026-12-28",
+    "quota_date": "2026-12-29",
     "quota_timezone": "America/Los_Angeles",
-    "requests_this_run": 0,
-    "requests_today_including_this_run": 2,
+    "requests_this_run": 1,
+    "requests_today_including_this_run": 1,
     "run_limit": 7,
     "daily_limit": null,
     "remaining_today": null,
     "daily_limit_source": "provider",
-    "remaining_this_run": 7
+    "remaining_this_run": 6
   },
-  "quota_pause_until": null,
+  "quota_pause_until": "2026-12-29T10:12:52.272830+00:00",
   "pipeline_metrics": {
     "discovered_unique": 500,
-    "outside_uk_date": 290,
-    "already_published_or_retired": 78,
+    "outside_uk_date": 281,
+    "already_published_or_retired": 77,
     "irrelevant": 6,
-    "unsupported_route": 125,
-    "fresh_relevant_candidates": 1,
-    "source_failures": 1,
-    "verified_original_candidates": 0
+    "unsupported_route": 123,
+    "fresh_relevant_candidates": 13,
+    "sources_successfully_retrieved": 10,
+    "source_checkpoints_reused": 0,
+    "source_failures": 2,
+    "outside_uk_market": 6,
+    "verified_original_candidates": 4
   },
   "source_fallbacks": [
     {
-      "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+      "source": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london",
       "result": "Public alternative search completed",
       "candidates": 0
     },
     {
-      "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+      "source": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london",
+      "alternatives_found": 0,
+      "result": "No matching alternative in checked sources"
+    },
+    {
+      "source": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+      "result": "Public alternative search completed",
+      "candidates": 0
+    },
+    {
+      "source": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
       "alternatives_found": 0,
       "result": "No matching alternative in checked sources"
     }
   ],
   "candidate_outcomes": [
-    {
-      "title": "Innovation must not come at the expense of member security, says TPR",
-      "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/innovation-must-not-come-at-the-expense-of-member-security",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
-    },
     {
       "title": "Skills gaps putting pressure on UK’s manufacturing and industrial workforce",
       "source": "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/skills-gaps-putting-pressure-on-uks-manufacturing-and-industrial-workforce/",
@@ -138,6 +170,14 @@
     {
       "title": "Read more about the 'Don’t let a Christmas getaway turn into a financial headache, warns Financial Ombudsman Service' news item",
       "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/dont-let-christmas-getaway-turn-financial-headache-warns-financial-ombudsman-service",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
+    },
+    {
+      "title": "Innovation must not come at the expense of member security, says TPR",
+      "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/innovation-must-not-come-at-the-expense-of-member-security",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
@@ -230,38 +270,6 @@
       "reason": "Already published or retired"
     },
     {
-      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "UK businesses end 2026 more confident than in January",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-15"
-    },
-    {
       "title": "Prudential Regulation // Policy statement 16 December 2026 LIAF03/26 – Low Impact Amendments Finalisation... LIAF03/26 – Low Impact Amendments Finalisation December 2026",
       "source": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
       "result": "excluded",
@@ -333,6 +341,38 @@
       "source_date": "2026-12-09"
     },
     {
+      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "UK businesses end 2026 more confident than in January",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-21"
+    },
+    {
+      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-15"
+    },
+    {
       "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
       "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
       "result": "excluded",
@@ -387,6 +427,27 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-08"
+    },
+    {
+      "title": "Lloyds housing market review and outlook",
+      "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-housing-market-review-and-outlook.html",
+      "result": "rejected",
+      "stage": "eligibility",
+      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
+    },
+    {
+      "title": "Lloyds appoints Tarannum Syed as Head of Lloyds Intermediaries​",
+      "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-appoints-tarannum-syed-as-head-of-lloyds-intermediaries.html",
+      "result": "rejected",
+      "stage": "eligibility",
+      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
+    },
+    {
+      "title": "Travel made simpler: Lloyds customers to get free mobile data abroad",
+      "source": "https://www.lloydsbank.com/news-and-insights/2026/travel-made-simpler--lloyds-customers-to-get-free-mobile-data-ab.html",
+      "result": "rejected",
+      "stage": "eligibility",
+      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
       "title": "Elitium: 2027 Prediction – Specialist Expertise will Shape Broker Choice in 2027",
@@ -450,27 +511,6 @@
       "source_date": "2026-12-08"
     },
     {
-      "title": "Lloyds housing market review and outlook",
-      "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-housing-market-review-and-outlook.html",
-      "result": "rejected",
-      "stage": "eligibility",
-      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
-    },
-    {
-      "title": "Lloyds appoints Tarannum Syed as Head of Lloyds Intermediaries​",
-      "source": "https://www.lloydsbank.com/news-and-insights/2026/lloyds-appoints-tarannum-syed-as-head-of-lloyds-intermediaries.html",
-      "result": "rejected",
-      "stage": "eligibility",
-      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
-    },
-    {
-      "title": "Travel made simpler: Lloyds customers to get free mobile data abroad",
-      "source": "https://www.lloydsbank.com/news-and-insights/2026/travel-made-simpler--lloyds-customers-to-get-free-mobile-data-ab.html",
-      "result": "rejected",
-      "stage": "eligibility",
-      "reason": "Outside Insurance/Banking or promotional/lifestyle material"
-    },
-    {
       "title": "14th December 2026 Starling launches industry-first AI service to help customers struggling with the cost of living, in collaboration with PayPlan",
       "source": "https://www.starlingbank.com/news/payplan-press-release",
       "result": "rejected",
@@ -490,6 +530,13 @@
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Already published or retired"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "source": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "No reviewed article route in source registry"
     },
     {
       "title": "Asian Equities Rise on Tech, Bonds and Dollar Slip: Markets Wrap",
@@ -609,13 +656,6 @@
     {
       "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
       "source": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "source": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "No reviewed article route in source registry"
@@ -3674,92 +3714,6 @@
       "source_date": "2026-12-20"
     },
     {
-      "title": "The food banks relieving Christmas anxiety",
-      "source": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-20"
-    },
-    {
-      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-19"
-    },
-    {
-      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-      "source": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
-      "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-19"
-    },
-    {
-      "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-19"
-    },
-    {
-      "title": "Macquarie hands KCom to lenders after £500mn writedown",
-      "source": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-19"
-    },
-    {
-      "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-      "source": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
-      "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-19"
-    },
-    {
-      "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
-      "source": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-19"
-    },
-    {
-      "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-18"
-    },
-    {
-      "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-18"
-    },
-    {
       "title": "Top 10 most read mortgage broker stories this week – 18/12/2026",
       "source": "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/18/top-10-most-read-mortgage-broker-stories-this-week-18-12-2026/",
       "result": "excluded",
@@ -3848,20 +3802,136 @@
       "source_date": "2026-12-17"
     },
     {
-      "title": "AI makes small firms cheaper to attack and raises the stakes for brokers",
-      "source": "https://www.insurancebusinessmag.com/uk/news/cyber/ai-makes-small-firms-cheaper-to-attack-and-raises-the-stakes-for-brokers-601460.aspx",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
       "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
       "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-      "result": "held back",
+      "result": "retry deferred",
       "stage": "source",
       "reason": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "retry_after": "2026-12-29T09:58:10.095339+00:00"
+    },
+    {
+      "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+      "source": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "3bda3ae8f4a692db393616743d4ae7112f612ffc2317b958a188bb21f2b337b9",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+      "source": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-29T15:57:52.272830+00:00"
+    },
+    {
+      "title": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "aa8f98f122c8760828cf526e4afee5a6f41008bf169bc8e206b73420da670466",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-29T15:57:52.272830+00:00"
+    },
+    {
+      "title": "Electrolux Cyberattack May Have Exposed Australian Customer Data",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/29/897220.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Global property cat reinsurance rates fall 15% as cedents strengthen risk protection: Marsh Re",
+      "source": "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "6b95a673c24bdee09397ef2c65498a662cbb457bdf426d7c1f056b3c32aa866e",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "End of Year Review 2026: SSP’s Martyn Mathews",
+      "source": "https://www.insuranceage.co.uk/insight/7959270/end-of-year-review-2026-ssps-martyn-mathews",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "b9ece2ea3ddd9fa763b81b65a0380b7467600f29de7ddf186a0e0ee58abef489",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "People Moves: Westfield Specialty Names Ash COO, Specialty US",
+      "source": "https://www.insurancejournal.com/news/national/2026/12/29/897192.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "RBC Capital Markets establishes new division to connect businesses with insurance-backed investment capital",
+      "source": "https://www.reinsurancene.ws/rbc-capital-markets-establishes-new-division-to-connect-businesses-with-insurance-backed-investment-capital/",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Green Shield Expands High-Value Homeowners Program to 11 Western States",
+      "source": "https://www.insurancejournal.com/news/west/2026/12/29/897189.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "W. R. Berkley names Stacy Paquet as President of Berkley Program Specialists",
+      "source": "https://www.reinsurancene.ws/w-r-berkley-names-stacy-paquet-as-president-of-berkley-program-specialists/",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "California’s Newsom Says LA Wildfires Changed His Approach to Trump",
+      "source": "https://www.insurancejournal.com/news/west/2026/12/29/897234.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+      "source": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+      "result": "held back",
+      "stage": "writing",
+      "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "retry_after": "2026-12-29T10:12:52.272830+00:00"
+    },
+    {
+      "title": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
+      "result": "held back",
+      "stage": "writing",
+      "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "retry_after": "2026-12-29T10:12:52.272830+00:00"
+    },
+    {
+      "title": "Global property cat reinsurance rates fall 15% as cedents strengthen risk protection: Marsh Re",
+      "source": "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/",
+      "result": "held back",
+      "stage": "writing",
+      "reason": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "classification": "TEMPORARY_FAILURE",
+      "retry_after": "2026-12-29T10:12:52.272830+00:00"
     }
   ],
   "discovery_errors": [
@@ -3870,69 +3940,21 @@
     "Association of British Insurers: HTTPError HTTP Error 403: Forbidden",
     "Chubb UK: HTTPError HTTP Error 403: Forbidden",
     "Revolut UK: HTTPError HTTP Error 403: Forbidden",
-    "QBE Europe: HTTPError HTTP Error 403: Forbidden"
+    "QBE Europe: HTTPError HTTP Error 403: Forbidden",
+    {
+      "source": "Money Marketing",
+      "url": "https://www.moneymarketing.co.uk/feed/",
+      "error": "HTTP Error 403: Forbidden"
+    }
   ],
   "publication_holds": [],
-  "run_id": "52444969650",
-  "event": "workflow_dispatch",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52444969650",
+  "run_id": "52495997756",
+  "event": "schedule",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52495997756",
   "publisher_links": 0,
-  "discovery_headlines": 1,
-  "publisher_desk_checked_at": "2026-12-29T03:58:06.969155+00:00",
+  "discovery_headlines": 12,
+  "publisher_desk_checked_at": "2026-12-29T09:57:49.104432+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "51861626590",
-      "event": "workflow_dispatch",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/51861626590",
-      "editorial_outcome": "BLOCKED",
-      "published_this_run": 0,
-      "publisher_links": 0,
-      "discovery_headlines": 3,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 3,
-      "verified_by_sector": {},
-      "ai_budget": {
-        "quota_date": "2026-12-25",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 0,
-        "requests_today_including_this_run": 0,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 7
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 511,
-        "outside_uk_date": 293,
-        "already_published_or_retired": 86,
-        "irrelevant": 6,
-        "unsupported_route": 123,
-        "fresh_relevant_candidates": 3,
-        "verified_original_candidates": 0
-      },
-      "source_fallbacks": [],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 0,
-      "technical_status": "LIVE_VERIFIED",
-      "pipeline_condition": "EDITORIAL_HOLD",
-      "commissioned_stories": [],
-      "checked_at": "2026-12-25T23:05:42.944260+00:00",
-      "saved_article_ids": [],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 502,
-        "eligibility:rejected": 6,
-        "source:retry deferred": 3
-      },
-      "deployment": "success",
-      "live_check": "success",
-      "browser_check": "success",
-      "articles_visible_this_run": 0,
-      "live_article_ids": [],
-      "public_verified_at": "2026-12-26T00:55:43.615964+00:00",
-      "deployment_run_id": "51873813567"
-    },
     {
       "run_id": "51882428434",
       "event": "schedule",
@@ -5209,6 +5231,64 @@
         "source:source verified": 2,
         "writing:ready to publish": 2
       }
+    },
+    {
+      "run_id": "52444969650",
+      "event": "workflow_dispatch",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52444969650",
+      "editorial_outcome": "BLOCKED",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 1,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 1,
+      "verified_by_sector": {},
+      "ai_budget": {
+        "quota_date": "2026-12-28",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 0,
+        "requests_today_including_this_run": 2,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 7
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 500,
+        "outside_uk_date": 290,
+        "already_published_or_retired": 78,
+        "irrelevant": 6,
+        "unsupported_route": 125,
+        "fresh_relevant_candidates": 1,
+        "source_failures": 1,
+        "verified_original_candidates": 0
+      },
+      "source_fallbacks": [
+        {
+          "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+          "result": "Public alternative search completed",
+          "candidates": 0
+        },
+        {
+          "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+          "alternatives_found": 0,
+          "result": "No matching alternative in checked sources"
+        }
+      ],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 0,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "EDITORIAL_HOLD",
+      "commissioned_stories": [],
+      "checked_at": "2026-12-29T03:58:23.420593+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 493,
+        "eligibility:rejected": 6,
+        "source:held back": 1
+      }
     }
   ],
   "launch_acceptance": {
@@ -5220,7 +5300,7 @@
       "article_site_live_verified": false,
       "mobile_and_desktop_reading": false,
       "latest_run_technically_healthy": false,
-      "latest_editorial_run_unblocked": true
+      "latest_editorial_run_unblocked": false
     },
     "verified_scheduled_runs": 0,
     "commissioned_sectors": [],
@@ -5230,7 +5310,8 @@
       "worthwhile_same_day_developments_across_sectors",
       "article_site_live_verified",
       "mobile_and_desktop_reading",
-      "latest_run_technically_healthy"
+      "latest_run_technically_healthy",
+      "latest_editorial_run_unblocked"
     ],
     "note": "Operational evidence checkpoint, not a guarantee of future events or error-free journalism."
   },
