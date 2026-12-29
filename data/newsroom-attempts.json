@@ -2,36 +2,10 @@
   "api_budget": {
     "date": "2026-12-29",
     "timezone": "America/Los_Angeles",
-    "requests": 1,
+    "requests": 3,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-16T01:29:50.404525+00:00",
-      "result": "response_received",
-      "prompt_characters": 19463,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3803,
-        "candidatesTokenCount": 326,
-        "totalTokenCount": 4129,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3803
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-12-16T07:30:56.877998+00:00",
-      "result": "failed",
-      "prompt_characters": 22224,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
     {
       "at": "2026-12-16T12:52:21.893413+00:00",
       "result": "response_received",
@@ -1519,6 +1493,32 @@
       "at": "2026-12-29T09:58:06.892676+00:00",
       "result": "failed",
       "prompt_characters": 31351,
+      "purpose": "single_pass_writing",
+      "error_type": "GeminiAPIError"
+    },
+    {
+      "at": "2026-12-29T12:07:08.743455+00:00",
+      "result": "response_received",
+      "prompt_characters": 27016,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 5465,
+        "candidatesTokenCount": 829,
+        "totalTokenCount": 6294,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5465
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-29T12:07:23.755547+00:00",
+      "result": "failed",
+      "prompt_characters": 19996,
       "purpose": "single_pass_writing",
       "error_type": "GeminiAPIError"
     }
@@ -17320,6 +17320,16 @@
       "attempted_at": "2026-12-29T09:57:52.272830+00:00",
       "retry_after": "2026-12-30T10:57:52.272830+00:00",
       "headline": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta"
+    },
+    "https://www.reinsurancene.ws/cuba-strikes-could-trigger-wider-insurance-market-disruption-across-caribbean-caribbean-morningstar-dbrs/": {
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-30T13:06:54.780529+00:00",
+      "headline": "Cuba strikes could trigger wider insurance market disruption across Caribbean: Morningstar DBRS"
+    },
+    "https://www.moneymarketing.co.uk/another-packed-year-awaits-pensions-outlook-for-2027/": {
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-30T13:06:54.780529+00:00",
+      "headline": "Another packed year awaits’: Pensions outlook for 2027"
     }
   },
   "sources": {
@@ -17352,15 +17362,6 @@
       "policy": "newsroom-recovery-2026-10-26-v1",
       "alternative_search_after": "2026-12-24T02:50:10.288934+00:00"
     },
-    "https://www.wsj.com/finance/investing": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T17:23:25.854162+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "alternative_source",
-      "failures": 3,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
     "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e": {
       "attempted_at": "2026-12-23T17:51:52.768339+00:00",
       "retry_after": "2026-12-23T23:51:52.768339+00:00",
@@ -17379,16 +17380,6 @@
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T17:23:25.854162+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-22T15:23:25.854162+00:00"
-    },
     "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments": {
       "attempted_at": "2026-12-22T23:11:06.602383+00:00",
       "retry_after": "2026-12-23T05:11:06.602383+00:00",
@@ -17405,34 +17396,6 @@
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T17:23:25.854162+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-22T15:23:25.854162+00:00"
-    },
-    "https://www.wsj.com/business/entrepreneurship": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T17:23:25.854162+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "alternative_source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.wsj.com/tech/ai": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T17:23:25.854162+00:00",
-      "last_result": "HTTP Error 401: HTTP Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "alternative_source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/international/2026/12/22/896756.htm": {
       "attempted_at": "2026-12-22T23:11:06.602383+00:00",
@@ -17451,83 +17414,6 @@
     "https://www.commercialriskonline.com/risk-managers-must-build-data-foundations-to-unlock-ai-benefits/": {
       "attempted_at": "2026-12-22T23:11:06.602383+00:00",
       "retry_after": "2026-12-23T03:11:06.602383+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/22/896718.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.commercialriskonline.com/acquisitions-of-us-insurers-by-japanese-insurance-groups-to-continue-says-best/": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/22/896709.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/22/896721.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/japanese-insurers-increase-us-acquisitions-as-cross-border-partnerships-create-opportunities-am-best/": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/west/2026/12/22/895936.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/east/2026/12/22/896727.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/west/2026/12/22/895792.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/east/2026/12/22/896660.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/east/2026/12/22/896693.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/22/896705.htm": {
-      "attempted_at": "2026-12-22T11:23:25.854162+00:00",
-      "retry_after": "2026-12-22T15:23:25.854162+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18539,14 +18425,14 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering": {
-      "attempted_at": "2026-12-29T03:58:10.095339+00:00",
-      "retry_after": "2026-12-29T09:58:10.095339+00:00",
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T18:06:54.780529+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-29T07:58:10.095339+00:00"
+      "alternative_search_after": "2026-12-29T16:06:54.780529+00:00"
     },
     "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london": {
       "attempted_at": "2026-12-29T09:57:52.272830+00:00",
@@ -18569,59 +18455,86 @@
       "alternative_search_after": "2026-12-29T13:57:52.272830+00:00"
     },
     "https://www.insurancejournal.com/news/international/2026/12/29/897220.htm": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T16:06:54.780529+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/29/897192.htm": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T16:06:54.780529+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/rbc-capital-markets-establishes-new-division-to-connect-businesses-with-insurance-backed-investment-capital/": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T16:06:54.780529+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/29/897189.htm": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T16:06:54.780529+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/w-r-berkley-names-stacy-paquet-as-president-of-berkley-program-specialists/": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T16:06:54.780529+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/29/897234.htm": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T13:57:52.272830+00:00",
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T16:06:54.780529+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
-    "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T10:12:52.272830+00:00",
+    "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6": {
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T18:06:54.780529+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-29T16:06:54.780529+00:00"
+    },
+    "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf": {
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T12:51:54.780529+00:00",
+      "last_result": "Original document is outside the bounded UK source-date window",
+      "classification": "DATE_UNVERIFIED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-29T16:06:54.780529+00:00"
+    },
+    "https://www.reinsurancene.ws/cuba-strikes-could-trigger-wider-insurance-market-disruption-across-caribbean-caribbean-morningstar-dbrs/": {
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T16:06:54.780529+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insuranceage.co.uk/insight/7959270/end-of-year-review-2026-ssps-martyn-mathews": {
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T12:21:54.780529+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
       "failures": 1,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T10:12:52.272830+00:00",
+    "https://www.reinsurancene.ws/james-stretton-appointed-chief-broking-officer-for-aons-iif-specialty-business-in-asia/": {
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T12:21:54.780529+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -18629,8 +18542,8 @@
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/": {
-      "attempted_at": "2026-12-29T09:57:52.272830+00:00",
-      "retry_after": "2026-12-29T10:12:52.272830+00:00",
+      "attempted_at": "2026-12-29T12:06:54.780529+00:00",
+      "retry_after": "2026-12-29T12:21:54.780529+00:00",
       "last_result": "Gemini API HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "classification": "TEMPORARY_FAILURE",
       "stage": "writing",
@@ -18641,7 +18554,7 @@
   "version": 2,
   "batch_schema_version": 1,
   "sentence_segmenter": 2,
-  "quota_pause_until": "2026-12-29T10:12:52.272830+00:00",
+  "quota_pause_until": "2026-12-29T12:21:54.780529+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-28T21:32:35.820419+00:00"
+  "last_generated_at": "2026-12-29T12:07:14.070563+00:00"
 }
