@@ -1,37 +1,53 @@
 {
-  "checked_at": "2026-12-30T03:42:32.337807+00:00",
+  "checked_at": "2026-12-30T07:51:29.491524+00:00",
   "uk_date": "2026-12-30",
-  "outcome": "BLOCKED",
-  "editorial_outcome": "BLOCKED",
-  "technical_status": "ASSESSED",
-  "pipeline_condition": "EDITORIAL_HOLD",
-  "last_generated_at": "2026-12-29T17:54:30.357834+00:00",
+  "outcome": "PUBLISHED",
+  "editorial_outcome": "PUBLISHED",
+  "technical_status": "SAVED",
+  "pipeline_condition": "OK",
+  "last_generated_at": "2026-12-30T07:51:28.704805+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
     "result": "NOT_RUN"
   },
-  "published_this_run": 0,
-  "genuine_same_day_articles": 0,
+  "published_this_run": 1,
+  "genuine_same_day_articles": 1,
   "editorial_selection": {
-    "result": "NO_VERIFIED_CANDIDATES",
+    "result": "SELECTED",
     "requests": 0,
-    "selected": [],
-    "skipped": []
+    "method": "deterministic-source-supported",
+    "selected": [
+      {
+        "url": "https://www.insurancejournal.com/news/international/2026/12/30/897414.htm",
+        "category": "Insurance",
+        "reason": "Relevant current development supported by a complete accessible source"
+      },
+      {
+        "url": "https://www.reinsurancene.ws/tmk-expands-portfolio-solutions-underwriting-capability-with-new-hire/",
+        "category": "Insurance",
+        "reason": "Relevant current development supported by a complete accessible source"
+      }
+    ],
+    "skipped": [],
+    "deferred": []
   },
-  "published_total": 1524,
-  "last_article_at": "2026-12-29T17:54:30.816215+00:00",
-  "fresh_source_candidates": 1,
-  "verified_original_candidates": 0,
+  "published_total": 1525,
+  "last_article_at": "2026-12-30T07:51:29.245156+00:00",
+  "fresh_source_candidates": 11,
+  "verified_original_candidates": 2,
   "candidates_by_sector": {
-    "Banking": 1
+    "Banking": 2,
+    "Insurance": 9
   },
-  "verified_by_sector": {},
-  "articles_commissioned": 0,
-  "articles_held": 1,
+  "verified_by_sector": {
+    "Insurance": 2
+  },
+  "articles_commissioned": 2,
+  "articles_held": 2,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-  "articles_ready_to_publish": 0,
+  "articles_ready_to_publish": 2,
   "primary_indexes_checked": 31,
   "primary_index_failures": 6,
   "feeds_working": 40,
@@ -39,24 +55,30 @@
   "ai_budget": {
     "quota_date": "2026-12-29",
     "quota_timezone": "America/Los_Angeles",
-    "requests_this_run": 0,
-    "requests_today_including_this_run": 5,
+    "requests_this_run": 1,
+    "requests_today_including_this_run": 6,
     "run_limit": 7,
     "daily_limit": null,
     "remaining_today": null,
     "daily_limit_source": "provider",
-    "remaining_this_run": 7
+    "remaining_this_run": 6
   },
   "quota_pause_until": null,
   "pipeline_metrics": {
     "discovered_unique": 495,
-    "outside_uk_date": 282,
-    "already_published_or_retired": 86,
+    "outside_uk_date": 274,
+    "already_published_or_retired": 84,
     "irrelevant": 5,
     "unsupported_route": 121,
-    "fresh_relevant_candidates": 1,
+    "fresh_relevant_candidates": 11,
+    "sources_successfully_retrieved": 10,
+    "source_checkpoints_reused": 0,
+    "outside_sector_content": 1,
     "source_failures": 1,
-    "verified_original_candidates": 0
+    "outside_uk_market": 7,
+    "verified_original_candidates": 2,
+    "articles_ready_to_publish": 2,
+    "articles_drafted": 2
   },
   "source_fallbacks": [
     {
@@ -118,6 +140,54 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-14"
+    },
+    {
+      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "UK businesses end 2026 more confident than in January",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-21"
+    },
+    {
+      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-15"
+    },
+    {
+      "title": "Read more about the 'Financial Ombudsman Service appoints Executive Director of Casework Operations and Deputy Chief Ombudsman' news item",
+      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-17"
+    },
+    {
+      "title": "Read more about the 'Don’t let a Christmas getaway turn into a financial headache, warns Financial Ombudsman Service' news item",
+      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/dont-let-christmas-getaway-turn-financial-headache-warns-financial-ombudsman-service",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
     },
     {
       "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf 29/12/2026",
@@ -204,54 +274,6 @@
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Already published or retired"
-    },
-    {
-      "title": "Read more about the 'Financial Ombudsman Service appoints Executive Director of Casework Operations and Deputy Chief Ombudsman' news item",
-      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-17"
-    },
-    {
-      "title": "Read more about the 'Don’t let a Christmas getaway turn into a financial headache, warns Financial Ombudsman Service' news item",
-      "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/dont-let-christmas-getaway-turn-financial-headache-warns-financial-ombudsman-service",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
-    },
-    {
-      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "UK businesses end 2026 more confident than in January",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-15"
     },
     {
       "title": "Prudential Regulation // Policy statement 16 December 2026 LIAF03/26 – Low Impact Amendments Finalisation... LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -378,6 +400,20 @@
       "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
+      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
+      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
+      "title": "Cyber insurance recommended as a key resilience measure in the National Cyber Action Plan",
+      "source": "https://www.zurich.co.uk/media-centre/cyber-insurance-recommended-as-a-key-resilience-measure",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
       "title": "Elitium: 2027 Prediction – Specialist Expertise will Shape Broker Choice in 2027",
       "source": "https://mgaa.co.uk/elitium-2027-prediction-specialist-expertise-will-shape-broker-choice-in-2027/",
       "result": "excluded",
@@ -438,26 +474,19 @@
       "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
-      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
-      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "Cyber insurance recommended as a key resilience measure in the National Cyber Action Plan",
-      "source": "https://www.zurich.co.uk/media-centre/cyber-insurance-recommended-as-a-key-resilience-measure",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
       "title": "Asian Stocks Mixed as 2026 Nears End, Bonds Steady: Markets Wrap",
       "source": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-29"
+    },
+    {
+      "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+      "source": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "No reviewed article route in source registry"
     },
     {
       "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
@@ -3616,89 +3645,11 @@
       "reason": "No reviewed article route in source registry"
     },
     {
-      "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
-      "source": "https://www.insurancejournal.com/news/international/2026/12/21/896623.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Contract clarity must remain a priority as market conditions soften: IUA",
-      "source": "https://www.reinsurancene.ws/contract-clarity-must-remain-a-priority-as-market-conditions-soften-iua/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
       "title": "All mortgage brokers want for Christmas is… more notice for pulled products, faster transactions and a closed protection gap",
       "source": "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/21/all-mortgage-brokers-want-for-christmas-is-more-notice-for-pulled-products-faster-transactions-and-a-closed-protection-gap/",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "No reviewed article route in source registry"
-    },
-    {
-      "title": "French Prosecutors Say €220M Estimate for Credit Mutuel Arkea Cyber Heist Not Final",
-      "source": "https://www.insurancejournal.com/news/international/2026/12/21/896618.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "DC members at risk of 'sleepwalking' into guided retirement defaults",
-      "source": "https://www.professionalpensions.com/news/4540790/dc-members-risk-sleepwalking-guided-retirement-defaults",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "Dedicated Lloyd’s reinsurance syndicate launched by AXA",
-      "source": "https://www.commercialriskonline.com/dedicated-lloyds-reinsurance-syndicate-launched-by-axa/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
-      "source": "https://www.insurancejournal.com/news/international/2026/12/21/896612.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "GRECO welcomes anti-corruption progress in Portugal",
-      "source": "https://www.commercialriskonline.com/greco-welcomes-anti-corruption-progress-in-portugal/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "DWP told to prioritise design of pension regulation before reforming TPR",
-      "source": "https://www.professionalpensions.com/news/4540789/dwp-told-prioritise-design-pension-regulation-reforming-tpr",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
-      "title": "OpenAI halts experimental AI model after agents pursue own goals",
-      "source": "https://www.commercialriskonline.com/openai-halts-experimental-ai-model-after-agents-pursue-own-goals/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Allianz to establish Syndicate 1891 at Lloyd’s",
-      "source": "https://www.reinsurancene.ws/allianz-to-establish-syndicate-1891-at-lloyds/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
     },
     {
       "title": "End of Year Review 2026: Premium Credit’s Owen Thomas",
@@ -3707,13 +3658,6 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-21"
-    },
-    {
-      "title": "Official Statistics: Trade and investment factsheets (partner names beginning with P to R)",
-      "source": "https://www.gov.uk/government/statistics/trade-and-investment-factsheets-partner-names-beginning-with-p-to-r",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
     },
     {
       "title": "'Trust cannot simply be transferred' when veteran brokers retire",
@@ -3812,13 +3756,101 @@
       "source_date": "2026-12-17"
     },
     {
+      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "source": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+      "result": "rejected",
+      "stage": "sector",
+      "reason": "No substantive insurance, banking or related financial-services story"
+    },
+    {
       "title": "Nearly three quarters of UK businesses expect higher profits in 2027",
       "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/businesses-expect-higher-profits-2027.html",
       "result": "held back",
       "stage": "source",
       "reason": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
-      "retry_after": "2026-12-30T04:27:21.508866+00:00"
+      "retry_after": "2026-12-30T08:36:00.039050+00:00"
+    },
+    {
+      "title": "Top International Insurance Journal Stories of 2026",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/30/897414.htm",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "7d30e4e3b513a116157d3ce1eab81f15d6747c192ed28948f1fd23d2e6bb8530",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "TMK expands Portfolio Solutions Underwriting capability with new hire",
+      "source": "https://www.reinsurancene.ws/tmk-expands-portfolio-solutions-underwriting-capability-with-new-hire/",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "fd83e9c038b84ed587b6f37aac7ae6c284a2dd6887756de4be398f504d3fccab",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "Fraud Investigations, Lawsuits, Floods: Top South Central Stories of 2026",
+      "source": "https://www.insurancejournal.com/news/southcentral/2026/12/30/897408.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Severe Weather, Regulatory Changes, Costly Claims: Top Midwest Stories of 2026",
+      "source": "https://www.insurancejournal.com/news/midwest/2026/12/30/897404.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Underwriting Profit, Data Centers, AI, Cyberattacks: Top National Stories of 2026",
+      "source": "https://www.insurancejournal.com/news/national/2026/12/30/897379.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Fraud, Pay-to-Play, Big-Data Litigation: Top Southeast Stories of 2026",
+      "source": "https://www.insurancejournal.com/news/southeast/2026/12/30/897250.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "AI Raced Ahead in 2026 Despite Doomsday Warnings and Opposition to Data Centers",
+      "source": "https://www.insurancejournal.com/news/national/2026/12/30/897387.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Wildfire Insurance, FAIR Plan, State Farm Suit: Top West Stories of 2026",
+      "source": "https://www.insurancejournal.com/news/west/2026/12/30/897230.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Oregon Contractor Fined $142,670 for Fall Hazards, Other Safety Violations",
+      "source": "https://www.insurancejournal.com/news/west/2026/12/30/897239.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Top International Insurance Journal Stories of 2026",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/30/897414.htm",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "TMK expands Portfolio Solutions Underwriting capability with new hire",
+      "source": "https://www.reinsurancene.ws/tmk-expands-portfolio-solutions-underwriting-capability-with-new-hire/",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
     }
   ],
   "discovery_errors": [
@@ -3834,60 +3866,21 @@
       "error": "HTTP Error 403: Forbidden"
     }
   ],
-  "publication_holds": [],
-  "run_id": "52673045776",
-  "event": "schedule",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52673045776",
-  "publisher_links": 0,
-  "discovery_headlines": 0,
-  "publisher_desk_checked_at": "2026-12-30T03:42:19.500858+00:00",
-  "previous_verified_runs": [
+  "publication_holds": [
     {
-      "run_id": "51969423611",
-      "event": "schedule",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/51969423611",
-      "editorial_outcome": "BLOCKED",
-      "published_this_run": 0,
-      "publisher_links": 0,
-      "discovery_headlines": 1,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 1,
-      "verified_by_sector": {},
-      "ai_budget": {
-        "quota_date": "2026-12-26",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 0,
-        "requests_today_including_this_run": 0,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 7
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 511,
-        "outside_uk_date": 295,
-        "already_published_or_retired": 86,
-        "irrelevant": 6,
-        "unsupported_route": 123,
-        "fresh_relevant_candidates": 1,
-        "verified_original_candidates": 0
-      },
-      "source_fallbacks": [],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 0,
-      "technical_status": "ASSESSED",
-      "pipeline_condition": "EDITORIAL_HOLD",
-      "commissioned_stories": [],
-      "checked_at": "2026-12-26T15:39:12.954009+00:00",
-      "saved_article_ids": [],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 504,
-        "eligibility:rejected": 6,
-        "source:retry deferred": 1
-      }
-    },
+      "id": "ai-3309c5c377251e434367",
+      "reason": [
+        "Numerical figures not grounded in captured source: $10.9 billion"
+      ]
+    }
+  ],
+  "run_id": "52706341401",
+  "event": "workflow_dispatch",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52706341401",
+  "publisher_links": 0,
+  "discovery_headlines": 10,
+  "publisher_desk_checked_at": "2026-12-30T07:50:57.632352+00:00",
+  "previous_verified_runs": [
     {
       "run_id": "51991257094",
       "event": "workflow_dispatch",
@@ -5414,7 +5407,7 @@
       "publication_policy": "newsroom-single-pass-2026-10-26-v1",
       "independent_review": false,
       "articles_ready_to_publish": 0,
-      "technical_status": "ASSESSED",
+      "technical_status": "LIVE_VERIFIED",
       "pipeline_condition": "OK",
       "commissioned_stories": [],
       "checked_at": "2026-12-29T23:27:33.109339+00:00",
@@ -5425,6 +5418,71 @@
         "source:retry deferred": 4,
         "uk_market:rejected": 28,
         "source:held back": 3
+      },
+      "deployment": "success",
+      "live_check": "success",
+      "browser_check": "success",
+      "articles_visible_this_run": 0,
+      "live_article_ids": [],
+      "public_verified_at": "2026-12-30T01:03:31.261801+00:00",
+      "deployment_run_id": "52650969368"
+    },
+    {
+      "run_id": "52673045776",
+      "event": "schedule",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52673045776",
+      "editorial_outcome": "BLOCKED",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 0,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 1,
+      "verified_by_sector": {},
+      "ai_budget": {
+        "quota_date": "2026-12-29",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 0,
+        "requests_today_including_this_run": 5,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 7
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 495,
+        "outside_uk_date": 282,
+        "already_published_or_retired": 86,
+        "irrelevant": 5,
+        "unsupported_route": 121,
+        "fresh_relevant_candidates": 1,
+        "source_failures": 1,
+        "verified_original_candidates": 0
+      },
+      "source_fallbacks": [
+        {
+          "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/businesses-expect-higher-profits-2027.html",
+          "result": "Public alternative search completed",
+          "candidates": 0
+        },
+        {
+          "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/businesses-expect-higher-profits-2027.html",
+          "alternatives_found": 0,
+          "result": "No matching alternative in checked sources"
+        }
+      ],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 0,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "EDITORIAL_HOLD",
+      "commissioned_stories": [],
+      "checked_at": "2026-12-30T03:42:32.337807+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 489,
+        "eligibility:rejected": 5,
+        "source:held back": 1
       }
     }
   ],
@@ -5437,16 +5495,17 @@
       "article_site_live_verified": true,
       "mobile_and_desktop_reading": true,
       "latest_run_technically_healthy": false,
-      "latest_editorial_run_unblocked": true
+      "latest_editorial_run_unblocked": false
     },
-    "verified_scheduled_runs": 0,
+    "verified_scheduled_runs": 1,
     "commissioned_sectors": [
       "Banking",
       "Insurance"
     ],
     "pending": [
       "repeated_scheduled_hourly_runs",
-      "latest_run_technically_healthy"
+      "latest_run_technically_healthy",
+      "latest_editorial_run_unblocked"
     ],
     "note": "Operational evidence checkpoint, not a guarantee of future events or error-free journalism."
   },

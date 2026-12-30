@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-29",
     "timezone": "America/Los_Angeles",
-    "requests": 5,
+    "requests": 6,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-16T12:52:51.934825+00:00",
-      "result": "response_received",
-      "prompt_characters": 18745,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3668,
-        "candidatesTokenCount": 1014,
-        "totalTokenCount": 4682,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3668
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-16T12:53:06.956433+00:00",
       "result": "response_received",
@@ -1517,6 +1498,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 5356
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-30T07:51:17.102501+00:00",
+      "result": "response_received",
+      "prompt_characters": 15478,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 3102,
+        "candidatesTokenCount": 790,
+        "totalTokenCount": 3892,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3102
           }
         ],
         "serviceTier": "standard"
@@ -17370,6 +17370,36 @@
       "attempted_at": "2026-12-29T17:53:53.031558+00:00",
       "retry_after": "2026-12-30T18:53:53.031558+00:00",
       "headline": "Treasury and European Bond Yields Climb Due to Geopolitical Concerns"
+    },
+    "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-31T08:51:00.039050+00:00",
+      "headline": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/30/897414.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-31T08:51:00.039050+00:00",
+      "headline": "Top International Insurance Journal Stories of 2026"
+    },
+    "https://www.reinsurancene.ws/tmk-expands-portfolio-solutions-underwriting-capability-with-new-hire/": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-31T08:51:00.039050+00:00",
+      "headline": "TMK expands Portfolio Solutions Underwriting capability with new hire"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/30/897404.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-31T08:51:00.039050+00:00",
+      "headline": "Severe Weather, Regulatory Changes, Costly Claims: Top Midwest Stories of 2026"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/30/897379.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-31T08:51:00.039050+00:00",
+      "headline": "Underwriting Profit, Data Centers, AI, Cyberattacks: Top National Stories of 2026"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/30/897230.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-31T08:51:00.039050+00:00",
+      "headline": "Wildfire Insurance, FAIR Plan, State Farm Suit: Top West Stories of 2026"
     }
   },
   "sources": {
@@ -18505,14 +18535,63 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/businesses-expect-higher-profits-2027.html": {
-      "attempted_at": "2026-12-30T03:42:21.508866+00:00",
-      "retry_after": "2026-12-30T04:27:21.508866+00:00",
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-30T08:36:00.039050+00:00",
       "last_result": "No unambiguous original article or publisher-feed publication date",
       "classification": "DATE_UNVERIFIED",
       "stage": "source",
-      "failures": 1,
+      "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-30T07:42:21.508866+00:00"
+      "alternative_search_after": "2026-12-30T11:51:00.039050+00:00"
+    },
+    "https://www.insurancejournal.com/news/southcentral/2026/12/30/897408.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-30T11:51:00.039050+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/30/897404.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-30T11:51:00.039050+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/30/897379.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-30T11:51:00.039050+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/southeast/2026/12/30/897250.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-30T11:51:00.039050+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/30/897387.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-30T11:51:00.039050+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/30/897230.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-30T11:51:00.039050+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/30/897239.htm": {
+      "attempted_at": "2026-12-30T07:51:00.039050+00:00",
+      "retry_after": "2026-12-30T11:51:00.039050+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
     }
   },
   "version": 2,
@@ -18520,5 +18599,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-29T12:21:54.780529+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-29T17:54:30.357834+00:00"
+  "last_generated_at": "2026-12-30T07:51:28.704805+00:00"
 }
