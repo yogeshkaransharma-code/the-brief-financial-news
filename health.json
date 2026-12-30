@@ -1,67 +1,22 @@
 {
   "open": {
-    "newsroom": {
-      "key": "MODEL_UNAVAILABLE",
-      "started_at": "2026-12-30T21:41:03.287805+00:00",
-      "checks": 1,
-      "attempts": [],
-      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 52823023252",
-      "checked_at": "2026-12-30T21:41:03.287805+00:00"
-    },
     "schedule": {
       "key": "schedule",
-      "started_at": "2026-12-30T21:41:03.287805+00:00",
+      "started_at": "2026-12-30T23:49:51.200307+00:00",
       "checks": 1,
       "attempts": [
         {
-          "at": "2026-12-30T21:41:03.287805+00:00",
+          "at": "2026-12-30T23:49:51.200307+00:00",
           "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 120 minutes ago"
+          "result": "reserved",
+          "reason": "Last newsroom start was 129 minutes ago"
         }
       ],
-      "reason": "Last newsroom start was 120 minutes ago",
-      "checked_at": "2026-12-30T21:41:03.287805+00:00"
+      "reason": "Last newsroom start was 129 minutes ago",
+      "checked_at": "2026-12-30T23:49:51.200307+00:00"
     }
   },
   "history": [
-    {
-      "key": "64084f177f2696a98e37c4d419fcdea1eb6fda8a9f84aee6680cb5e67aafbe03",
-      "started_at": "2026-12-17T19:56:41.069618+00:00",
-      "checks": 1,
-      "attempts": [],
-      "reason": "Saved and public edition checksums differ",
-      "checked_at": "2026-12-17T19:56:41.069618+00:00",
-      "component": "publication",
-      "resolved_at": "2026-12-17T22:18:30.489344+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "50144010898",
-        "checked_at": "2026-12-17T22:18:32.088407+00:00"
-      }
-    },
-    {
-      "key": "schedule",
-      "started_at": "2026-12-17T22:18:30.489344+00:00",
-      "checks": 1,
-      "attempts": [
-        {
-          "at": "2026-12-17T22:18:30.489344+00:00",
-          "workflow": "ai-newsroom.yml",
-          "result": "dispatched",
-          "reason": "Last newsroom start was 143 minutes ago"
-        }
-      ],
-      "reason": "Last newsroom start was 143 minutes ago",
-      "checked_at": "2026-12-17T22:18:30.489344+00:00",
-      "component": "schedule",
-      "resolved_at": "2026-12-17T22:31:10.631553+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "50171526061",
-        "checked_at": "2026-12-17T22:31:12.149116+00:00"
-      }
-    },
     {
       "key": "db6d14a6389067fb5bcf8d49cc0930c13a391e5844aefa6ea342133b60c26d8c",
       "started_at": "2026-12-17T23:33:57.084339+00:00",
@@ -1994,9 +1949,46 @@
       "component": "newsroom",
       "ended_at": "2026-12-30T21:41:03.287805+00:00",
       "result": "superseded"
+    },
+    {
+      "key": "MODEL_UNAVAILABLE",
+      "started_at": "2026-12-30T21:41:03.287805+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Newsroom reports MODEL_UNAVAILABLE in run 52823023252",
+      "checked_at": "2026-12-30T21:41:03.287805+00:00",
+      "component": "newsroom",
+      "resolved_at": "2026-12-30T23:49:51.200307+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "52845822805",
+        "checked_at": "2026-12-30T23:49:54.203199+00:00"
+      }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-30T21:41:03.287805+00:00",
+      "checks": 1,
+      "attempts": [
+        {
+          "at": "2026-12-30T21:41:03.287805+00:00",
+          "workflow": "ai-newsroom.yml",
+          "result": "dispatched",
+          "reason": "Last newsroom start was 120 minutes ago"
+        }
+      ],
+      "reason": "Last newsroom start was 120 minutes ago",
+      "checked_at": "2026-12-30T21:41:03.287805+00:00",
+      "component": "schedule",
+      "resolved_at": "2026-12-30T23:49:51.200307+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "52845822805",
+        "checked_at": "2026-12-30T23:49:54.203199+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-30T21:41:03.287805+00:00",
-  "last_successful_public_check": "2026-12-30T21:41:05.735908+00:00",
-  "public_run": "52771422402"
+  "last_check": "2026-12-30T23:49:51.200307+00:00",
+  "last_successful_public_check": "2026-12-30T23:49:54.203199+00:00",
+  "public_run": "52845822805"
 }
