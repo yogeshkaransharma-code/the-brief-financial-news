@@ -1,37 +1,11 @@
 {
   "api_budget": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "timezone": "America/Los_Angeles",
-    "requests": 4,
+    "requests": 2,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-16T13:23:57.191602+00:00",
-      "result": "response_received",
-      "prompt_characters": 16360,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3325,
-        "candidatesTokenCount": 748,
-        "totalTokenCount": 4073,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3325
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
-    {
-      "at": "2026-12-16T13:24:12.205944+00:00",
-      "result": "failed",
-      "prompt_characters": 14909,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
     {
       "at": "2026-12-16T13:43:56.726990+00:00",
       "result": "response_received",
@@ -1529,6 +1503,44 @@
           {
             "modality": "TEXT",
             "tokenCount": 2879
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-31T14:46:39.157062+00:00",
+      "result": "response_received",
+      "prompt_characters": 22736,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 4877,
+        "candidatesTokenCount": 813,
+        "totalTokenCount": 5690,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4877
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-31T14:46:54.174009+00:00",
+      "result": "response_received",
+      "prompt_characters": 9738,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 1871,
+        "candidatesTokenCount": 314,
+        "totalTokenCount": 2185,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1871
           }
         ],
         "serviceTier": "standard"
@@ -17527,6 +17539,36 @@
       "attempted_at": "2026-12-31T07:15:46.195513+00:00",
       "retry_after": "2027-01-01T08:15:46.195513+00:00",
       "headline": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal"
+    },
+    "https://www.reinsurancene.ws/natural-catastrophe-insured-losses-in-germany-doubled-in-2026-gdv/": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2027-01-01T15:46:20.753735+00:00",
+      "headline": "Natural catastrophe insured losses in Germany doubled in 2026: GDV"
+    },
+    "https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2027-01-01T15:46:20.753735+00:00",
+      "headline": "US casualty concerns drive global reinsurance market shift as alternative capital expands: Gallagher Re"
+    },
+    "https://www.reinsurancene.ws/property-cat-reinsurance-pricing-falls-up-to-20-as-market-dynamics-shift-howden/": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2027-01-01T15:46:20.753735+00:00",
+      "headline": "Property cat reinsurance pricing falls up to 20% as market dynamics shift: Howden"
+    },
+    "https://www.reinsurancene.ws/cyber-reinsurance-demand-increases-as-ai-risks-continue-to-evolve-aon/": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2027-01-01T15:46:20.753735+00:00",
+      "headline": "Cyber reinsurance demand increases as AI risks continue to evolve: Aon"
+    },
+    "https://www.moneymarketing.co.uk/a-crowded-and-fast-moving-agenda-regulatory-outlook-for-2027/": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2027-01-01T15:46:20.753735+00:00",
+      "headline": "‘A crowded and fast-moving agenda’: Regulatory outlook for 2027"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/31/897616.htm": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2027-01-01T15:46:20.753735+00:00",
+      "headline": "Italy’s Brunello Cucinelli Says Data Stolen in Cyberattack, Receives Payment Demand"
     }
   },
   "sources": {
@@ -18334,12 +18376,12 @@
       "alternative_search_after": "2026-12-31T01:41:40.223346+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T13:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "alternative_source",
-      "failures": 5,
+      "failures": 6,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026": {
@@ -18530,67 +18572,138 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/protective-names-meyers-as-chief-legal-officer-levy-as-chief-digital-ai-officer/": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T11:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/international/2026/12/31/897567.htm": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T11:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T13:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-31T11:15:46.195513+00:00"
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.insurancejournal.com/news/east/2026/12/31/897589.htm": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T11:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/31/897528.htm": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T11:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/international/2026/12/31/897514.htm": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T11:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/31/897357.htm": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T11:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/31/897594.htm": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T11:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/31/897556.htm": {
-      "attempted_at": "2026-12-31T07:15:46.195513+00:00",
-      "retry_after": "2026-12-31T11:15:46.195513+00:00",
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-31T18:46:20.753735+00:00"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/31/897616.htm": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-31T18:46:20.753735+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2026-12-31T18:46:20.753735+00:00"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/31/897612.htm": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/31/897608.htm": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/natural-catastrophe-insured-losses-in-germany-doubled-in-2026-gdv/": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.reinsurancene.ws/cyber-reinsurance-demand-increases-as-ai-risks-continue-to-evolve-aon/": {
+      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
+      "retry_after": "2026-12-31T18:46:20.753735+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18601,5 +18714,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-30T19:40:43.422462+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-30T21:41:57.030007+00:00"
+  "last_generated_at": "2026-12-31T14:46:57.282315+00:00"
 }

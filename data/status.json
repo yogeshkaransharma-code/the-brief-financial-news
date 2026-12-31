@@ -1,72 +1,126 @@
 {
-  "checked_at": "2026-12-31T07:15:59.937356+00:00",
+  "checked_at": "2026-12-31T14:46:57.935430+00:00",
   "uk_date": "2026-12-31",
-  "outcome": "NO_QUALIFYING_NEWS",
-  "editorial_outcome": "NO_QUALIFYING_NEWS",
-  "technical_status": "ASSESSED",
+  "outcome": "PUBLISHED",
+  "editorial_outcome": "PUBLISHED",
+  "technical_status": "SAVED",
   "pipeline_condition": "OK",
-  "last_generated_at": "2026-12-30T21:41:57.030007+00:00",
+  "last_generated_at": "2026-12-31T14:46:57.282315+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
     "result": "NOT_RUN"
   },
-  "published_this_run": 0,
-  "genuine_same_day_articles": 0,
+  "published_this_run": 4,
+  "genuine_same_day_articles": 4,
   "editorial_selection": {
-    "result": "NO_VERIFIED_CANDIDATES",
+    "result": "SELECTED",
     "requests": 0,
-    "selected": [],
-    "skipped": []
+    "method": "deterministic-source-supported",
+    "selected": [
+      {
+        "url": "https://www.fca.org.uk/news/warnings/jb-managementnet-jb-managementcc-clone-fca-authorised-firm",
+        "category": "Banking",
+        "reason": "Relevant current development supported by a complete accessible source"
+      },
+      {
+        "url": "https://www.insurancejournal.com/news/national/2026/12/31/897624.htm",
+        "category": "Insurance",
+        "reason": "Relevant current development supported by a complete accessible source"
+      },
+      {
+        "url": "https://www.reinsurancene.ws/property-cat-reinsurance-pricing-falls-up-to-20-as-market-dynamics-shift-howden/",
+        "category": "Insurance",
+        "reason": "Relevant current development supported by a complete accessible source"
+      },
+      {
+        "url": "https://www.reinsurancene.ws/aegist-specialty-establishes-presence-in-difc/",
+        "category": "Insurance",
+        "reason": "Relevant current development supported by a complete accessible source"
+      }
+    ],
+    "skipped": [],
+    "deferred": []
   },
-  "published_total": 1530,
-  "last_article_at": "2026-12-30T21:41:57.501736+00:00",
-  "fresh_source_candidates": 9,
-  "verified_original_candidates": 0,
+  "published_total": 1534,
+  "last_article_at": "2026-12-31T14:46:57.718220+00:00",
+  "fresh_source_candidates": 23,
+  "verified_original_candidates": 4,
   "candidates_by_sector": {
-    "Banking": 4,
-    "Insurance": 5
+    "Banking": 12,
+    "Insurance": 11
   },
-  "verified_by_sector": {},
-  "articles_commissioned": 0,
-  "articles_held": 2,
+  "verified_by_sector": {
+    "Banking": 1,
+    "Insurance": 3
+  },
+  "articles_commissioned": 4,
+  "articles_held": 5,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-  "articles_ready_to_publish": 0,
+  "articles_ready_to_publish": 4,
   "primary_indexes_checked": 31,
   "primary_index_failures": 6,
-  "feeds_working": 41,
-  "feed_failures": 0,
+  "feeds_working": 40,
+  "feed_failures": 1,
   "ai_budget": {
-    "quota_date": "2026-12-30",
+    "quota_date": "2026-12-31",
     "quota_timezone": "America/Los_Angeles",
-    "requests_this_run": 0,
-    "requests_today_including_this_run": 4,
+    "requests_this_run": 2,
+    "requests_today_including_this_run": 2,
     "run_limit": 7,
     "daily_limit": null,
     "remaining_today": null,
     "daily_limit_source": "provider",
-    "remaining_this_run": 7
+    "remaining_this_run": 5
   },
   "quota_pause_until": null,
   "pipeline_metrics": {
-    "discovered_unique": 487,
-    "outside_uk_date": 285,
-    "already_published_or_retired": 80,
+    "discovered_unique": 494,
+    "outside_uk_date": 277,
+    "already_published_or_retired": 81,
     "irrelevant": 5,
     "unsupported_route": 108,
-    "fresh_relevant_candidates": 9,
-    "sources_successfully_retrieved": 8,
-    "source_checkpoints_reused": 0,
-    "outside_uk_market": 8,
-    "source_failures": 1,
-    "verified_original_candidates": 0
+    "fresh_relevant_candidates": 23,
+    "source_failures": 4,
+    "sources_successfully_retrieved": 11,
+    "source_checkpoints_reused": 8,
+    "outside_uk_market": 14,
+    "outside_sector_content": 1,
+    "verified_original_candidates": 4,
+    "articles_ready_to_publish": 4,
+    "articles_drafted": 4
   },
   "source_fallbacks": [
     {
-      "source": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week",
       "result": "Public alternative search completed",
-      "candidates": 1
+      "candidates": 0
+    },
+    {
+      "source": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week",
+      "alternatives_found": 0,
+      "result": "No matching alternative in checked sources"
+    },
+    {
+      "source": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft",
+      "result": "Public alternative search completed",
+      "candidates": 0
+    },
+    {
+      "source": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft",
+      "alternatives_found": 0,
+      "result": "No matching alternative in checked sources"
+    },
+    {
+      "source": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+      "result": "Public alternative search completed",
+      "candidates": 0
+    },
+    {
+      "source": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+      "alternatives_found": 0,
+      "result": "No matching alternative in checked sources"
     },
     {
       "source": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
@@ -75,6 +129,14 @@
     }
   ],
   "candidate_outcomes": [
+    {
+      "title": "Innovation must not come at the expense of member security, says TPR",
+      "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/innovation-must-not-come-at-the-expense-of-member-security",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
+    },
     {
       "title": "Skills gaps putting pressure on UK’s manufacturing and industrial workforce",
       "source": "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/skills-gaps-putting-pressure-on-uks-manufacturing-and-industrial-workforce/",
@@ -108,14 +170,6 @@
       "source_date": "2026-12-14"
     },
     {
-      "title": "Keep your online banking safe – do not share login details with third-party agents",
-      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
-    {
       "title": "Read more about the 'Financial Ombudsman Service appoints Executive Director of Casework Operations and Deputy Chief Ombudsman' news item",
       "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman",
       "result": "excluded",
@@ -126,14 +180,6 @@
     {
       "title": "Read more about the 'Don’t let a Christmas getaway turn into a financial headache, warns Financial Ombudsman Service' news item",
       "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/dont-let-christmas-getaway-turn-financial-headache-warns-financial-ombudsman-service",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
-    },
-    {
-      "title": "Innovation must not come at the expense of member security, says TPR",
-      "source": "https://www.thepensionsregulator.gov.uk/media-hub/press-releases/2026-press-releases/innovation-must-not-come-at-the-expense-of-member-security",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
@@ -219,13 +265,6 @@
       "source_date": "2026-12-15"
     },
     {
-      "title": "wearecarmoola.com (clone of FCA authorised firms)",
-      "source": "https://www.fca.org.uk/news/warnings/wearecarmoolacom-clone-fca-authorised-firms",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
       "title": "Prudential Regulation // Policy statement 16 December 2026 LIAF03/26 – Low Impact Amendments Finalisation... LIAF03/26 – Low Impact Amendments Finalisation December 2026",
       "source": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
       "result": "excluded",
@@ -289,6 +328,30 @@
       "source_date": "2026-12-11"
     },
     {
+      "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-18"
+    },
+    {
+      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-14"
+    },
+    {
+      "title": "SME lending almost a quarter higher than last year",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/sme-lending-almost-quarter-higher-last-year",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-10"
+    },
+    {
       "title": "Nearly three quarters of UK businesses expect higher profits in 2027",
       "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/businesses-expect-higher-profits-2027.html",
       "result": "excluded",
@@ -329,30 +392,6 @@
       "source_date": "2026-12-15"
     },
     {
-      "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-18"
-    },
-    {
-      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-14"
-    },
-    {
-      "title": "SME lending almost a quarter higher than last year",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/sme-lending-almost-quarter-higher-last-year",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-10"
-    },
-    {
       "title": "LMA and IUA announce 2027 committee election results",
       "source": "https://lmalloyds.com/lma-and-iua-announce-2027-committee-election-results/",
       "result": "excluded",
@@ -367,6 +406,14 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-14"
+    },
+    {
+      "title": "Keep your online banking safe – do not share login details with third-party agents",
+      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
     },
     {
       "title": "Lloyds housing market review and outlook",
@@ -390,6 +437,52 @@
       "reason": "Outside Insurance/Banking or promotional/lifestyle material"
     },
     {
+      "title": "Elitium: 2027 Prediction – Specialist Expertise will Shape Broker Choice in 2027",
+      "source": "https://mgaa.co.uk/elitium-2027-prediction-specialist-expertise-will-shape-broker-choice-in-2027/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
+      "title": "Great American UK Hires Ashleigh Gwilliam to Drive MGA Capacity Partnerships",
+      "source": "https://mgaa.co.uk/great-american-uk-hires-ashleigh-gwilliam-to-drive-mga-capacity-partnerships/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
+      "title": "Lumara Insurance: Autonomy, creativity and consolidation: where the MGA market is moving in 2027",
+      "source": "https://mgaa.co.uk/lumara-insurance-autonomy-creativity-and-consolidation-where-the-mga-market-is-moving-in-2027/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-17"
+    },
+    {
+      "title": "Independent Review of the Building Safety Regulatory Regime: Call for Evidence",
+      "source": "https://mgaa.co.uk/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
+    },
+    {
+      "title": "Ventis: Price rises, underpriced risks and the homogenising impact of AI will all impact the property market in 2027, predicts Ventis CEO",
+      "source": "https://mgaa.co.uk/ventis-price-rises-underpriced-risks-and-the-homogenising-impact-of-ai-will-all-impact-the-property-market-in-2027-predicts-ventis-ceo/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
+    },
+    {
+      "title": "Majesco: Modernize Underwriting and Eliminate the Bottlenecks",
+      "source": "https://mgaa.co.uk/majesco-modernize-underwriting-and-eliminate-the-bottlenecks/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-15"
+    },
+    {
       "title": "Zurich appoints Katya MacLean as CEO of UK Life",
       "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
       "result": "excluded",
@@ -402,6 +495,42 @@
       "result": "rejected",
       "stage": "eligibility",
       "reason": "Outside Insurance/Banking or promotional/lifestyle material"
+    },
+    {
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "source": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "No reviewed article route in source registry"
+    },
+    {
+      "title": "Reporting Class 1A National Insurance contributions",
+      "source": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/reporting-class-1a-national-insurance-contributions",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "No reviewed article route in source registry"
+    },
+    {
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "source": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "No reviewed article route in source registry"
+    },
+    {
+      "title": "‘A crowded and fast-moving agenda’: Regulatory outlook for 2027",
+      "source": "https://www.moneymarketing.co.uk/a-crowded-and-fast-moving-agenda-regulatory-outlook-for-2027/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "No reviewed article route in source registry"
+    },
+    {
+      "title": "Oil Surge Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-30"
     },
     {
       "title": "Financial Services Roundup: Market Talk",
@@ -798,13 +927,6 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-29"
-    },
-    {
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "source": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
     },
     {
       "title": "Inszone Acquires Quote Texas Insurance",
@@ -3457,131 +3579,6 @@
       "source_date": "2026-12-22"
     },
     {
-      "title": "People Moves: Acrisure Re Appoints Darling Deputy Chair of North America",
-      "source": "https://www.insurancejournal.com/news/national/2026/12/22/896705.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-22"
-    },
-    {
-      "title": "India Banking Cash Crunch Deepens as Government Spending Slows",
-      "source": "https://www.bloomberg.com/news/newsletters/2026-12-22/india-banking-cash-crunch-deepens-as-government-spending-slows",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
-      "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
-      "source": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-22"
-    },
-    {
-      "title": "India looks to increase foreign ownership in public sector banks",
-      "source": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
-      "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-      "source": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-22"
-    },
-    {
-      "title": "Sponsor's message: Webinar – Turning Intelligence into Action: AI-driven Fraud Prevention in the Age of Agentic Commerce",
-      "source": "https://www.finextra.com/banners/banner.aspx?opt=ad&baid=8303",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
-    },
-    {
-      "title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
-      "source": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Mashreq and Aquanow partner to bring cryptocurrency trading to Mashreq Mobile",
-      "source": "https://www.finextra.com/pressarticle/112009/mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Florida’s Olympus Says Systems Restored After Cyberattack Disrupted Operations",
-      "source": "https://www.insurancejournal.com/news/southeast/2026/12/21/896697.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Insurer balance sheets at risk of investment exposure amid Nvidia scrutiny: AM Best",
-      "source": "https://www.reinsurancene.ws/insurer-balance-sheets-at-risk-of-investment-exposure-amid-nvidia-scrutiny-am-best/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Meat-Casing Manufacturer to Pay $382K Over Discrimination Lawsuit",
-      "source": "https://www.insurancejournal.com/news/midwest/2026/12/21/896689.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
-      "source": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Customer Data in 2 State Health Exchanges Was Exposed in Cyberattack",
-      "source": "https://www.insurancejournal.com/news/midwest/2026/12/21/896684.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Mangione Gets More Than 35 Years in Prison for Killing UnitedHealthcare CEO Thompson",
-      "source": "https://www.insurancejournal.com/news/east/2026/12/21/896675.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Texas Farmers and Ranchers Celebrate Passage of Farm Bill",
-      "source": "https://www.insurancejournal.com/news/southcentral/2026/12/21/896678.htm",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
       "title": "Business Moves: Gallagher Acquires UK Broker Robins Row; Australia’s AUB Agrees to Sell UK Entertainment Unit, Tysers Live",
       "source": "https://www.insurancejournal.com/news/international/2026/12/21/896667.htm",
       "result": "excluded",
@@ -3707,8 +3704,90 @@
       "reason": "Already published or retired"
     },
     {
+      "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00"
+    },
+    {
+      "title": "Italy’s Brunello Cucinelli Says Data Stolen in Cyberattack, Receives Payment Demand",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/31/897616.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "UK cyberattacks hit record high in 2026 – FT",
+      "source": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00"
+    },
+    {
       "title": "Protective names Meyers as Chief Legal Officer, Levy as Chief Digital & AI Officer",
       "source": "https://www.reinsurancene.ws/protective-names-meyers-as-chief-legal-officer-levy-as-chief-digital-ai-officer/",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "jb-management.net / jb-management.cc (Clone of FCA authorised firm)",
+      "source": "https://www.fca.org.uk/news/warnings/jb-managementnet-jb-managementcc-clone-fca-authorised-firm",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial authority publication",
+      "source_sha256": "b8d756e56fa64d131bae9adeaa67130fe9f122db81119f2853fe347059c5be61",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "Nissan Weighs Share Sale to Raise Funds as Lenders Balk",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00"
+    },
+    {
+      "title": "Australia’s Woolworths Loses $647M in Sales to Cyberattacks, Recovery Underway",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/31/897612.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "KNG International Advisors",
+      "source": "https://www.fca.org.uk/news/warnings/kng-international-advisors",
+      "result": "rejected",
+      "stage": "sector",
+      "reason": "No substantive insurance, banking or related financial-services story"
+    },
+    {
+      "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00"
+    },
+    {
+      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+      "result": "held back",
+      "stage": "alternative_source",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2026-12-31T20:46:20.753735+00:00"
+    },
+    {
+      "title": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps",
+      "source": "https://www.insurancejournal.com/news/international/2026/12/31/897608.htm",
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
@@ -3721,26 +3800,31 @@
       "reason": "No UK insurance or banking connection in the complete source"
     },
     {
-      "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
-      "result": "held back",
-      "stage": "source",
-      "reason": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "retry_after": "2026-12-31T13:15:46.195513+00:00"
-    },
-    {
-      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
-      "source": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
-      "result": "held back",
-      "stage": "alternative_source",
-      "reason": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "retry_after": "2026-12-31T13:15:46.195513+00:00"
-    },
-    {
       "title": "Maine Gov.-Elect Pingree to Nominate Former Majority Leader Herbig as Financial Regulator",
       "source": "https://www.insurancejournal.com/news/east/2026/12/31/897589.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Natural catastrophe insured losses in Germany doubled in 2026: GDV",
+      "source": "https://www.reinsurancene.ws/natural-catastrophe-insured-losses-in-germany-doubled-in-2026-gdv/",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Wars, Hacks and the AI Race Top 2027 Geopolitical Risk Watchlist",
+      "source": "https://www.insurancejournal.com/news/national/2026/12/31/897624.htm",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "e32a2ec56966ec553d120f8d128a049ffb437fb870976fa74e2ea65a96abd1fa",
+      "capture_method": "retrieved"
+    },
+    {
+      "title": "US casualty concerns drive global reinsurance market shift as alternative capital expands: Gallagher Re",
+      "source": "https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/",
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
@@ -3753,8 +3837,24 @@
       "reason": "No UK insurance or banking connection in the complete source"
     },
     {
+      "title": "Property cat reinsurance pricing falls up to 20% as market dynamics shift: Howden",
+      "source": "https://www.reinsurancene.ws/property-cat-reinsurance-pricing-falls-up-to-20-as-market-dynamics-shift-howden/",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "508c40794233529119f83c2e23e7fef56d5b0ad9f3eea0de8ba3e9af5c5b4885",
+      "capture_method": "retrieved"
+    },
+    {
       "title": "Anglo American Sets Up $100 Million Fund for Chile Mine Spill Victims",
       "source": "https://www.insurancejournal.com/news/international/2026/12/31/897514.htm",
+      "result": "rejected",
+      "stage": "uk_market",
+      "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Cyber reinsurance demand increases as AI risks continue to evolve: Aon",
+      "source": "https://www.reinsurancene.ws/cyber-reinsurance-demand-increases-as-ai-risks-continue-to-evolve-aon/",
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
@@ -3765,6 +3865,15 @@
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "Aegist Specialty establishes presence in DIFC",
+      "source": "https://www.reinsurancene.ws/aegist-specialty-establishes-presence-in-difc/",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "cd8785fe306e4326d31aee8e137ad484af7bff416c19b9b93f8277124fe085ed",
+      "capture_method": "retrieved"
     },
     {
       "title": "Judge Rejects Google, Meta, TikTok Bid to Block California Youth Social Media Law",
@@ -3779,82 +3888,57 @@
       "result": "rejected",
       "stage": "uk_market",
       "reason": "No UK insurance or banking connection in the complete source"
+    },
+    {
+      "title": "jb-management.net / jb-management.cc (Clone of FCA authorised firm)",
+      "source": "https://www.fca.org.uk/news/warnings/jb-managementnet-jb-managementcc-clone-fca-authorised-firm",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "Wars, Hacks and the AI Race Top 2027 Geopolitical Risk Watchlist",
+      "source": "https://www.insurancejournal.com/news/national/2026/12/31/897624.htm",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "Property cat reinsurance pricing falls up to 20% as market dynamics shift: Howden",
+      "source": "https://www.reinsurancene.ws/property-cat-reinsurance-pricing-falls-up-to-20-as-market-dynamics-shift-howden/",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
+    },
+    {
+      "title": "Aegist Specialty establishes presence in DIFC",
+      "source": "https://www.reinsurancene.ws/aegist-specialty-establishes-presence-in-difc/",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
     }
   ],
   "discovery_errors": [
-    "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "UK Parliament: HTTPError HTTP Error 403: Forbidden",
+    "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "Association of British Insurers: HTTPError HTTP Error 403: Forbidden",
     "Chubb UK: HTTPError HTTP Error 403: Forbidden",
     "Revolut UK: HTTPError HTTP Error 403: Forbidden",
-    "QBE Europe: HTTPError HTTP Error 403: Forbidden"
+    "QBE Europe: HTTPError HTTP Error 403: Forbidden",
+    {
+      "source": "Insurance Age",
+      "url": "https://www.insuranceage.co.uk/feeds/rss/category/broker",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    }
   ],
   "publication_holds": [],
-  "run_id": "52921969123",
-  "event": "schedule",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52921969123",
+  "run_id": "52984385058",
+  "event": "workflow_dispatch",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52984385058",
   "publisher_links": 0,
-  "discovery_headlines": 8,
-  "publisher_desk_checked_at": "2026-12-31T07:15:43.771976+00:00",
+  "discovery_headlines": 20,
+  "publisher_desk_checked_at": "2026-12-31T14:46:17.543573+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "52087402627",
-      "event": "schedule",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52087402627",
-      "editorial_outcome": "BLOCKED",
-      "published_this_run": 0,
-      "publisher_links": 0,
-      "discovery_headlines": 1,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 1,
-      "verified_by_sector": {},
-      "ai_budget": {
-        "quota_date": "2026-12-27",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 0,
-        "requests_today_including_this_run": 0,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 7
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 493,
-        "outside_uk_date": 281,
-        "already_published_or_retired": 81,
-        "irrelevant": 6,
-        "unsupported_route": 124,
-        "fresh_relevant_candidates": 1,
-        "source_failures": 1,
-        "verified_original_candidates": 0
-      },
-      "source_fallbacks": [
-        {
-          "source": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        }
-      ],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 0,
-      "technical_status": "ASSESSED",
-      "pipeline_condition": "EDITORIAL_HOLD",
-      "commissioned_stories": [],
-      "checked_at": "2026-12-27T09:22:34.952520+00:00",
-      "saved_article_ids": [],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 486,
-        "eligibility:rejected": 6,
-        "source:held back": 1
-      }
-    },
     {
       "run_id": "52117410603",
       "event": "workflow_dispatch",
@@ -5646,6 +5730,69 @@
       "candidate_outcome_counts": {
         "eligibility:excluded": 487,
         "eligibility:rejected": 5
+      }
+    },
+    {
+      "run_id": "52921969123",
+      "event": "schedule",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52921969123",
+      "editorial_outcome": "NO_QUALIFYING_NEWS",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 8,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 9,
+      "verified_by_sector": {},
+      "ai_budget": {
+        "quota_date": "2026-12-30",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 0,
+        "requests_today_including_this_run": 4,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 7
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 487,
+        "outside_uk_date": 285,
+        "already_published_or_retired": 80,
+        "irrelevant": 5,
+        "unsupported_route": 108,
+        "fresh_relevant_candidates": 9,
+        "sources_successfully_retrieved": 8,
+        "source_checkpoints_reused": 0,
+        "outside_uk_market": 8,
+        "source_failures": 1,
+        "verified_original_candidates": 0
+      },
+      "source_fallbacks": [
+        {
+          "source": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+          "result": "Public alternative search completed",
+          "candidates": 1
+        },
+        {
+          "source": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+          "alternatives_found": 1,
+          "result": "Alternative retrieval attempted"
+        }
+      ],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 0,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "OK",
+      "commissioned_stories": [],
+      "checked_at": "2026-12-31T07:15:59.937356+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 473,
+        "eligibility:rejected": 5,
+        "uk_market:rejected": 8,
+        "source:held back": 1,
+        "alternative_source:held back": 1
       }
     }
   ],
