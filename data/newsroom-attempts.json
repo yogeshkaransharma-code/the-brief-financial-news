@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2026-12-31",
     "timezone": "America/Los_Angeles",
-    "requests": 3,
+    "requests": 4,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-16T13:44:11.744549+00:00",
-      "result": "response_received",
-      "prompt_characters": 22451,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 4486,
-        "candidatesTokenCount": 1134,
-        "totalTokenCount": 5620,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 4486
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-16T13:44:26.762776+00:00",
       "result": "failed",
@@ -1541,6 +1522,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 3568
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2026-12-31T22:45:35.970027+00:00",
+      "result": "response_received",
+      "prompt_characters": 8169,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 1561,
+        "candidatesTokenCount": 188,
+        "totalTokenCount": 1749,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1561
           }
         ],
         "serviceTier": "standard"
@@ -17604,19 +17604,29 @@
       "attempted_at": "2026-12-31T17:22:00.163544+00:00",
       "retry_after": "2027-01-01T18:22:00.163544+00:00",
       "headline": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment"
+    },
+    "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T23:45:19.561193+00:00",
+      "headline": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank."
+    },
+    "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T23:45:19.561193+00:00",
+      "headline": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better."
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T23:45:19.561193+00:00",
+      "headline": "Are Hedge Funds a Growing Risk to the Financial System?"
+    },
+    "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T23:45:19.561193+00:00",
+      "headline": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
     }
   },
   "sources": {
-    "https://www.professionalpensions.com/news/4057232/live-blog-pensions-news-digest": {
-      "attempted_at": "2026-12-24T21:30:38.332991+00:00",
-      "retry_after": "2026-12-24T22:15:38.332991+00:00",
-      "last_result": "Original document is outside the bounded UK source-date window",
-      "classification": "DATE_UNVERIFIED",
-      "stage": "source",
-      "failures": 8,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-25T01:30:38.332991+00:00"
-    },
     "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a": {
       "attempted_at": "2026-12-29T17:53:53.031558+00:00",
       "retry_after": "2026-12-29T23:53:53.031558+00:00",
@@ -17625,72 +17635,6 @@
       "stage": "alternative_source",
       "failures": 3,
       "policy": "newsroom-recovery-2026-10-26-v1"
-    },
-    "https://www.reinsurancene.ws/voya-expands-business-owner-retirement-solutions-with-gallagher-partnership/": {
-      "attempted_at": "2026-12-24T22:10:01.427340+00:00",
-      "retry_after": "2026-12-25T02:10:01.427340+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/darag-finalises-acquisition-of-isle-of-man-based-rq-insurance-business/": {
-      "attempted_at": "2026-12-24T22:10:01.427340+00:00",
-      "retry_after": "2026-12-25T02:10:01.427340+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/assured-guaranty-highlights-reinsurance-expansion-in-2026-strategic-review/": {
-      "attempted_at": "2026-12-24T22:10:01.427340+00:00",
-      "retry_after": "2026-12-25T02:10:01.427340+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insuranceage.co.uk/insight/7959271/end-of-year-review-2026-covernets-jim-campbell": {
-      "attempted_at": "2026-12-24T22:10:01.427340+00:00",
-      "retry_after": "2026-12-25T02:10:01.427340+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm": {
-      "attempted_at": "2026-12-24T21:30:38.332991+00:00",
-      "retry_after": "2026-12-25T03:30:38.332991+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 2,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-25T01:30:38.332991+00:00"
-    },
-    "https://www.reinsurancene.ws/wtw-warns-tougher-airline-insurance-renewals-will-persist-into-2027/": {
-      "attempted_at": "2026-12-24T22:10:01.427340+00:00",
-      "retry_after": "2026-12-25T02:10:01.427340+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/goosehead-insurance-reports-17-revenue-growth-in-q326-as-written-premiums-rise-11/": {
-      "attempted_at": "2026-12-24T22:10:01.427340+00:00",
-      "retry_after": "2026-12-25T02:10:01.427340+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo": {
-      "attempted_at": "2026-12-24T22:10:01.427340+00:00",
-      "retry_after": "2026-12-25T02:10:01.427340+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.reinsurancene.ws/apcia-introduces-new-centre-to-improve-cybersecurity-and-operational-resilience/": {
-      "attempted_at": "2026-12-24T22:10:01.427340+00:00",
-      "retry_after": "2026-12-25T02:10:01.427340+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
     },
     "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027": {
       "attempted_at": "2026-12-25T21:55:13.516382+00:00",
@@ -18354,12 +18298,12 @@
       "alternative_search_after": "2026-12-31T01:41:40.223346+00:00"
     },
     "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal": {
-      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
-      "retry_after": "2026-12-31T20:46:20.753735+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "alternative_source",
-      "failures": 6,
+      "failures": 7,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
     "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026": {
@@ -18550,146 +18494,144 @@
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/protective-names-meyers-as-chief-legal-officer-levy-as-chief-digital-ai-officer/": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/international/2026/12/31/897567.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal": {
-      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
-      "retry_after": "2026-12-31T20:46:20.753735+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 3,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancejournal.com/news/east/2026/12/31/897589.htm": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/31/897528.htm": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/31/897514.htm": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/31/897357.htm": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/west/2026/12/31/897594.htm": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.insurancejournal.com/news/national/2026/12/31/897556.htm": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2027-01-01T02:45:19.561193+00:00"
+    },
+    "https://www.insurancejournal.com/news/international/2026/12/31/897616.htm": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 2,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2027-01-01T02:45:19.561193+00:00"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
       "last_result": "HTTP Error 403: Forbidden",
       "classification": "ACCESS_RESTRICTED",
       "stage": "source",
       "failures": 2,
       "policy": "newsroom-recovery-2026-10-26-v1"
     },
-    "https://www.insurancejournal.com/news/east/2026/12/31/897589.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/31/897528.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/international/2026/12/31/897514.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/west/2026/12/31/897357.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/west/2026/12/31/897594.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.insurancejournal.com/news/national/2026/12/31/897556.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week": {
-      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
-      "retry_after": "2026-12-31T20:46:20.753735+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-31T18:46:20.753735+00:00"
-    },
-    "https://www.insurancejournal.com/news/international/2026/12/31/897616.htm": {
-      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
-      "retry_after": "2026-12-31T18:46:20.753735+00:00",
-      "stage": "scope",
-      "classification": "OUTSIDE_UK_SCOPE",
-      "last_result": "No UK financial connection in complete source",
-      "alternative_search_after": "2026-12-31T21:22:00.163544+00:00"
-    },
-    "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft": {
-      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
-      "retry_after": "2026-12-31T20:46:20.753735+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-31T18:46:20.753735+00:00"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk": {
-      "attempted_at": "2026-12-31T14:46:20.753735+00:00",
-      "retry_after": "2026-12-31T20:46:20.753735+00:00",
-      "last_result": "HTTP Error 403: Forbidden",
-      "classification": "ACCESS_RESTRICTED",
-      "stage": "source",
-      "failures": 1,
-      "policy": "newsroom-recovery-2026-10-26-v1",
-      "alternative_search_after": "2026-12-31T18:46:20.753735+00:00"
-    },
     "https://www.insurancejournal.com/news/international/2026/12/31/897612.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/international/2026/12/31/897608.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/natural-catastrophe-insured-losses-in-germany-doubled-in-2026-gdv/": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/cyber-reinsurance-demand-increases-as-ai-risks-continue-to-evolve-aon/": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/31/897669.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18705,99 +18647,152 @@
       "alternative_search_after": "2026-12-31T21:22:00.163544+00:00"
     },
     "https://www.insurancejournal.com/news/southcentral/2026/12/31/897676.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/facultative-renewal-outcomes-diverge-across-us-and-international-markets-marsh-re/": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southcentral/2026/12/31/897670.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/raa-commends-signing-of-trip-and-exim-reauthorisations-into-law/": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/31/897661.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.reinsurancene.ws/am-best-places-lion-res-credit-ratings-under-review-with-developing-implications/": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/31/897656.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/31/897638.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/31/897647.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/west/2026/12/31/897642.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/southeast/2026/12/31/897633.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/31/897568.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/east/2026/12/31/897631.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
     },
     "https://www.insurancejournal.com/news/national/2026/12/31/897627.htm": {
-      "attempted_at": "2026-12-31T17:22:00.163544+00:00",
-      "retry_after": "2026-12-31T21:22:00.163544+00:00",
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
+      "stage": "scope",
+      "classification": "OUTSIDE_UK_SCOPE",
+      "last_result": "No UK financial connection in complete source"
+    },
+    "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1",
+      "alternative_search_after": "2027-01-01T02:45:19.561193+00:00"
+    },
+    "https://www.bbc.com/news/articles/cm3eejk80n51o": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2026-12-31T23:30:19.561193+00:00",
+      "last_result": "Original document is outside the bounded UK source-date window",
+      "classification": "DATE_UNVERIFIED",
+      "stage": "alternative_source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-30/cyber-scare-brings-record-christmas-cash-increase-in-canada": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
+      "last_result": "HTTP Error 403: Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "alternative_source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.wsj.com/economy/jobs/u-s-jobless-claims-rose-last-week-cde7cd39": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "alternative_source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.wsj.com/economy/jobs/jobless-claims-decreased-last-week-7f250804": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T04:45:19.561193+00:00",
+      "last_result": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "stage": "alternative_source",
+      "failures": 1,
+      "policy": "newsroom-recovery-2026-10-26-v1"
+    },
+    "https://www.insurancejournal.com/news/midwest/2026/12/31/897685.htm": {
+      "attempted_at": "2026-12-31T22:45:19.561193+00:00",
+      "retry_after": "2027-01-01T02:45:19.561193+00:00",
       "stage": "scope",
       "classification": "OUTSIDE_UK_SCOPE",
       "last_result": "No UK financial connection in complete source"
@@ -18808,5 +18803,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-30T19:40:43.422462+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-31T17:22:20.406880+00:00"
+  "last_generated_at": "2026-12-31T22:45:38.560658+00:00"
 }
