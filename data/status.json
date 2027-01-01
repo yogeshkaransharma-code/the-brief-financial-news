@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T09:38:54.706828+00:00",
+  "checked_at": "2027-01-01T11:27:50.222984+00:00",
   "uk_date": "2027-01-01",
   "outcome": "BLOCKED",
   "editorial_outcome": "BLOCKED",
@@ -20,14 +20,15 @@
   },
   "published_total": 1534,
   "last_article_at": "2026-12-31T14:46:57.718220+00:00",
-  "fresh_source_candidates": 1,
+  "fresh_source_candidates": 2,
   "verified_original_candidates": 0,
   "candidates_by_sector": {
-    "Insurance": 1
+    "Insurance": 1,
+    "Banking": 1
   },
   "verified_by_sector": {},
   "articles_commissioned": 0,
-  "articles_held": 1,
+  "articles_held": 2,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
@@ -51,14 +52,24 @@
   "pipeline_metrics": {
     "discovered_unique": 492,
     "outside_uk_date": 300,
-    "already_published_or_retired": 82,
+    "already_published_or_retired": 81,
     "irrelevant": 5,
     "unsupported_route": 104,
-    "fresh_relevant_candidates": 1,
-    "source_failures": 1,
+    "fresh_relevant_candidates": 2,
+    "source_failures": 2,
     "verified_original_candidates": 0
   },
   "source_fallbacks": [
+    {
+      "source": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2",
+      "result": "Public alternative search completed",
+      "candidates": 0
+    },
+    {
+      "source": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2",
+      "alternatives_found": 0,
+      "result": "No matching alternative in checked sources"
+    },
     {
       "source": "https://mgaa.co.uk/insurance-insider-ai-liability-exclusions-and-demand-could-spike-after-1-1-2027-ibotts-moore/",
       "result": "Public alternative search completed",
@@ -3684,13 +3695,6 @@
       "reason": "Already published or retired"
     },
     {
-      "title": "F1 Arcade reports guest data breach at unnamed software provider",
-      "source": "https://www.insurancebusinessmag.com/uk/news/cyber/f1-arcade-reports-guest-data-breach-at-unnamed-software-provider-601794.aspx",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Already published or retired"
-    },
-    {
       "title": "Business Moves: Gallagher Acquires UK Broker Robins Row; Australia’s AUB Agrees to Sell UK Entertainment Unit, Tysers Live",
       "source": "https://www.insurancejournal.com/news/international/2026/12/21/896667.htm",
       "result": "excluded",
@@ -3809,13 +3813,22 @@
       "reason": "Already published or retired"
     },
     {
+      "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+      "source": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2",
+      "result": "held back",
+      "stage": "source",
+      "reason": "HTTP Error 401: HTTP Forbidden",
+      "classification": "ACCESS_RESTRICTED",
+      "retry_after": "2027-01-01T17:27:36.636951+00:00"
+    },
+    {
       "title": "Insurance Insider – AI liability exclusions and demand could spike after 1.1 2027: ibott’s Moore",
       "source": "https://mgaa.co.uk/insurance-insider-ai-liability-exclusions-and-demand-could-spike-after-1-1-2027-ibotts-moore/",
       "result": "held back",
       "stage": "source",
       "reason": "Original document is outside the bounded UK source-date window",
       "classification": "DATE_UNVERIFIED",
-      "retry_after": "2027-01-01T10:23:42.207436+00:00"
+      "retry_after": "2027-01-01T12:12:36.636951+00:00"
     }
   ],
   "discovery_errors": [
@@ -3832,72 +3845,13 @@
     }
   ],
   "publication_holds": [],
-  "run_id": "53120436803",
-  "event": "schedule",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53120436803",
+  "run_id": "53131913489",
+  "event": "workflow_dispatch",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53131913489",
   "publisher_links": 0,
-  "discovery_headlines": 1,
-  "publisher_desk_checked_at": "2027-01-01T09:38:40.167960+00:00",
+  "discovery_headlines": 2,
+  "publisher_desk_checked_at": "2027-01-01T11:27:34.438262+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "52170386131",
-      "event": "schedule",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52170386131",
-      "editorial_outcome": "BLOCKED",
-      "published_this_run": 0,
-      "publisher_links": 0,
-      "discovery_headlines": 3,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 3,
-      "verified_by_sector": {},
-      "ai_budget": {
-        "quota_date": "2026-12-27",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 0,
-        "requests_today_including_this_run": 0,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 7
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 493,
-        "outside_uk_date": 279,
-        "already_published_or_retired": 80,
-        "irrelevant": 6,
-        "unsupported_route": 125,
-        "fresh_relevant_candidates": 3,
-        "source_failures": 1,
-        "verified_original_candidates": 0
-      },
-      "source_fallbacks": [
-        {
-          "source": "https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        }
-      ],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 0,
-      "technical_status": "ASSESSED",
-      "pipeline_condition": "EDITORIAL_HOLD",
-      "commissioned_stories": [],
-      "checked_at": "2026-12-27T20:58:09.424841+00:00",
-      "saved_article_ids": [],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 484,
-        "eligibility:rejected": 6,
-        "source:retry deferred": 2,
-        "source:held back": 1
-      }
-    },
     {
       "run_id": "52181574269",
       "event": "workflow_dispatch",
@@ -5849,6 +5803,64 @@
       "pipeline_condition": "EDITORIAL_HOLD",
       "commissioned_stories": [],
       "checked_at": "2027-01-01T03:18:54.681482+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 486,
+        "eligibility:rejected": 5,
+        "source:held back": 1
+      }
+    },
+    {
+      "run_id": "53120436803",
+      "event": "schedule",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53120436803",
+      "editorial_outcome": "BLOCKED",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 1,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 1,
+      "verified_by_sector": {},
+      "ai_budget": {
+        "quota_date": "2027-01-01",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 0,
+        "requests_today_including_this_run": 0,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 7
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 492,
+        "outside_uk_date": 300,
+        "already_published_or_retired": 82,
+        "irrelevant": 5,
+        "unsupported_route": 104,
+        "fresh_relevant_candidates": 1,
+        "source_failures": 1,
+        "verified_original_candidates": 0
+      },
+      "source_fallbacks": [
+        {
+          "source": "https://mgaa.co.uk/insurance-insider-ai-liability-exclusions-and-demand-could-spike-after-1-1-2027-ibotts-moore/",
+          "result": "Public alternative search completed",
+          "candidates": 0
+        },
+        {
+          "source": "https://mgaa.co.uk/insurance-insider-ai-liability-exclusions-and-demand-could-spike-after-1-1-2027-ibotts-moore/",
+          "alternatives_found": 0,
+          "result": "No matching alternative in checked sources"
+        }
+      ],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 0,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "EDITORIAL_HOLD",
+      "commissioned_stories": [],
+      "checked_at": "2027-01-01T09:38:54.706828+00:00",
       "saved_article_ids": [],
       "candidate_outcome_counts": {
         "eligibility:excluded": 486,
