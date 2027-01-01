@@ -1,30 +1,30 @@
 {
   "open": {
-    "schedule": {
-      "key": "schedule",
-      "started_at": "2026-12-31T23:46:24.063931+00:00",
+    "publication": {
+      "key": "7dff193dc75dba781e44e2e42d3fcbc7c9069d724ac6aef99c1cb993301c7b87",
+      "started_at": "2027-01-01T02:05:21.328047+00:00",
+      "checks": 1,
+      "attempts": [
+        {
+          "at": "2027-01-01T02:05:21.328047+00:00",
+          "workflow": "publish-site.yml",
+          "result": "reserved",
+          "reason": "UK edition date handover is overdue"
+        }
+      ],
+      "reason": "UK edition date handover is overdue",
+      "checked_at": "2027-01-01T02:05:21.328047+00:00"
+    },
+    "newsroom": {
+      "key": "workflow",
+      "started_at": "2027-01-01T02:05:21.328047+00:00",
       "checks": 1,
       "attempts": [],
-      "reason": "Last newsroom start was 62 minutes ago",
-      "checked_at": "2026-12-31T23:46:24.063931+00:00"
+      "reason": "Newsroom run 53073285588 ended with failure",
+      "checked_at": "2027-01-01T02:05:21.328047+00:00"
     }
   },
   "history": [
-    {
-      "key": "5540f57426a12f1ec51b8a600fa1550bdd19d6a3a29cf9f97b1b02c98a6b0748",
-      "started_at": "2026-12-18T20:28:57.712025+00:00",
-      "checks": 1,
-      "attempts": [],
-      "reason": "Saved and public edition checksums differ",
-      "checked_at": "2026-12-18T20:28:57.712025+00:00",
-      "component": "publication",
-      "resolved_at": "2026-12-18T22:13:59.388260+00:00",
-      "result": "verified_closed",
-      "evidence": {
-        "public_run": "50381926713",
-        "checked_at": "2026-12-18T22:14:01.030844+00:00"
-      }
-    },
     {
       "key": "schedule",
       "started_at": "2026-12-18T22:13:59.388260+00:00",
@@ -1958,9 +1958,24 @@
         "public_run": "52984578750",
         "checked_at": "2026-12-31T23:46:26.110161+00:00"
       }
+    },
+    {
+      "key": "schedule",
+      "started_at": "2026-12-31T23:46:24.063931+00:00",
+      "checks": 1,
+      "attempts": [],
+      "reason": "Last newsroom start was 62 minutes ago",
+      "checked_at": "2026-12-31T23:46:24.063931+00:00",
+      "component": "schedule",
+      "resolved_at": "2027-01-01T02:05:21.328047+00:00",
+      "result": "verified_closed",
+      "evidence": {
+        "public_run": "52984578750",
+        "checked_at": "2027-01-01T02:05:23.247205+00:00"
+      }
     }
   ],
-  "last_check": "2026-12-31T23:46:24.063931+00:00",
-  "last_successful_public_check": "2026-12-31T23:46:26.110161+00:00",
+  "last_check": "2027-01-01T02:05:21.328047+00:00",
+  "last_successful_public_check": "2027-01-01T02:05:23.247205+00:00",
   "public_run": "52984578750"
 }
