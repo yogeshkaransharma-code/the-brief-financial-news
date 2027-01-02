@@ -1,88 +1,71 @@
 {
-  "checked_at": "2027-01-02T14:25:51.453004+00:00",
+  "checked_at": "2027-01-02T19:35:35.541653+00:00",
   "uk_date": "2027-01-02",
-  "outcome": "PUBLISHED",
-  "editorial_outcome": "PUBLISHED",
-  "technical_status": "SAVED",
-  "pipeline_condition": "OK",
+  "outcome": "BLOCKED",
+  "editorial_outcome": "BLOCKED",
+  "technical_status": "ASSESSED",
+  "pipeline_condition": "EDITORIAL_HOLD",
   "last_generated_at": "2027-01-02T14:25:50.595064+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
     "result": "NOT_RUN"
   },
-  "published_this_run": 1,
+  "published_this_run": 0,
   "genuine_same_day_articles": 1,
   "editorial_selection": {
-    "result": "SELECTED",
+    "result": "NO_VERIFIED_CANDIDATES",
     "requests": 0,
-    "method": "deterministic-source-supported",
-    "selected": [
-      {
-        "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
-        "category": "Banking",
-        "reason": "Relevant current development supported by a complete accessible source"
-      }
-    ],
-    "skipped": [],
-    "deferred": []
+    "selected": [],
+    "skipped": []
   },
   "published_total": 1535,
   "last_article_at": "2027-01-02T14:25:51.202278+00:00",
-  "fresh_source_candidates": 3,
-  "verified_original_candidates": 2,
+  "fresh_source_candidates": 2,
+  "verified_original_candidates": 1,
   "candidates_by_sector": {
-    "Banking": 3
-  },
-  "verified_by_sector": {
     "Banking": 2
   },
-  "articles_commissioned": 1,
+  "verified_by_sector": {
+    "Banking": 1
+  },
+  "articles_commissioned": 0,
   "articles_held": 1,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-  "articles_ready_to_publish": 2,
+  "articles_ready_to_publish": 1,
   "primary_indexes_checked": 31,
   "primary_index_failures": 6,
-  "feeds_working": 41,
-  "feed_failures": 0,
+  "feeds_working": 40,
+  "feed_failures": 1,
   "ai_budget": {
     "quota_date": "2027-01-02",
     "quota_timezone": "America/Los_Angeles",
-    "requests_this_run": 1,
+    "requests_this_run": 0,
     "requests_today_including_this_run": 2,
     "run_limit": 7,
     "daily_limit": null,
     "remaining_today": null,
     "daily_limit_source": "provider",
-    "remaining_this_run": 6
+    "remaining_this_run": 7
   },
   "quota_pause_until": null,
   "pipeline_metrics": {
     "discovered_unique": 492,
     "outside_uk_date": 300,
-    "already_published_or_retired": 79,
+    "already_published_or_retired": 80,
     "irrelevant": 5,
     "unsupported_route": 105,
-    "fresh_relevant_candidates": 3,
-    "sources_successfully_retrieved": 1,
+    "fresh_relevant_candidates": 2,
+    "sources_successfully_retrieved": 0,
     "source_checkpoints_reused": 2,
     "outside_sector_content": 1,
-    "verified_original_candidates": 2,
-    "articles_ready_to_publish": 2,
-    "drafts_recovered": 1,
-    "articles_drafted": 1
+    "verified_original_candidates": 1,
+    "articles_ready_to_publish": 1,
+    "drafts_recovered": 1
   },
   "source_fallbacks": [],
   "candidate_outcomes": [
-    {
-      "title": "Keep your online banking safe – do not share login details with third-party agents",
-      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
     {
       "title": "Skills gaps putting pressure on UK’s manufacturing and industrial workforce",
       "source": "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/skills-gaps-putting-pressure-on-uks-manufacturing-and-industrial-workforce/",
@@ -116,12 +99,76 @@
       "source_date": "2026-12-14"
     },
     {
+      "title": "Keep your online banking safe – do not share login details with third-party agents",
+      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
+    },
+    {
       "title": "Read more about the 'Financial Ombudsman Service appoints Executive Director of Casework Operations and Deputy Chief Ombudsman' news item",
       "source": "https://www.financial-ombudsman.org.uk/who-we-are/data-insight/news/financial-ombudsman-service-appoints-executive-director-casework-operations-deputy-chief-ombudsman",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-17"
+    },
+    {
+      "title": "Nearly three quarters of UK businesses expect higher profits in 2027",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/businesses-expect-higher-profits-2027.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-30"
+    },
+    {
+      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "UK businesses end 2026 more confident than in January",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-23"
+    },
+    {
+      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-21"
+    },
+    {
+      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
+      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-15"
+    },
+    {
+      "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-18"
+    },
+    {
+      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
+      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-14"
     },
     {
       "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf 29/12/2026",
@@ -218,46 +265,6 @@
       "source_date": "2026-12-31"
     },
     {
-      "title": "Nearly three quarters of UK businesses expect higher profits in 2027",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/businesses-expect-higher-profits-2027.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-30"
-    },
-    {
-      "title": "Lloyds appoints Jamie Markham as Global Head of Banking",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-appoints-jamie-markham-global-head-of-banking.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "UK businesses end 2026 more confident than in January",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-23"
-    },
-    {
-      "title": "Lloyds Banking Group appoints Karl Reid as Managing Director of Lending & Working Capital",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-banking-group-appoints-karl-reid.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-21"
-    },
-    {
-      "title": "Lloyds Banking Group and Ordnance Survey test AI to match property addresses",
-      "source": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/ai-property-address-matching.html",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-15"
-    },
-    {
       "title": "Prudential Regulation // Policy statement 16 December 2026 LIAF03/26 – Low Impact Amendments Finalisation... LIAF03/26 – Low Impact Amendments Finalisation December 2026",
       "source": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
       "result": "excluded",
@@ -313,22 +320,6 @@
       "source_date": "2026-12-16"
     },
     {
-      "title": "Stay safe from fraud this Christmas: Take Five warns of fraud to watch out for following cyber-attacks on businesses",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/stay-safe-fraud-christmas-take-five-warns-fraud-watch-out-following",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-18"
-    },
-    {
-      "title": "Mortgage refinancing set to rise as house purchase lending falls in 2027",
-      "source": "https://www.ukfinance.org.uk/news-and-insight/press-release/mortgage-refinancing-set-rise-house-purchase-lending-falls-in-2027",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-14"
-    },
-    {
       "title": "LMA and IUA announce 2027 committee election results",
       "source": "https://lmalloyds.com/lma-and-iua-announce-2027-committee-election-results/",
       "result": "excluded",
@@ -364,6 +355,13 @@
       "result": "rejected",
       "stage": "eligibility",
       "reason": "Outside Insurance/Banking or promotional/lifestyle material"
+    },
+    {
+      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
+      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
     },
     {
       "title": "14th December 2026 Starling launches industry-first AI service to help customers struggling with the cost of living, in collaboration with PayPlan",
@@ -427,8 +425,15 @@
       "source_date": "2027-01-01"
     },
     {
-      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
-      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
+      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+      "source": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "No reviewed article route in source registry"
+    },
+    {
+      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+      "source": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
       "result": "excluded",
       "stage": "eligibility",
       "reason": "Already published or retired"
@@ -646,13 +651,6 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-31"
-    },
-    {
-      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
-      "source": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "No reviewed article route in source registry"
     },
     {
       "title": "‘The most important job you’ve never heard of’: the political outsider taking on California’s powerful insurance industry",
@@ -3799,15 +3797,6 @@
       "reason": "Already published or retired"
     },
     {
-      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
-      "source": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
-      "result": "source verified",
-      "stage": "source",
-      "reason": "Complete dated source, with UK financial subject established in the full source",
-      "source_sha256": "015b78746905c96eb3ef113dfb216e0df4a9fd7dce20817e26960cf1d88ac71d",
-      "capture_method": "retrieved"
-    },
-    {
       "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
       "source": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
       "result": "source verified",
@@ -3829,22 +3818,20 @@
       "result": "ready to publish",
       "stage": "writing",
       "reason": "Source-based article complete; no independent AI review requested"
-    },
-    {
-      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
-      "source": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
-      "result": "ready to publish",
-      "stage": "writing",
-      "reason": "Source-based article complete; no independent AI review requested"
     }
   ],
   "discovery_errors": [
-    "UK Parliament: HTTPError HTTP Error 403: Forbidden",
     "Allianz UK: HTTPError HTTP Error 403: Forbidden",
+    "UK Parliament: HTTPError HTTP Error 403: Forbidden",
     "Association of British Insurers: HTTPError HTTP Error 403: Forbidden",
     "Chubb UK: HTTPError HTTP Error 403: Forbidden",
     "Revolut UK: HTTPError HTTP Error 403: Forbidden",
-    "QBE Europe: HTTPError HTTP Error 403: Forbidden"
+    "QBE Europe: HTTPError HTTP Error 403: Forbidden",
+    {
+      "source": "Insurance Age",
+      "url": "https://www.insuranceage.co.uk/feeds/rss/category/broker",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    }
   ],
   "publication_holds": [
     {
@@ -3854,150 +3841,13 @@
       ]
     }
   ],
-  "run_id": "53310244692",
+  "run_id": "53347342142",
   "event": "workflow_dispatch",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53310244692",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53347342142",
   "publisher_links": 0,
   "discovery_headlines": 3,
-  "publisher_desk_checked_at": "2027-01-02T14:25:33.300154+00:00",
+  "publisher_desk_checked_at": "2027-01-02T19:35:23.395580+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "52516966466",
-      "event": "workflow_dispatch",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52516966466",
-      "editorial_outcome": "PUBLISHED",
-      "published_this_run": 3,
-      "publisher_links": 0,
-      "discovery_headlines": 17,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 18,
-      "verified_by_sector": {
-        "Banking": 2,
-        "Insurance": 4
-      },
-      "ai_budget": {
-        "quota_date": "2026-12-29",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 2,
-        "requests_today_including_this_run": 3,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 5
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 498,
-        "outside_uk_date": 274,
-        "already_published_or_retired": 77,
-        "irrelevant": 6,
-        "unsupported_route": 123,
-        "fresh_relevant_candidates": 18,
-        "source_failures": 3,
-        "sources_successfully_retrieved": 3,
-        "source_checkpoints_reused": 10,
-        "outside_uk_market": 7,
-        "verified_original_candidates": 6,
-        "articles_ready_to_publish": 3,
-        "articles_drafted": 3
-      },
-      "source_fallbacks": [
-        {
-          "source": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        },
-        {
-          "source": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        }
-      ],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 3,
-      "technical_status": "LIVE_VERIFIED",
-      "pipeline_condition": "MODEL_UNAVAILABLE",
-      "commissioned_stories": [
-        {
-          "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
-          "category": "Banking",
-          "reason": "Relevant current development supported by a complete accessible source"
-        },
-        {
-          "url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
-          "category": "Banking",
-          "reason": "Relevant current development supported by a complete accessible source"
-        },
-        {
-          "url": "https://www.reinsurancene.ws/gallagher-expands-london-market-property-expertise-with-new-hires/",
-          "category": "Insurance",
-          "reason": "Relevant current development supported by a complete accessible source"
-        },
-        {
-          "url": "https://www.insuranceage.co.uk/insight/7959270/end-of-year-review-2026-ssps-martyn-mathews",
-          "category": "Insurance",
-          "reason": "Relevant current development supported by a complete accessible source"
-        },
-        {
-          "url": "https://www.reinsurancene.ws/james-stretton-appointed-chief-broking-officer-for-aons-iif-specialty-business-in-asia/",
-          "category": "Insurance",
-          "reason": "Relevant current development supported by a complete accessible source"
-        },
-        {
-          "url": "https://www.reinsurancene.ws/global-property-cat-reinsurance-rates-fall-15-as-cedents-strengthen-risk-protection-marsh-re/",
-          "category": "Insurance",
-          "reason": "Relevant current development supported by a complete accessible source"
-        }
-      ],
-      "checked_at": "2026-12-29T12:07:26.526724+00:00",
-      "saved_article_ids": [
-        "ai-7fefb317f804fefe3d25",
-        "ai-cb076949b2ae8f36ae0d",
-        "ai-eaeb4368ba60129f9a2b"
-      ],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 474,
-        "eligibility:rejected": 6,
-        "source:retry deferred": 2,
-        "source:held back": 3,
-        "source:source verified": 6,
-        "uk_market:rejected": 7,
-        "writing:ready to publish": 3,
-        "writing:held back": 3
-      },
-      "deployment": "success",
-      "live_check": "success",
-      "browser_check": "success",
-      "articles_visible_this_run": 3,
-      "live_article_ids": [
-        "ai-7fefb317f804fefe3d25",
-        "ai-cb076949b2ae8f36ae0d",
-        "ai-eaeb4368ba60129f9a2b"
-      ],
-      "public_verified_at": "2026-12-29T12:09:07.274244+00:00",
-      "deployment_run_id": "52517158393"
-    },
     {
       "run_id": "52579568269",
       "event": "schedule",
@@ -5818,6 +5668,70 @@
         "sector:rejected": 1,
         "writing:ready to publish": 1
       }
+    },
+    {
+      "run_id": "53310244692",
+      "event": "workflow_dispatch",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53310244692",
+      "editorial_outcome": "PUBLISHED",
+      "published_this_run": 1,
+      "publisher_links": 0,
+      "discovery_headlines": 3,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 3,
+      "verified_by_sector": {
+        "Banking": 2
+      },
+      "ai_budget": {
+        "quota_date": "2027-01-02",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 1,
+        "requests_today_including_this_run": 2,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 6
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 492,
+        "outside_uk_date": 300,
+        "already_published_or_retired": 79,
+        "irrelevant": 5,
+        "unsupported_route": 105,
+        "fresh_relevant_candidates": 3,
+        "sources_successfully_retrieved": 1,
+        "source_checkpoints_reused": 2,
+        "outside_sector_content": 1,
+        "verified_original_candidates": 2,
+        "articles_ready_to_publish": 2,
+        "drafts_recovered": 1,
+        "articles_drafted": 1
+      },
+      "source_fallbacks": [],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 2,
+      "technical_status": "SAVED",
+      "pipeline_condition": "OK",
+      "commissioned_stories": [
+        {
+          "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+          "category": "Banking",
+          "reason": "Relevant current development supported by a complete accessible source"
+        }
+      ],
+      "checked_at": "2027-01-02T14:25:51.453004+00:00",
+      "saved_article_ids": [
+        "ai-1b922816567eb5f46ddf"
+      ],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 484,
+        "eligibility:rejected": 5,
+        "source:source verified": 2,
+        "sector:rejected": 1,
+        "writing:ready to publish": 2
+      }
     }
   ],
   "launch_acceptance": {
@@ -5829,7 +5743,7 @@
       "article_site_live_verified": true,
       "mobile_and_desktop_reading": true,
       "latest_run_technically_healthy": false,
-      "latest_editorial_run_unblocked": false
+      "latest_editorial_run_unblocked": true
     },
     "verified_scheduled_runs": 1,
     "commissioned_sectors": [],
@@ -5837,8 +5751,7 @@
       "repeated_scheduled_hourly_runs",
       "original_gemini_publication_live_verified",
       "worthwhile_same_day_developments_across_sectors",
-      "latest_run_technically_healthy",
-      "latest_editorial_run_unblocked"
+      "latest_run_technically_healthy"
     ],
     "note": "Operational evidence checkpoint, not a guarantee of future events or error-free journalism."
   },
