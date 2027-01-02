@@ -1,11 +1,11 @@
 {
-  "checked_at": "2027-01-02T07:07:37.670794+00:00",
+  "checked_at": "2027-01-02T10:48:55.822514+00:00",
   "uk_date": "2027-01-02",
   "outcome": "BLOCKED",
   "editorial_outcome": "BLOCKED",
   "technical_status": "ASSESSED",
   "pipeline_condition": "EDITORIAL_HOLD",
-  "last_generated_at": "2026-12-31T22:45:38.560658+00:00",
+  "last_generated_at": "2027-01-02T10:48:55.188342+00:00",
   "source_coverage_status": "PARTIAL",
   "launch_test": {
     "result": "NOT_RUN"
@@ -13,63 +13,67 @@
   "published_this_run": 0,
   "genuine_same_day_articles": 0,
   "editorial_selection": {
-    "result": "NO_VERIFIED_CANDIDATES",
+    "result": "SELECTED",
     "requests": 0,
-    "selected": [],
-    "skipped": []
+    "method": "deterministic-source-supported",
+    "selected": [
+      {
+        "url": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+        "category": "Banking",
+        "reason": "Relevant current development supported by a complete accessible source"
+      }
+    ],
+    "skipped": [],
+    "deferred": []
   },
   "published_total": 1534,
   "last_article_at": "2026-12-31T14:46:57.718220+00:00",
-  "fresh_source_candidates": 1,
-  "verified_original_candidates": 0,
+  "fresh_source_candidates": 2,
+  "verified_original_candidates": 1,
   "candidates_by_sector": {
+    "Banking": 2
+  },
+  "verified_by_sector": {
     "Banking": 1
   },
-  "verified_by_sector": {},
-  "articles_commissioned": 0,
-  "articles_held": 0,
+  "articles_commissioned": 1,
+  "articles_held": 1,
   "machine_screened": 0,
   "independent_review": false,
   "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-  "articles_ready_to_publish": 0,
+  "articles_ready_to_publish": 1,
   "primary_indexes_checked": 31,
   "primary_index_failures": 6,
-  "feeds_working": 30,
-  "feed_failures": 11,
+  "feeds_working": 41,
+  "feed_failures": 0,
   "ai_budget": {
-    "quota_date": "2027-01-01",
+    "quota_date": "2027-01-02",
     "quota_timezone": "America/Los_Angeles",
-    "requests_this_run": 0,
-    "requests_today_including_this_run": 0,
+    "requests_this_run": 1,
+    "requests_today_including_this_run": 1,
     "run_limit": 7,
     "daily_limit": null,
     "remaining_today": null,
     "daily_limit_source": "provider",
-    "remaining_this_run": 7
+    "remaining_this_run": 6
   },
   "quota_pause_until": null,
   "pipeline_metrics": {
-    "discovered_unique": 483,
-    "outside_uk_date": 296,
-    "already_published_or_retired": 76,
+    "discovered_unique": 491,
+    "outside_uk_date": 300,
+    "already_published_or_retired": 79,
     "irrelevant": 5,
     "unsupported_route": 105,
-    "fresh_relevant_candidates": 1,
+    "fresh_relevant_candidates": 2,
     "sources_successfully_retrieved": 1,
-    "source_checkpoints_reused": 0,
+    "source_checkpoints_reused": 1,
     "outside_sector_content": 1,
-    "verified_original_candidates": 0
+    "verified_original_candidates": 1,
+    "articles_ready_to_publish": 1,
+    "articles_drafted": 1
   },
   "source_fallbacks": [],
   "candidate_outcomes": [
-    {
-      "title": "Keep your online banking safe – do not share login details with third-party agents",
-      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-16"
-    },
     {
       "title": "Skills gaps putting pressure on UK’s manufacturing and industrial workforce",
       "source": "https://www.aviva.com/newsroom/news-and-research-overview/news-releases/2026/12/skills-gaps-putting-pressure-on-uks-manufacturing-and-industrial-workforce/",
@@ -101,6 +105,14 @@
       "stage": "eligibility",
       "reason": "Discovery source date is outside the current edition window",
       "source_date": "2026-12-14"
+    },
+    {
+      "title": "Keep your online banking safe – do not share login details with third-party agents",
+      "source": "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
     },
     {
       "title": "Read more about the 'Financial Ombudsman Service appoints Executive Director of Casework Operations and Deputy Chief Ombudsman' news item",
@@ -351,6 +363,67 @@
       "result": "rejected",
       "stage": "eligibility",
       "reason": "Outside Insurance/Banking or promotional/lifestyle material"
+    },
+    {
+      "title": "Elitium: 2027 Prediction – Specialist Expertise will Shape Broker Choice in 2027",
+      "source": "https://mgaa.co.uk/elitium-2027-prediction-specialist-expertise-will-shape-broker-choice-in-2027/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
+      "title": "Great American UK Hires Ashleigh Gwilliam to Drive MGA Capacity Partnerships",
+      "source": "https://mgaa.co.uk/great-american-uk-hires-ashleigh-gwilliam-to-drive-mga-capacity-partnerships/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
+    },
+    {
+      "title": "Lumara Insurance: Autonomy, creativity and consolidation: where the MGA market is moving in 2027",
+      "source": "https://mgaa.co.uk/lumara-insurance-autonomy-creativity-and-consolidation-where-the-mga-market-is-moving-in-2027/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-17"
+    },
+    {
+      "title": "Independent Review of the Building Safety Regulatory Regime: Call for Evidence",
+      "source": "https://mgaa.co.uk/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
+    },
+    {
+      "title": "Ventis: Price rises, underpriced risks and the homogenising impact of AI will all impact the property market in 2027, predicts Ventis CEO",
+      "source": "https://mgaa.co.uk/ventis-price-rises-underpriced-risks-and-the-homogenising-impact-of-ai-will-all-impact-the-property-market-in-2027-predicts-ventis-ceo/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-16"
+    },
+    {
+      "title": "Majesco: Modernize Underwriting and Eliminate the Bottlenecks",
+      "source": "https://mgaa.co.uk/majesco-modernize-underwriting-and-eliminate-the-bottlenecks/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2026-12-15"
+    },
+    {
+      "title": "Insurance Insider – AI liability exclusions and demand could spike after 1.1 2027: ibott’s Moore",
+      "source": "https://mgaa.co.uk/insurance-insider-ai-liability-exclusions-and-demand-could-spike-after-1-1-2027-ibotts-moore/",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Discovery source date is outside the current edition window",
+      "source_date": "2027-01-01"
+    },
+    {
+      "title": "Zurich appoints Katya MacLean as CEO of UK Life",
+      "source": "https://www.zurich.co.uk/media-centre/zurich-appoints-katya-maclean-as-ceo-of-uk-life",
+      "result": "excluded",
+      "stage": "eligibility",
+      "reason": "Already published or retired"
     },
     {
       "title": "14th December 2026 Starling launches industry-first AI service to help customers struggling with the cost of living, in collaboration with PayPlan",
@@ -3600,14 +3673,6 @@
       "reason": "No reviewed article route in source registry"
     },
     {
-      "title": "ATL names Jamie Eaton as Director of Financial Lines",
-      "source": "https://www.reinsurancene.ws/atl-names-jamie-eaton-as-director-of-financial-lines/",
-      "result": "excluded",
-      "stage": "eligibility",
-      "reason": "Discovery source date is outside the current edition window",
-      "source_date": "2026-12-22"
-    },
-    {
       "title": "The scheme test every broker should steal from florists",
       "source": "https://www.insurancebusinessmag.com/uk/news/sme/the-scheme-test-every-broker-should-steal-from-florists-601796.aspx",
       "result": "excluded",
@@ -3733,142 +3798,52 @@
       "reason": "Already published or retired"
     },
     {
+      "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+      "source": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+      "result": "source verified",
+      "stage": "source",
+      "reason": "Complete dated source, with UK financial subject established in the full source",
+      "source_sha256": "32a176a269d865bfe354bfed26669512764dcbafd3624bf42aa1efe16052c397",
+      "capture_method": "retrieved"
+    },
+    {
       "title": "Get financially resilient: eight ways to protect your money in 2027",
       "source": "https://www.theguardian.com/money/2027/jan/02/protect-your-money-cyber-attacks-higher-energy-bills-interest-rate-rises",
       "result": "rejected",
       "stage": "sector",
       "reason": "No substantive insurance, banking or related financial-services story"
+    },
+    {
+      "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+      "source": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+      "result": "ready to publish",
+      "stage": "writing",
+      "reason": "Source-based article complete; no independent AI review requested"
     }
   ],
   "discovery_errors": [
-    "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "UK Parliament: HTTPError HTTP Error 403: Forbidden",
+    "Allianz UK: HTTPError HTTP Error 403: Forbidden",
     "Association of British Insurers: HTTPError HTTP Error 403: Forbidden",
     "Chubb UK: HTTPError HTTP Error 403: Forbidden",
     "Revolut UK: HTTPError HTTP Error 403: Forbidden",
-    "QBE Europe: HTTPError HTTP Error 403: Forbidden",
+    "QBE Europe: HTTPError HTTP Error 403: Forbidden"
+  ],
+  "publication_holds": [
     {
-      "source": "Finextra",
-      "url": "https://www.finextra.com/rss/headlines.aspx",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Finextra payments",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=payments",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Commercial Risk",
-      "url": "https://www.commercialriskonline.com/feed/",
-      "error": "mismatched tag: line 93, column 2"
-    },
-    {
-      "source": "Finextra retail banking",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=retail",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Finextra wholesale banking",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=wholesale",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Finextra market infrastructure",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=execution",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Finextra banking regulation",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=risk",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Finextra financial crime",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=security",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Finextra wealth",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=wealth",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Finextra transaction banking",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=transaction",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Finextra payments and cards",
-      "url": "https://www.finextra.com/rss/channel.aspx?channel=cards",
-      "error": "HTTP Error 403: Forbidden"
+      "id": "ai-bea22747e4f882d58c9e",
+      "reason": [
+        "Numerical figures not grounded in captured source: 2004, 2004"
+      ]
     }
   ],
-  "publication_holds": [],
-  "run_id": "53264087991",
-  "event": "workflow_dispatch",
-  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53264087991",
+  "run_id": "53286757109",
+  "event": "schedule",
+  "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53286757109",
   "publisher_links": 0,
-  "discovery_headlines": 1,
-  "publisher_desk_checked_at": "2027-01-02T07:07:28.449789+00:00",
+  "discovery_headlines": 2,
+  "publisher_desk_checked_at": "2027-01-02T10:48:36.701762+00:00",
   "previous_verified_runs": [
-    {
-      "run_id": "52444969650",
-      "event": "workflow_dispatch",
-      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/52444969650",
-      "editorial_outcome": "BLOCKED",
-      "published_this_run": 0,
-      "publisher_links": 0,
-      "discovery_headlines": 1,
-      "source_coverage_status": "PARTIAL",
-      "fresh_source_candidates": 1,
-      "verified_by_sector": {},
-      "ai_budget": {
-        "quota_date": "2026-12-28",
-        "quota_timezone": "America/Los_Angeles",
-        "requests_this_run": 0,
-        "requests_today_including_this_run": 2,
-        "run_limit": 7,
-        "daily_limit": null,
-        "remaining_today": null,
-        "daily_limit_source": "provider",
-        "remaining_this_run": 7
-      },
-      "pipeline_metrics": {
-        "discovered_unique": 500,
-        "outside_uk_date": 290,
-        "already_published_or_retired": 78,
-        "irrelevant": 6,
-        "unsupported_route": 125,
-        "fresh_relevant_candidates": 1,
-        "source_failures": 1,
-        "verified_original_candidates": 0
-      },
-      "source_fallbacks": [
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-          "result": "Public alternative search completed",
-          "candidates": 0
-        },
-        {
-          "source": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-          "alternatives_found": 0,
-          "result": "No matching alternative in checked sources"
-        }
-      ],
-      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
-      "independent_review": false,
-      "articles_ready_to_publish": 0,
-      "technical_status": "ASSESSED",
-      "pipeline_condition": "EDITORIAL_HOLD",
-      "commissioned_stories": [],
-      "checked_at": "2026-12-29T03:58:23.420593+00:00",
-      "saved_article_ids": [],
-      "candidate_outcome_counts": {
-        "eligibility:excluded": 493,
-        "eligibility:rejected": 6,
-        "source:held back": 1
-      }
-    },
     {
       "run_id": "52495997756",
       "event": "schedule",
@@ -5815,6 +5790,55 @@
         "eligibility:excluded": 486,
         "eligibility:rejected": 5
       }
+    },
+    {
+      "run_id": "53264087991",
+      "event": "workflow_dispatch",
+      "run_url": "https://github.com/yogeshkaransharma-code/the-brief-financial-news/actions/runs/53264087991",
+      "editorial_outcome": "BLOCKED",
+      "published_this_run": 0,
+      "publisher_links": 0,
+      "discovery_headlines": 1,
+      "source_coverage_status": "PARTIAL",
+      "fresh_source_candidates": 1,
+      "verified_by_sector": {},
+      "ai_budget": {
+        "quota_date": "2027-01-01",
+        "quota_timezone": "America/Los_Angeles",
+        "requests_this_run": 0,
+        "requests_today_including_this_run": 0,
+        "run_limit": 7,
+        "daily_limit": null,
+        "remaining_today": null,
+        "daily_limit_source": "provider",
+        "remaining_this_run": 7
+      },
+      "pipeline_metrics": {
+        "discovered_unique": 483,
+        "outside_uk_date": 296,
+        "already_published_or_retired": 76,
+        "irrelevant": 5,
+        "unsupported_route": 105,
+        "fresh_relevant_candidates": 1,
+        "sources_successfully_retrieved": 1,
+        "source_checkpoints_reused": 0,
+        "outside_sector_content": 1,
+        "verified_original_candidates": 0
+      },
+      "source_fallbacks": [],
+      "publication_policy": "newsroom-single-pass-2026-10-26-v1",
+      "independent_review": false,
+      "articles_ready_to_publish": 0,
+      "technical_status": "ASSESSED",
+      "pipeline_condition": "EDITORIAL_HOLD",
+      "commissioned_stories": [],
+      "checked_at": "2027-01-02T07:07:37.670794+00:00",
+      "saved_article_ids": [],
+      "candidate_outcome_counts": {
+        "eligibility:excluded": 477,
+        "eligibility:rejected": 5,
+        "sector:rejected": 1
+      }
     }
   ],
   "launch_acceptance": {
@@ -5826,7 +5850,7 @@
       "article_site_live_verified": true,
       "mobile_and_desktop_reading": true,
       "latest_run_technically_healthy": false,
-      "latest_editorial_run_unblocked": true
+      "latest_editorial_run_unblocked": false
     },
     "verified_scheduled_runs": 1,
     "commissioned_sectors": [],
@@ -5834,7 +5858,8 @@
       "repeated_scheduled_hourly_runs",
       "original_gemini_publication_live_verified",
       "worthwhile_same_day_developments_across_sectors",
-      "latest_run_technically_healthy"
+      "latest_run_technically_healthy",
+      "latest_editorial_run_unblocked"
     ],
     "note": "Operational evidence checkpoint, not a guarantee of future events or error-free journalism."
   },

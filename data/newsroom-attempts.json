@@ -1,18 +1,11 @@
 {
   "api_budget": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "timezone": "America/Los_Angeles",
-    "requests": 0,
+    "requests": 1,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-16T13:44:26.762776+00:00",
-      "result": "failed",
-      "prompt_characters": 22761,
-      "purpose": "single_pass_writing",
-      "error_type": "GeminiAPIError"
-    },
     {
       "at": "2026-12-16T17:27:22.796413+00:00",
       "result": "response_received",
@@ -1541,6 +1534,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 1561
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2027-01-02T10:48:51.987024+00:00",
+      "result": "response_received",
+      "prompt_characters": 13498,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 2575,
+        "candidatesTokenCount": 455,
+        "totalTokenCount": 3030,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2575
           }
         ],
         "serviceTier": "standard"
@@ -18818,5 +18830,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-30T19:40:43.422462+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2026-12-31T22:45:38.560658+00:00"
+  "last_generated_at": "2027-01-02T10:48:55.188342+00:00"
 }
