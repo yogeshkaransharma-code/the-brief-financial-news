@@ -2,29 +2,10 @@
   "api_budget": {
     "date": "2027-01-02",
     "timezone": "America/Los_Angeles",
-    "requests": 1,
+    "requests": 2,
     "limit": null
   },
   "api_calls": [
-    {
-      "at": "2026-12-16T17:27:22.796413+00:00",
-      "result": "response_received",
-      "prompt_characters": 17629,
-      "purpose": "single_pass_writing",
-      "usage": {
-        "model": "gemini-3.5-flash-lite",
-        "promptTokenCount": 3518,
-        "candidatesTokenCount": 748,
-        "totalTokenCount": 4266,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 3518
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
     {
       "at": "2026-12-16T17:27:37.812116+00:00",
       "result": "failed",
@@ -1553,6 +1534,25 @@
           {
             "modality": "TEXT",
             "tokenCount": 2575
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "at": "2027-01-02T14:25:46.449802+00:00",
+      "result": "response_received",
+      "prompt_characters": 12543,
+      "purpose": "single_pass_writing",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "promptTokenCount": 2517,
+        "candidatesTokenCount": 498,
+        "totalTokenCount": 3015,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2517
           }
         ],
         "serviceTier": "standard"
@@ -17651,6 +17651,11 @@
       "attempted_at": "2027-01-01T17:41:37.293482+00:00",
       "retry_after": "2027-01-02T18:41:37.293482+00:00",
       "headline": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?"
+    },
+    "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation": {
+      "attempted_at": "2027-01-02T14:25:35.883420+00:00",
+      "retry_after": "2027-01-03T15:25:35.883420+00:00",
+      "headline": "Bank of England faces biggest credibility test among G7 central banks, former officials warn"
     }
   },
   "sources": {
@@ -18830,5 +18835,5 @@
   "sentence_segmenter": 2,
   "quota_pause_until": "2026-12-30T19:40:43.422462+00:00",
   "model_condition": "MODEL_UNAVAILABLE",
-  "last_generated_at": "2027-01-02T10:48:55.188342+00:00"
+  "last_generated_at": "2027-01-02T14:25:50.595064+00:00"
 }
